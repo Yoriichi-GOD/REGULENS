@@ -1,0 +1,23 @@
+{
+  "labels": [
+    "PRELIMINARY_COMPLETE",
+    "INCOMPLETE",
+    "REQUIRES_REVIEW"
+  ],
+  "correct_predictions": [
+    35,
+    8,
+    52
+  ],
+  "incorrect_predictions": [
+    0,
+    0,
+    1
+  ],
+  "oracle_counts": {
+    "PRELIMINARY_COMPLETE": 36,
+    "INCOMPLETE": 8,
+    "REQUIRES_REVIEW": 52
+  },
+  "offline_attempts": 16
+}

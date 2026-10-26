@@ -1,0 +1,262 @@
+{
+  "at": "2026-10-25T11:55:21.397Z",
+  "url": "http://127.0.0.1:50686",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "New full image fills header on six viewports; document preview stays above fold",
+      "status": "PASS"
+    },
+    {
+      "name": "Custom amber/dark scrollbars applied; page and sidebar actually scroll",
+      "status": "PASS",
+      "rootStyle": {
+        "thumb": "rgb(161, 110, 59)",
+        "track": "rgb(12, 10, 7)",
+        "width": "10px"
+      },
+      "sidebar": {
+        "top": 188,
+        "max": 188,
+        "thumb": "rgb(161, 110, 59)"
+      }
+    },
+    {
+      "name": "Evidence viewer horizontal and vertical scrolling preserved",
+      "status": "PASS",
+      "viewer": {
+        "top": 472,
+        "left": 116,
+        "thumb": "rgb(161, 110, 59)",
+        "track": "rgb(12, 10, 7)"
+      }
+    },
+    {
+      "name": "Focus mode still collapses and expands the header",
+      "status": "PASS"
+    },
+    {
+      "name": "No browser runtime errors",
+      "status": "PASS"
+    }
+  ],
+  "screens": [
+    {
+      "file": "overview-2560x1440.png",
+      "width": 2560,
+      "height": 1440,
+      "route": "/",
+      "header": {
+        "x": 248,
+        "y": 64,
+        "width": 2302,
+        "height": 578
+      },
+      "art": {
+        "x": 248,
+        "y": 64,
+        "width": 2302,
+        "height": 577
+      }
+    },
+    {
+      "file": "workbench-2560x1440.png",
+      "width": 2560,
+      "height": 1440,
+      "route": "/applications/APP-DEMO-018",
+      "header": {
+        "x": 248,
+        "y": 64,
+        "width": 2302,
+        "height": 190
+      },
+      "art": {
+        "x": 248,
+        "y": 64,
+        "width": 2302,
+        "height": 189
+      }
+    },
+    {
+      "file": "overview-1920x1080.png",
+      "width": 1920,
+      "height": 1080,
+      "route": "/",
+      "header": {
+        "x": 248,
+        "y": 64,
+        "width": 1662,
+        "height": 418
+      },
+      "art": {
+        "x": 248,
+        "y": 64,
+        "width": 1662,
+        "height": 417
+      }
+    },
+    {
+      "file": "workbench-1920x1080.png",
+      "width": 1920,
+      "height": 1080,
+      "route": "/applications/APP-DEMO-018",
+      "header": {
+        "x": 248,
+        "y": 64,
+        "width": 1662,
+        "height": 190
+      },
+      "art": {
+        "x": 248,
+        "y": 64,
+        "width": 1662,
+        "height": 189
+      }
+    },
+    {
+      "file": "overview-1440x900.png",
+      "width": 1440,
+      "height": 900,
+      "route": "/",
+      "header": {
+        "x": 248,
+        "y": 64,
+        "width": 1182,
+        "height": 298
+      },
+      "art": {
+        "x": 248,
+        "y": 64,
+        "width": 1182,
+        "height": 297
+      }
+    },
+    {
+      "file": "workbench-1440x900.png",
+      "width": 1440,
+      "height": 900,
+      "route": "/applications/APP-DEMO-018",
+      "header": {
+        "x": 248,
+        "y": 64,
+        "width": 1182,
+        "height": 164
+      },
+      "art": {
+        "x": 248,
+        "y": 64,
+        "width": 1182,
+        "height": 163
+      }
+    },
+    {
+      "file": "overview-1366x768.png",
+      "width": 1366,
+      "height": 768,
+      "route": "/",
+      "header": {
+        "x": 224,
+        "y": 64,
+        "width": 1132,
+        "height": 170
+      },
+      "art": {
+        "x": 224,
+        "y": 64,
+        "width": 1132,
+        "height": 169
+      }
+    },
+    {
+      "file": "workbench-1366x768.png",
+      "width": 1366,
+      "height": 768,
+      "route": "/applications/APP-DEMO-018",
+      "header": {
+        "x": 224,
+        "y": 64,
+        "width": 1132,
+        "height": 104
+      },
+      "art": {
+        "x": 224,
+        "y": 64,
+        "width": 1132,
+        "height": 103
+      }
+    },
+    {
+      "file": "overview-1024x900.png",
+      "width": 1024,
+      "height": 900,
+      "route": "/",
+      "header": {
+        "x": 208,
+        "y": 64,
+        "width": 806,
+        "height": 215
+      },
+      "art": {
+        "x": 208,
+        "y": 64,
+        "width": 806,
+        "height": 214
+      }
+    },
+    {
+      "file": "workbench-1024x900.png",
+      "width": 1024,
+      "height": 900,
+      "route": "/applications/APP-DEMO-018",
+      "header": {
+        "x": 208,
+        "y": 64,
+        "width": 806,
+        "height": 155
+      },
+      "art": {
+        "x": 208,
+        "y": 64,
+        "width": 806,
+        "height": 154
+      }
+    },
+    {
+      "file": "overview-390x844.png",
+      "width": 390,
+      "height": 844,
+      "route": "/",
+      "header": {
+        "x": 0,
+        "y": 62,
+        "width": 380,
+        "height": 172
+      },
+      "art": {
+        "x": 0,
+        "y": 62,
+        "width": 380,
+        "height": 171
+      }
+    },
+    {
+      "file": "workbench-390x844.png",
+      "width": 390,
+      "height": 844,
+      "route": "/applications/APP-DEMO-018",
+      "header": {
+        "x": 0,
+        "y": 62,
+        "width": 380,
+        "height": 123
+      },
+      "art": {
+        "x": 0,
+        "y": 62,
+        "width": 380,
+        "height": 122
+      }
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,91 @@
+{
+  "source_sheet": "assets/decorative-objects-sheet.png",
+  "source_dimensions": [
+    2172,
+    724
+  ],
+  "note": "Initial rectangular extractions from a single flattened raster; cropped assets should be QA-checked for stray pixels and clipped foliage, especially on boundary areas. Use isolated crops as starting points; correct alpha masks if necessary.",
+  "sprites": {
+    "01-ivy-book-stack.png": {
+      "bounds": [
+        0,
+        0,
+        505,
+        360
+      ],
+      "intended_use": "Rulebook sidebar/header empty state"
+    },
+    "02-standing-rulebooks.png": {
+      "bounds": [
+        500,
+        0,
+        990,
+        370
+      ],
+      "intended_use": "Rulebook index, policy lookup, legacy references"
+    },
+    "03-ink-quill-and-letters.png": {
+      "bounds": [
+        945,
+        0,
+        1325,
+        380
+      ],
+      "intended_use": "Source verification, evidence annotation, audit preparation"
+    },
+    "04-wax-sealed-dossier.png": {
+      "bounds": [
+        1295,
+        0,
+        1765,
+        375
+      ],
+      "intended_use": "Application intake, submitted document package"
+    },
+    "05-archive-trunk-and-flowers.png": {
+      "bounds": [
+        1740,
+        0,
+        2172,
+        360
+      ],
+      "intended_use": "Infrastructure records, data archive/decorative corner"
+    },
+    "06-lantern-and-open-book.png": {
+      "bounds": [
+        0,
+        350,
+        840,
+        724
+      ],
+      "intended_use": "Overview hero lower-left or educational empty states"
+    },
+    "07-filebox-clock-and-ink.png": {
+      "bounds": [
+        835,
+        350,
+        1335,
+        724
+      ],
+      "intended_use": "Review queue, pending-review clocks/queues"
+    },
+    "08-hot-drink-and-papers.png": {
+      "bounds": [
+        1290,
+        350,
+        1810,
+        724
+      ],
+      "intended_use": "Audit trail, notifications (decorative only)"
+    },
+    "09-globe-and-books.png": {
+      "bounds": [
+        1720,
+        345,
+        2172,
+        724
+      ],
+      "intended_use": "Benchmark lab and coverage insights (only if relevant)"
+    }
+  }
+}

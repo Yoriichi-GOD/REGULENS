@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "tables": {
+    "migrations": {
+      "before_rows": 1,
+      "after_rows": 1,
+      "unchanged": true,
+      "all_original_rows_preserved": true
+    },
+    "institutions": {
+      "before_rows": 9,
+      "after_rows": 9,
+      "unchanged": true,
+      "all_original_rows_preserved": true
+    },
+    "applications": {
+      "before_rows": 9,
+      "after_rows": 9,
+      "unchanged": true,
+      "all_original_rows_preserved": true
+    },
+    "documents": {
+      "before_rows": 30,
+      "after_rows": 30,
+      "unchanged": true,
+      "all_original_rows_preserved": true
+    },
+    "findings": {
+      "before_rows": 65,
+      "after_rows": 65,
+      "unchanged": true,
+      "all_original_rows_preserved": true
+    },
+    "verifications": {
+      "before_rows": 49,
+      "after_rows": 49,
+      "unchanged": true,
+      "all_original_rows_preserved": true
+    },
+    "records": {
+      "before_rows": 9,
+      "after_rows": 9,
+      "unchanged": true,
+      "all_original_rows_preserved": true
+    },
+    "reviews": {
+      "before_rows": 3,
+      "after_rows": 3,
+      "unchanged": true,
+      "all_original_rows_preserved": true
+    },
+    "runs": {
+      "before_rows": 18,
+      "after_rows": 18,
+      "unchanged": true,
+      "all_original_rows_preserved": true
+    },
+    "sessions": {
+      "before_rows": 23,
+      "after_rows": 25,
+      "unchanged": false,
+      "all_original_rows_preserved": true
+    },
+    "rulepacks": {
+      "before_rows": 1,
+      "after_rows": 1,
+      "unchanged": true,
+      "all_original_rows_preserved": true
+    },
+    "audit": {
+      "before_rows": 145,
+      "after_rows": 147,
+      "unchanged": false,
+      "all_original_rows_preserved": true
+    }
+  },
+  "original_blobs_unchanged": 24,
+  "historical_files_unchanged_since_inventory": 284,
+  "six_delivered_files_match_preexisting_manifest": true,
+  "expected_new_writes": "Local identity selections only append session/audit rows. No user application/document/run/finding/review/verification/rulepack changed.",
+  "runtime": "http://127.0.0.1:50686",
+  "correction": "Earlier default-restricted process/socket probes were insufficient to infer runtime absence. Escalated positive checks identified REGULENS wrapper60184/worker67736; old API lacked review_context. Only those verified REGULENS processes were restarted; original store preserved; new context confirmed by real browser."
+}

@@ -1,0 +1,57 @@
+{
+  "date": "2026-10-25",
+  "timezone": "Asia/Calcutta",
+  "method": "Expert cognitive walkthrough of the live in-app browser; no independent human participants",
+  "case": "APP-DEMO-018",
+  "url": "http://127.0.0.1:50686/#/applications/APP-DEMO-018",
+  "task": "Identify the first issue, explain uncertainty, open its source, and identify the appropriate next action",
+  "limits": [
+    "Evaluator built and already knew the app and demo case.",
+    "No novice completion time, user success rate, or comparative usability improvement measured.",
+    "One synthetic case and one laptop-sized browser view; no multi-device usability study.",
+    "Read-only workflow exploration; no review/request was submitted."
+  ],
+  "checks": [
+    {
+      "question": "Identify the first listed issue",
+      "result": "PASS",
+      "observed": "Missing document AFFIDAVIT; Simulation checklist requires an affidavit. Visible in the initial finding card.",
+      "limit": "First listed is not proof of highest priority; no explicit priority rationale was shown."
+    },
+    {
+      "question": "Explain what remains uncertain",
+      "result": "PASS_WITH_DISCOVERY_FRICTION",
+      "observed": "Potential anomaly says the document explicitly marks a correction pending and issuer confirmation is needed. Its source highlights CORRECTION PENDING - issuer confirmation requested. The rule dialog separately warns SIMULATION RULE - official applicability not validated.",
+      "friction": "Uncertainty is explained inside individual cards/dialogs, not summarized at case entry; the anomaly is later in the findings list."
+    },
+    {
+      "question": "Open the exact supporting evidence",
+      "result": "PARTIAL",
+      "observed": "Expired finding Document p.1 switched to syn_case_00003_NOC.pdf and selected Valid through 2026-09-30; case comparison date 2026-10-25. Potential anomaly switched to revision-certificate.pdf.",
+      "friction": "Missing-affidavit Application record opens raw JSON with declared_fields/intake/programme and no submitted-document checklist. Source changed correctly after clicking a lower finding, but manual outer-page scrolling was needed to inspect the original date."
+    },
+    {
+      "question": "Identify the appropriate next action",
+      "result": "PARTIAL",
+      "observed": "Request rectification opens an Evidence required form with Record request. Review opens Record officer review with ACKNOWLEDGED, REQUEST_CLARIFICATION and DISMISSED_WITH_REASON. Neither form was submitted.",
+      "friction": "Reviewer must distinguish generic Review from Request rectification; disposition labels are raw enum names and default to ACKNOWLEDGED. No finding-specific suggested next step is shown."
+    }
+  ],
+  "conclusion": "Evidence/action mechanisms work. Priority, evidence explanation and action guidance do not yet make the entire task self-evident. Colour hierarchy is one part of the issue.",
+  "recommended_order": [
+    "Explain priority/reason and unresolved checks in a concise case summary.",
+    "Show a readable required-versus-submitted checklist for a missing-document finding.",
+    "Keep the selected finding and its source visibly associated when opening evidence.",
+    "Use plain-language, finding-specific next-step labels; keep review distinct from resolution.",
+    "Apply restrained semantic accents after those content/interaction changes."
+  ],
+  "source_files_match_last_delivery": {
+    "frontend/src/main.tsx": true,
+    "frontend/src/PixelNoir.tsx": true,
+    "frontend/src/styles.css": true
+  },
+  "review_saved": false,
+  "rectification_recorded": false,
+  "ui_code_changed": false,
+  "startup_note": "Existing local endpoint was stopped at first attempt; restarted on the existing address without seeding."
+}

@@ -1,0 +1,18 @@
+flowchart TD
+ Category[Selected category and reference date] --> Pack{Active applicable simulation pack?}
+ Pack -->|no| PolicyReview[Policy applicability unresolved]
+ Pack -->|yes| Rules[Filter ACTIVE rules by category; retain revision]
+ Rules --> Checks[Required documents plus date identity year intake and mock-source checks]
+ Checks --> Missing{Required evidence missing?}
+ Missing -->|yes| Incomplete[INCOMPLETE]
+ Missing -->|no| Uncertain{Any other unresolved finding?}
+ Uncertain -->|yes| Review[REQUIRES_REVIEW]
+ Uncertain -->|no| Complete[PRELIMINARY_COMPLETE]
+ PolicyReview --> Review
+ Incomplete --> Human[Human inspects source and records reason]
+ Review --> Human
+ Complete --> Human
+ Human --> Audit[Retained run originals and application audit]
+ Human --> Rectify[Local rectification request]
+ Rectify --> Resubmit[New submission version and explicit rerun]
+ Resubmit --> Category

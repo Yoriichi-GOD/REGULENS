@@ -1,0 +1,59 @@
+{
+  "true_labels": [
+    "EOA_LETTER",
+    "AFFIDAVIT",
+    "NOC",
+    "ACCREDITATION_CERTIFICATE",
+    "FLOOR_PLAN"
+  ],
+  "predicted_labels": [
+    "EOA_LETTER",
+    "AFFIDAVIT",
+    "NOC",
+    "ACCREDITATION_CERTIFICATE",
+    "FLOOR_PLAN",
+    "UNKNOWN"
+  ],
+  "counts": [
+    [
+      100,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      84,
+      0,
+      0,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      92,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      96,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      8,
+      0
+    ]
+  ]
+}

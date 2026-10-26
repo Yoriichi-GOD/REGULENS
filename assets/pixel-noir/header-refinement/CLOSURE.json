@@ -1,0 +1,11 @@
+{
+  "at": "2026-10-25T11:57:15.769171+00:00",
+  "status": "VERIFIED_LOCAL",
+  "url": "http://127.0.0.1:50686",
+  "source_image": "REGULENS_Pixel_Noir_Codex_Kit\\assets\\Moonlit Cherry Blossom Study.png",
+  "source_sha256": "ae809f0d08355a172b82a589eff2816cf8c3e0e0fc0a283bb877ec590e8faba0",
+  "original_source_preserved": true,
+  "browser_verification": "assets/pixel-noir/header-refinement/VERIFICATION.json",
+  "build": "PASS",
+  "public_deployment": false
+}

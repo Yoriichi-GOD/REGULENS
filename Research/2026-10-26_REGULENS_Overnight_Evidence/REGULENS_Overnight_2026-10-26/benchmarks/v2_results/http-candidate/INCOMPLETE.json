@@ -1,0 +1,8 @@
+{
+  "at": "2026-10-25T21:33:34.759480+00:00",
+  "status": "FAILED_HARNESS",
+  "reason": "Harness called httpx.Response.status_code as a function after first actual upload. No completed latency scores; server terminated by finally. Corrected accessor only; product code unchanged.",
+  "retained_script": ".runtime/overnight-20261026/http-performance-failed-harness.py",
+  "retained_log": ".runtime/overnight-20261026/http-performance.log",
+  "retry_out": "benchmarks/v2_results/http-candidate-r1"
+}

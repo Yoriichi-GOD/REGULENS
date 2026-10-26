@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<title>A  End-to-end system architecture</title>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 Z" fill="#315676"/></marker></defs>
+<rect width="1600" height="900" fill="#ffffff"/>
+<text x="60" y="64" font-family="Arial,sans-serif" font-size="34" font-weight="bold" fill="#142839">A  End-to-end system architecture</text>
+<text x="60" y="103" font-family="Arial,sans-serif" font-size="20" fill="#596976">REGULENS local prototype | 26 October 2026 | synthetic data and simulation policy</text>
+<path d="M370.0,232.5 L445.0,232.5" stroke="#315676" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<polygon points="445.0,232.5 434.0,227.5 434.0,237.5" fill="#315676"/>
+<path d="M755.0,232.5 L830.0,232.5" stroke="#315676" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<polygon points="830.0,232.5 819.0,227.5 819.0,237.5" fill="#315676"/>
+<path d="M1140.0,232.5 L1210.0,232.5" stroke="#315676" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<polygon points="1210.0,232.5 1199.0,227.5 1199.0,237.5" fill="#315676"/>
+<path d="M600.0,305.0 L600.0,415.0" stroke="#315676" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<polygon points="600.0,415.0 605.0,404.0 595.0,404.0" fill="#315676"/>
+<text x="600.0" y="350.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#315676">retain</text>
+<path d="M1210.0,232.5 L1140.0,487.5" stroke="#315676" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<polygon points="1140.0,487.5 1147.7335175391784,478.2159972818175 1138.0902560600073,475.56882746400584" fill="#315676"/>
+<path d="M755.0,487.5 L830.0,487.5" stroke="#315676" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<polygon points="830.0,487.5 819.0,482.5 819.0,492.5" fill="#315676"/>
+<text x="792.5" y="477.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#315676">history</text>
+<path d="M1140.0,487.5 L1210.0,487.5" stroke="#315676" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<polygon points="1210.0,487.5 1199.0,482.5 1199.0,492.5" fill="#315676"/>
+<path d="M1210.0,487.5 L1140.0,487.5" stroke="#315676" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<polygon points="1140.0,487.5 1151.0,492.5 1151.0,482.5" fill="#315676"/>
+<path d="M985.0,560.0 L985.0,660.0" stroke="#315676" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<polygon points="985.0,660.0 990.0,649.0 980.0,649.0" fill="#315676"/>
+<path d="M830.0,722.5 L755.0,722.5" stroke="#315676" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<polygon points="755.0,722.5 766.0,727.5 766.0,717.5" fill="#315676"/>
+<path d="M445.0,722.5 L370.0,722.5" stroke="#315676" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<polygon points="370.0,722.5 381.0,727.5 381.0,717.5" fill="#315676"/>
+<text x="407.5" y="712.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#315676">export</text>
+<g id="ui"><rect x="60" y="160" width="310" height="145" rx="6" fill="#F6FAFD" stroke="#315676" stroke-width="2"/><text x="77" y="191" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#142839">Submission interface</text>
+<text x="77" y="225" font-family="Arial,sans-serif" font-size="19" fill="#304455">React / TypeScript / Vite</text>
+<text x="77" y="252" font-family="Arial,sans-serif" font-size="19" fill="#304455">Synthetic identity and category</text>
+<text x="77" y="279" font-family="Arial,sans-serif" font-size="19" fill="#304455">Upload; explicit Run checks</text>
+</g>
+<g id="api"><rect x="445" y="160" width="310" height="145" rx="6" fill="#F6FAFD" stroke="#315676" stroke-width="2"/><text x="462" y="191" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#142839">Secure API ingestion</text>
+<text x="462" y="225" font-family="Arial,sans-serif" font-size="19" fill="#304455">FastAPI; resource authorization</text>
+<text x="462" y="252" font-family="Arial,sans-serif" font-size="19" fill="#304455">Extension, magic, size guards</text>
+<text x="462" y="279" font-family="Arial,sans-serif" font-size="19" fill="#304455">15 MiB; parser timeout 75 s</text>
+</g>
+<g id="parser"><rect x="830" y="160" width="310" height="145" rx="6" fill="#F6FAFD" stroke="#315676" stroke-width="2"/><text x="847" y="191" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#142839">Document worker</text>
+<text x="847" y="225" font-family="Arial,sans-serif" font-size="19" fill="#304455">Subprocess, page/pixel budgets</text>
+<text x="847" y="252" font-family="Arial,sans-serif" font-size="19" fill="#304455">PyMuPDF text or RapidOCR</text>
+<text x="847" y="279" font-family="Arial,sans-serif" font-size="19" fill="#304455">Segments and source boxes</text>
+</g>
+<g id="fields"><rect x="1210" y="160" width="330" height="145" rx="6" fill="#F6FAFD" stroke="#315676" stroke-width="2"/><text x="1227" y="191" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#142839">Structured evidence</text>
+<text x="1227" y="225" font-family="Arial,sans-serif" font-size="19" fill="#304455">Heading-region class matching</text>
+<text x="1227" y="252" font-family="Arial,sans-serif" font-size="19" fill="#304455">Source-line field interpretation</text>
+<text x="1227" y="279" font-family="Arial,sans-serif" font-size="19" fill="#304455">Explicit extraction uncertainty</text>
+</g>
+<g id="store"><rect x="445" y="415" width="310" height="145" rx="6" fill="#F6FAFD" stroke="#315676" stroke-width="2"/><text x="462" y="446" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#142839">Persisted evidence</text>
+<text x="462" y="480" font-family="Arial,sans-serif" font-size="19" fill="#304455">SQLite records and run snapshots</text>
+<text x="462" y="507" font-family="Arial,sans-serif" font-size="19" fill="#304455">SHA-256 addressed originals</text>
+<text x="462" y="534" font-family="Arial,sans-serif" font-size="19" fill="#304455">History; application audit chain</text>
+</g>
+<g id="rules"><rect x="830" y="415" width="310" height="145" rx="6" fill="#F6FAFD" stroke="#315676" stroke-width="2"/><text x="847" y="446" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#142839">Simulation validation</text>
+<text x="847" y="480" font-family="Arial,sans-serif" font-size="19" fill="#304455">Category/date simulation rules</text>
+<text x="847" y="507" font-family="Arial,sans-serif" font-size="19" fill="#304455">Document and history comparison</text>
+<text x="847" y="534" font-family="Arial,sans-serif" font-size="19" fill="#304455">Findings retain evidence links</text>
+</g>
+<g id="issuer"><rect x="1210" y="415" width="330" height="145" rx="6" fill="#FFF9ED" stroke="#A16B22" stroke-width="2" stroke-dasharray="8 5"/><text x="1227" y="446" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#142839">Fictional issuer adapter</text>
+<text x="1227" y="480" font-family="Arial,sans-serif" font-size="19" fill="#304455">MOCK local registry only</text>
+<text x="1227" y="507" font-family="Arial,sans-serif" font-size="19" fill="#304455">HMAC response integrity</text>
+<text x="1227" y="534" font-family="Arial,sans-serif" font-size="19" fill="#304455">No authorized source network</text>
+</g>
+<g id="report"><rect x="60" y="660" width="310" height="125" rx="6" fill="#F6FAFD" stroke="#315676" stroke-width="2"/><text x="77" y="691" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#142839">Preliminary report</text>
+<text x="77" y="725" font-family="Arial,sans-serif" font-size="19" fill="#304455">ReportLab PDF and JSON</text>
+<text x="77" y="752" font-family="Arial,sans-serif" font-size="19" fill="#304455">No approval or authenticity claim</text>
+</g>
+<g id="review"><rect x="445" y="660" width="310" height="125" rx="6" fill="#F6FAFD" stroke="#315676" stroke-width="2"/><text x="462" y="691" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#142839">Human review</text>
+<text x="462" y="725" font-family="Arial,sans-serif" font-size="19" fill="#304455">Actor, reason, disposition</text>
+<text x="462" y="752" font-family="Arial,sans-serif" font-size="19" fill="#304455">Rectification and resubmission</text>
+</g>
+<g id="evidence"><rect x="830" y="660" width="310" height="125" rx="6" fill="#F6FAFD" stroke="#315676" stroke-width="2"/><text x="847" y="691" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#142839">Review workbench</text>
+<text x="847" y="725" font-family="Arial,sans-serif" font-size="19" fill="#304455">Selected finding and original</text>
+<text x="847" y="752" font-family="Arial,sans-serif" font-size="19" fill="#304455">Checklist and priority rationale</text>
+</g>
+<text x="60" y="810" font-family="Arial,sans-serif" font-size="18" fill="#596976">Solid nodes: implemented local functions. Dashed amber node: local mock integration, not a government service.</text>
+<text x="60" y="838" font-family="Arial,sans-serif" font-size="18" fill="#596976">Production identity, real issuer adapters and PDF certificate trust remain outside the verified implementation.</text>
+</svg>

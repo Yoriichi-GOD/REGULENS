@@ -1,0 +1,17 @@
+flowchart LR
+ UI[React and TypeScript submission] --> API[FastAPI authentication and upload guards]
+ API --> Store[(SQLite and SHA256 original blobs)]
+ API --> Worker[Parser subprocess with timeout]
+ Worker --> Text[PyMuPDF embedded text or RapidOCR ONNX CPU]
+ Text --> Fields[Heading class and field source boxes]
+ Fields --> Rules[Category and date selected simulation rules]
+ Store --> Rules
+ Rules --> Mock[MOCK local issuer registry and response HMAC]
+ Mock --> Rules
+ Rules --> Evidence[Evidence linked findings and readable checklist]
+ Evidence --> Human[Human disposition and rectification]
+ Human --> Export[Preliminary PDF and JSON report]
+ Human --> Rerun[New evidence and explicit rerun]
+ Rerun --> API
+ classDef mocked fill:#fff9ed,stroke:#a16b22,stroke-dasharray:8 5
+ class Mock mocked

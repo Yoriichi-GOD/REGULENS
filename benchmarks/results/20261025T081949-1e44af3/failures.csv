@@ -1,0 +1,27 @@
+document_id,case_id,field,expected,predicted,transform
+syn_case_00092_AFFIDAVIT,syn_case_00092,institution_id,SYN-26261-INST-0092,,clean
+syn_case_00093_AFFIDAVIT,syn_case_00093,academic_year,2026-27,,rotated
+syn_case_00093_AFFIDAVIT,syn_case_00093,approved_intake,120,,rotated
+syn_case_00093_AFFIDAVIT,syn_case_00093,institution_id,SYN-26261-INST-0093,,rotated
+syn_case_00093_AFFIDAVIT,syn_case_00093,institution_name,Northstar Institute of Technology 093,,rotated
+syn_case_00093_AFFIDAVIT,syn_case_00093,programme,Computer Engineering,ComputerEngineering,rotated
+syn_case_00094_AFFIDAVIT,syn_case_00094,academic_year,2026-27,,unreadable
+syn_case_00094_AFFIDAVIT,syn_case_00094,approved_intake,120,,unreadable
+syn_case_00094_AFFIDAVIT,syn_case_00094,institution_id,SYN-26261-INST-0094,,unreadable
+syn_case_00094_AFFIDAVIT,syn_case_00094,institution_name,Aster Institute of Technology 094,,unreadable
+syn_case_00094_AFFIDAVIT,syn_case_00094,programme,Computer Engineering,,unreadable
+syn_case_00094_AFFIDAVIT,syn_case_00094,reference,SYN-REF-TEST-0094-1,,unreadable
+syn_case_00094_AFFIDAVIT,syn_case_00094,valid_through,2027-08-31,,unreadable
+syn_case_00112_AFFIDAVIT,syn_case_00112,institution_id,SYN-26261-INST-0112,,clean
+syn_case_00113_AFFIDAVIT,syn_case_00113,academic_year,2026-27,,rotated
+syn_case_00113_AFFIDAVIT,syn_case_00113,approved_intake,120,,rotated
+syn_case_00113_AFFIDAVIT,syn_case_00113,institution_id,SYN-26261-INST-0113,,rotated
+syn_case_00113_AFFIDAVIT,syn_case_00113,institution_name,Northstar Institute of Technology 113,,rotated
+syn_case_00113_AFFIDAVIT,syn_case_00113,programme,Computer Engineering,ComputerEngineering,rotated
+syn_case_00114_AFFIDAVIT,syn_case_00114,academic_year,2026-27,,unreadable
+syn_case_00114_AFFIDAVIT,syn_case_00114,approved_intake,120,,unreadable
+syn_case_00114_AFFIDAVIT,syn_case_00114,institution_id,SYN-26261-INST-0114,,unreadable
+syn_case_00114_AFFIDAVIT,syn_case_00114,institution_name,Aster Institute of Technology 114,,unreadable
+syn_case_00114_AFFIDAVIT,syn_case_00114,programme,Computer Engineering,,unreadable
+syn_case_00114_AFFIDAVIT,syn_case_00114,reference,SYN-REF-TEST-0114-1,,unreadable
+syn_case_00114_AFFIDAVIT,syn_case_00114,valid_through,2027-08-31,,unreadable

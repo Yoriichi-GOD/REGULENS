@@ -1,0 +1,17 @@
+{
+  "source_pdf": "APP-DEMO-018-preliminary-report.pdf",
+  "source_pdf_sha256": "8a686031731e0a598fcec8d837985b4bbe75f902204a3214f0b2260e591bf21b",
+  "pages": 2,
+  "renders": [
+    {
+      "file": "09_preliminary_report_page-1.png",
+      "sha256": "212ddf7599b12ed04a41bc88bac2521669287bd8af06ec3550df274a2268e45f"
+    },
+    {
+      "file": "09_preliminary_report_page-2.png",
+      "sha256": "6539ea3ba2c9529e8b1cfb2872404c5ecd3875b52c50374d0da98a127c3899ac"
+    }
+  ],
+  "renderer": "Poppler pdftoppm -scale-to1600 -png",
+  "scope": "Labelled page renders of these exact actual server-export bytes; not app screenshots or newly authored research paper."
+}

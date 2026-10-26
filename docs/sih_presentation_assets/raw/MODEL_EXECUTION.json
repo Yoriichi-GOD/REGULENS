@@ -1,0 +1,168 @@
+{
+  "scope": "Instrumented actual single development scan extraction; no final-test data",
+  "document_id": "v2_train_00_0_AFFIDAVIT",
+  "initialized_model_sessions": [
+    {
+      "model": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.venv\\Lib\\site-packages\\pymupdf\\layout\\resources\\onnx\\layout_rf2.4.1+imf1.onnx",
+      "sha256": "9602ca3f4e4f34b50551ccd2af81bea4af7010bd61b2cc10e77de6f7b125cb20",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "run_calls": 0,
+      "calls_by_phase": {},
+      "inference_ms": 0
+    },
+    {
+      "model": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.venv\\Lib\\site-packages\\pymupdf\\layout\\resources\\onnx\\feature_imf1.onnx",
+      "sha256": "27e30224174d760ca28536b7ca498133745b6b73ad091d67b2acb3617ce1ae51",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "run_calls": 0,
+      "calls_by_phase": {},
+      "inference_ms": 0
+    },
+    {
+      "model": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.venv\\Lib\\site-packages\\pymupdf\\layout\\resources\\onnx\\table_grid_model_v4_ep.onnx",
+      "sha256": "ec5d393e6fce44ac692ea75e11f0183ea4dcfca1ea434abc38395a1396cd815e",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "run_calls": 1,
+      "calls_by_phase": {
+        "module_import": 1
+      },
+      "inference_ms": 47.80679999385029
+    },
+    {
+      "model": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.venv\\Lib\\site-packages\\rapidocr_onnxruntime\\models\\ch_PP-OCRv4_det_infer.onnx",
+      "sha256": "d2a7720d45a54257208b1e13e36a8479894cb74155a5efe29462512d42f49da9",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "run_calls": 1,
+      "calls_by_phase": {
+        "document_extract": 1
+      },
+      "inference_ms": 1850.2144999802113
+    },
+    {
+      "model": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.venv\\Lib\\site-packages\\rapidocr_onnxruntime\\models\\ch_ppocr_mobile_v2.0_cls_infer.onnx",
+      "sha256": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "run_calls": 2,
+      "calls_by_phase": {
+        "document_extract": 2
+      },
+      "inference_ms": 16.868400009116158
+    },
+    {
+      "model": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.venv\\Lib\\site-packages\\rapidocr_onnxruntime\\models\\ch_PP-OCRv4_rec_infer.onnx",
+      "sha256": "48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "run_calls": 2,
+      "calls_by_phase": {
+        "document_extract": 2
+      },
+      "inference_ms": 4339.918299985584
+    }
+  ],
+  "executed_model_sessions": [
+    {
+      "model": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.venv\\Lib\\site-packages\\pymupdf\\layout\\resources\\onnx\\table_grid_model_v4_ep.onnx",
+      "sha256": "ec5d393e6fce44ac692ea75e11f0183ea4dcfca1ea434abc38395a1396cd815e",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "run_calls": 1,
+      "calls_by_phase": {
+        "module_import": 1
+      },
+      "inference_ms": 47.80679999385029
+    },
+    {
+      "model": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.venv\\Lib\\site-packages\\rapidocr_onnxruntime\\models\\ch_PP-OCRv4_det_infer.onnx",
+      "sha256": "d2a7720d45a54257208b1e13e36a8479894cb74155a5efe29462512d42f49da9",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "run_calls": 1,
+      "calls_by_phase": {
+        "document_extract": 1
+      },
+      "inference_ms": 1850.2144999802113
+    },
+    {
+      "model": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.venv\\Lib\\site-packages\\rapidocr_onnxruntime\\models\\ch_ppocr_mobile_v2.0_cls_infer.onnx",
+      "sha256": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "run_calls": 2,
+      "calls_by_phase": {
+        "document_extract": 2
+      },
+      "inference_ms": 16.868400009116158
+    },
+    {
+      "model": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.venv\\Lib\\site-packages\\rapidocr_onnxruntime\\models\\ch_PP-OCRv4_rec_infer.onnx",
+      "sha256": "48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "run_calls": 2,
+      "calls_by_phase": {
+        "document_extract": 2
+      },
+      "inference_ms": 4339.918299985584
+    }
+  ],
+  "document_inference_sessions": [
+    {
+      "model": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.venv\\Lib\\site-packages\\rapidocr_onnxruntime\\models\\ch_PP-OCRv4_det_infer.onnx",
+      "sha256": "d2a7720d45a54257208b1e13e36a8479894cb74155a5efe29462512d42f49da9",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "run_calls": 1,
+      "calls_by_phase": {
+        "document_extract": 1
+      },
+      "inference_ms": 1850.2144999802113
+    },
+    {
+      "model": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.venv\\Lib\\site-packages\\rapidocr_onnxruntime\\models\\ch_ppocr_mobile_v2.0_cls_infer.onnx",
+      "sha256": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "run_calls": 2,
+      "calls_by_phase": {
+        "document_extract": 2
+      },
+      "inference_ms": 16.868400009116158
+    },
+    {
+      "model": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.venv\\Lib\\site-packages\\rapidocr_onnxruntime\\models\\ch_PP-OCRv4_rec_infer.onnx",
+      "sha256": "48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "run_calls": 2,
+      "calls_by_phase": {
+        "document_extract": 2
+      },
+      "inference_ms": 4339.918299985584
+    }
+  ],
+  "ocr_engine": "RapidOCR",
+  "configured_use_det": true,
+  "configured_use_cls": true,
+  "configured_use_rec": true,
+  "recognized_segments": 12,
+  "trained_by_regulens": false
+}

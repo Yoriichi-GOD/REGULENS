@@ -1,0 +1,299 @@
+{
+  "source_kit": "REGULENS_Pixel_Noir_Codex_Kit",
+  "active_header": "moonlit-cherry-blossom-study.png",
+  "header_source": "assets/Moonlit Cherry Blossom Study.png",
+  "header_crop": "Responsive CSS cover crop; original source bytes retained",
+  "legacy_header_crop": [
+    560,
+    0,
+    1983,
+    405
+  ],
+  "header_reason": "Full-width study fills the header; no baked brand or additional cat overlay",
+  "sprites": [
+    {
+      "file": "01-ivy-book-stack.png",
+      "input_size": [
+        494,
+        350
+      ],
+      "output_size": [
+        494,
+        358
+      ],
+      "alpha_corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed_separate_fragments": 3,
+      "qa": "PASS_REVIEW_AT_DISPLAY_SIZE",
+      "method": "Largest primary alpha component; 4px transparent border; originals retained"
+    },
+    {
+      "file": "02-standing-rulebooks.png",
+      "input_size": [
+        490,
+        364
+      ],
+      "output_size": [
+        481,
+        371
+      ],
+      "alpha_corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed_separate_fragments": 1,
+      "qa": "PASS_REVIEW_AT_DISPLAY_SIZE",
+      "method": "Largest primary alpha component; 4px transparent border; originals retained"
+    },
+    {
+      "file": "03-ink-quill-and-letters.png",
+      "input_size": [
+        380,
+        351
+      ],
+      "output_size": [
+        380,
+        359
+      ],
+      "alpha_corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed_separate_fragments": 4,
+      "qa": "OMITTED_PRIMARY_CONTOUR_CLIPPED",
+      "method": "Largest primary alpha component; 4px transparent border; originals retained"
+    },
+    {
+      "file": "04-wax-sealed-dossier.png",
+      "input_size": [
+        435,
+        346
+      ],
+      "output_size": [
+        419,
+        237
+      ],
+      "alpha_corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed_separate_fragments": 4,
+      "qa": "PASS_REVIEW_AT_DISPLAY_SIZE",
+      "method": "Largest primary alpha component; 4px transparent border; originals retained"
+    },
+    {
+      "file": "05-archive-trunk-and-flowers.png",
+      "input_size": [
+        432,
+        350
+      ],
+      "output_size": [
+        435,
+        358
+      ],
+      "alpha_corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed_separate_fragments": 2,
+      "qa": "OMITTED_PRIMARY_CONTOUR_CLIPPED",
+      "method": "Largest primary alpha component; 4px transparent border; originals retained"
+    },
+    {
+      "file": "06-lantern-and-open-book.png",
+      "input_size": [
+        840,
+        370
+      ],
+      "output_size": [
+        847,
+        374
+      ],
+      "alpha_corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed_separate_fragments": 9,
+      "qa": "PASS_REVIEW_AT_DISPLAY_SIZE",
+      "method": "Largest primary alpha component; 4px transparent border; originals retained"
+    },
+    {
+      "file": "07-filebox-clock-and-ink.png",
+      "input_size": [
+        500,
+        317
+      ],
+      "output_size": [
+        505,
+        307
+      ],
+      "alpha_corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed_separate_fragments": 2,
+      "qa": "PASS_REVIEW_AT_DISPLAY_SIZE",
+      "method": "Largest primary alpha component; 4px transparent border; originals retained"
+    },
+    {
+      "file": "08-hot-drink-and-papers.png",
+      "input_size": [
+        453,
+        300
+      ],
+      "output_size": [
+        461,
+        307
+      ],
+      "alpha_corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed_separate_fragments": 0,
+      "qa": "OMITTED_PRIMARY_CONTOUR_CLIPPED",
+      "method": "Largest primary alpha component; 4px transparent border; originals retained"
+    },
+    {
+      "file": "09-globe-and-books.png",
+      "input_size": [
+        322,
+        367
+      ],
+      "output_size": [
+        329,
+        375
+      ],
+      "alpha_corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "removed_separate_fragments": 4,
+      "qa": "OMITTED_PRIMARY_CONTOUR_CLIPPED",
+      "method": "Largest primary alpha component; 4px transparent border; originals retained"
+    }
+  ],
+  "originals_modified": false,
+  "evidence_files_modified": false,
+  "outputs": [
+    {
+      "file": "bankers-lamp.png",
+      "bytes": 103920,
+      "sha256": "dfaec33dfed1af0f98520bc24da7d80fe11ca415b64a8806f91fd6eb7881fd81"
+    },
+    {
+      "file": "favicon.png",
+      "bytes": 8239,
+      "sha256": "4faf8889612a169481d3e50c2d0e70195c8f1d7e67741eafd5706401c229c22e"
+    },
+    {
+      "file": "header-archive.webp",
+      "bytes": 192322,
+      "sha256": "894b0361c74ec2155bacfb17a2409ade7fa32642347aef6eff4e302cdce54b79"
+    },
+    {
+      "file": "moonlit-cherry-blossom-study.png",
+      "bytes": 1972711,
+      "sha256": "ae809f0d08355a172b82a589eff2816cf8c3e0e0fc0a283bb877ec590e8faba0"
+    },
+    {
+      "file": "postal-camera-pixel-variant.png",
+      "bytes": 43366,
+      "sha256": "4c59b149f74d74999e40657886434f5cbe274d438ce7df5714615081f8eb9556"
+    },
+    {
+      "file": "red-postbox.png",
+      "bytes": 31769,
+      "sha256": "1f3c364928c66250f1da9c953124b3b286ab9192b31879c8fd39c3a0f7f92d60"
+    },
+    {
+      "file": "workspace-background.webp",
+      "bytes": 226326,
+      "sha256": "1b12ec6fe01654d4c53835fa724d9319ab84064ac85ca909c4c234521e4fcc80"
+    },
+    {
+      "file": "licenses\\ibm-plex-mono-OFL.txt",
+      "bytes": 5299,
+      "sha256": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f"
+    },
+    {
+      "file": "licenses\\ibm-plex-sans-OFL.txt",
+      "bytes": 4429,
+      "sha256": "d0283623ef57e722fd0eb688a8041589670c608ab780cd3612d06ba6f153d3fd"
+    },
+    {
+      "file": "licenses\\pixelify-sans-OFL.txt",
+      "bytes": 4393,
+      "sha256": "8ed5cd9e189e30dfdb0df2d5c2771556b50e9d502d899221328c3245caf8423c"
+    },
+    {
+      "file": "licenses\\silkscreen-OFL.txt",
+      "bytes": 4503,
+      "sha256": "5e647e94c4b72dc6c92dabfabb3c32225fbeff0f5f9e38db93c118b5bcb85d0c"
+    },
+    {
+      "file": "sprites\\01-ivy-book-stack.png",
+      "bytes": 251958,
+      "sha256": "ebd1fd88dd66a54ea5caf44b442dd63c4dec27639aae52f62bbbed22f548fd5e"
+    },
+    {
+      "file": "sprites\\02-standing-rulebooks.png",
+      "bytes": 272595,
+      "sha256": "eb859ddcb5f1fd981770f6f7fe0d679273975758360785d1542b825402ef4fa7"
+    },
+    {
+      "file": "sprites\\03-ink-quill-and-letters.png",
+      "bytes": 183656,
+      "sha256": "f6267ab58c198a346755f2394067bf57a162abca2de67a37418631fa615d1f90"
+    },
+    {
+      "file": "sprites\\04-wax-sealed-dossier.png",
+      "bytes": 173137,
+      "sha256": "a7a2fd780b113d5f6f90472be531c379cf37687f061305b2590fd9d65f295be0"
+    },
+    {
+      "file": "sprites\\05-archive-trunk-and-flowers.png",
+      "bytes": 227959,
+      "sha256": "2e28452618455efbc686996bdd886f6cd44d0223265133eecaab277369aceb5b"
+    },
+    {
+      "file": "sprites\\06-lantern-and-open-book.png",
+      "bytes": 432067,
+      "sha256": "de069fbb822753284e4a83f94665306e5b8ce45bd2467ab1ab52c8639eed4348"
+    },
+    {
+      "file": "sprites\\07-filebox-clock-and-ink.png",
+      "bytes": 224124,
+      "sha256": "b31b4f931b225d9141a92c660e78fcf145f83ef7bf0518bab18e3f8271b90de4"
+    },
+    {
+      "file": "sprites\\08-hot-drink-and-papers.png",
+      "bytes": 195740,
+      "sha256": "595eb35ef93f6ed63692c2bb05dad3d143f3ed4cb33348a964d182eaa2534ef4"
+    },
+    {
+      "file": "sprites\\09-globe-and-books.png",
+      "bytes": 200528,
+      "sha256": "729a2b591c963f38115899b0326fda38df5c6fcb67d8f7782eac73d1ec033aac"
+    }
+  ]
+}

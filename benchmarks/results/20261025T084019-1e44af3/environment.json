@@ -1,0 +1,9 @@
+{
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.14",
+  "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "logical_cores": 32,
+  "ram_gib": 23.05,
+  "engine": "RapidOCR ONNX CPU / heading+regex v1",
+  "dependency_lock_sha256": "2ae7bb9a1651470afe09f695a9660ae5627288d99a084fd00dfcb3e021053a70"
+}

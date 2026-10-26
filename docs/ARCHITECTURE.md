@@ -1,0 +1,15 @@
+# Architecture and decisions
+
+React/TypeScript/Vite renders an evidence workbench. FastAPI serves typed request schemas and JSON responses. SQLite persists institutions, applications, documents, historical validation runs, findings, issuer attempts, reviews, rule packs and sessions. Originals are SHA-256-addressed blobs outside the served frontend. A versioned migration registry and foreign keys are initialized at startup. JSON snapshots preserve flexible evidence payloads; this is not a production normalized analytical schema.
+
+Sequence: authenticate synthetic identity -> authorize institution -> validate upload size/extension/magic -> preserve original -> invoke isolated parser process with timeout -> extract real segments/field coordinates -> select active category/date rules -> compare mock historical records -> verify local signed issuer response -> save findings/run -> human action -> report. The API is synchronous for parsing/checks. A benchmark process is a separate background job. No distributed queue or resumable worker system is claimed.
+
+PDF text is preferred. Low-text PDF pages and raster inputs use RapidOCR ONNX on CPU. Heading classification and regex field extraction are transparent baselines. Bounding boxes are normalized against original page coordinates. A preview renders the original page and CSS positions the selected source box. There is no PDF.js selectable text layer, interactive rotation/compare tool or learned layout model. Unknown/missing critical fields require review. Reviewer corrections append interpretation snapshots; the original blob remains unchanged.
+
+Rule packs load from JSON into a persisted simulation revision. Policy admins can change statuses with a reason. Each run retains the exact policy snapshot and revision hash. DRAFT and SUPERSEDED entries are excluded. Missing requirements produce INCOMPLETE; other findings produce REQUIRES_REVIEW; no findings under an applicable simulation pack produce PRELIMINARY_COMPLETE. Missing applicable policy produces review, never completeness. These are review readiness states, not statutory decisions.
+
+MockIssuer signs canonical local response payloads with HMAC-SHA256 using a generated TEST_ONLY key in the protected runtime store. Matching those fictional records does not establish issuer identity. No source network request is initiated from document text. Live adapters fail closed.
+
+All substantive actions append audit events. Database triggers reject application-level audit UPDATE/DELETE and event hashes chain through prior events. An administrator with filesystem/database control can still alter the store. This is tamper detection, not immutable storage. SQLite and local process execution were chosen to close the demo before introducing cloud orchestration.
+
+The production-mode launcher serves UI/API on a single allocated loopback origin. Development mode allocates two ports and passes the actual API origin to Vite. API readiness is checked before discovery output is written. Requested-port collisions fail without process termination. Only owned processes are started/stopped.

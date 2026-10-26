@@ -1,0 +1,17 @@
+flowchart LR
+ Bytes[Original PDF PNG JPEG] --> Guards[Magic size page pixel and active-content guards]
+ Guards --> Page[PDF lines or RGB raster]
+ Page --> Gate{Embedded text sufficient?}
+ Gate -->|yes| Embedded[PyMuPDF text and boxes]
+ Gate -->|no| OCR[RapidOCR pretrained detection angle recognition on CPU]
+ Embedded --> Segments[Text page source boxes]
+ OCR --> Segments
+ Segments --> Class[Heading classification or UNKNOWN]
+ Segments --> Fields[Geometry-aware source rows and explicit date numeric values]
+ Class --> Checks[Submitted class and critical-field checks]
+ Fields --> Checks
+ Checks --> Leads[Duplicate bytes and explicit revision wording]
+ Leads --> Human[Unresolved evidence goes to human review]
+ Planned[Not implemented: learned forgery and PDF trust-chain verification]
+ classDef planned fill:#f4f6f8,stroke:#6c7a87,stroke-dasharray:8 5
+ class Planned planned

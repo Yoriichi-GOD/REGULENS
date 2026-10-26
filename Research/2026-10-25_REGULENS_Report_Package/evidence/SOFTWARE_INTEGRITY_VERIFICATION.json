@@ -1,0 +1,15 @@
+{
+  "source_evidence_unchanged": true,
+  "files_verified": 25,
+  "backend_unchanged": {
+    "backend\\db.py": true,
+    "backend\\issuer.py": true,
+    "backend\\main.py": true,
+    "backend\\processing.py": true,
+    "backend\\service.py": true,
+    "backend\\__init__.py": true,
+    "backend\\tests\\test_core.py": true
+  },
+  "test_store": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.runtime\\pixel-noir\\workflow-store-1792928121064299800",
+  "test_exit_code": 0
+}

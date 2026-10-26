@@ -1,0 +1,224 @@
+{
+  "run_id": "20261025T082431-1e44af3",
+  "started_at": "2026-10-25T08:24:31.391660+00:00",
+  "finished_at": "2026-10-25T08:24:49.156964+00:00",
+  "dataset_hash": "1e44af3db3868efbefea6a2b757f86aaad5592d33296138138679a1e9b720363",
+  "split": "validation",
+  "test_cases": 20,
+  "documents": 79,
+  "ocr_documents": 3,
+  "metrics": {
+    "status_accuracy": 1.0,
+    "status_macro_f1": 1.0,
+    "finding_precision": 1.0,
+    "finding_recall": 1.0,
+    "finding_f1": 1.0,
+    "field_exact_match": 0.9819168173598554,
+    "field_right": 543,
+    "field_total": 553,
+    "class_accuracy": 0.9873417721518988,
+    "field_value_cer_on_scans": 0.33798882681564246,
+    "field_value_wer_on_scans": 0.5555555555555556,
+    "evidence_link_rate": 1.0,
+    "evidence_refs": 40,
+    "false_live_verified": 0
+  },
+  "latency": {
+    "median_ms": 1.65940000442788,
+    "p95_ms": 4.288500000257045,
+    "n": 79,
+    "first_document_ms": 4.288500000257045
+  },
+  "comparisons": [
+    {
+      "name": "Embedded-text baseline",
+      "status_accuracy": 0.9,
+      "correct_cases": 18,
+      "finding_precision": 0.8823529411764706,
+      "finding_recall": 1.0,
+      "finding_f1": 0.9375,
+      "tp": 15,
+      "fp": 2,
+      "fn": 0,
+      "status_wilson_95": [
+        0.6989617935882066,
+        0.9721341060158468
+      ]
+    },
+    {
+      "name": "OCR + evidence checks",
+      "status_accuracy": 1.0,
+      "correct_cases": 20,
+      "finding_precision": 1.0,
+      "finding_recall": 1.0,
+      "finding_f1": 1.0,
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "status_wilson_95": [
+        0.8388698745050667,
+        1
+      ]
+    },
+    {
+      "name": "Ablation: no issuer source",
+      "status_accuracy": 0.9,
+      "correct_cases": 18,
+      "finding_precision": 1.0,
+      "finding_recall": 0.8,
+      "finding_f1": 0.8888888888888888,
+      "tp": 12,
+      "fp": 0,
+      "fn": 3,
+      "status_wilson_95": [
+        0.6989617935882066,
+        0.9721341060158468
+      ]
+    },
+    {
+      "name": "Ablation: no category filter",
+      "status_accuracy": 0.15,
+      "correct_cases": 3,
+      "finding_precision": 0.46875,
+      "finding_recall": 1.0,
+      "finding_f1": 0.6382978723404256,
+      "tp": 15,
+      "fp": 17,
+      "fn": 0,
+      "status_wilson_95": [
+        0.05236779195949584,
+        0.36042329588695743
+      ]
+    }
+  ],
+  "confusion_matrix": {
+    "PRELIMINARY_COMPLETE": {
+      "PRELIMINARY_COMPLETE": 8
+    },
+    "INCOMPLETE": {
+      "INCOMPLETE": 2
+    },
+    "REQUIRES_REVIEW": {
+      "REQUIRES_REVIEW": 10
+    }
+  },
+  "class_confusion_matrix": {
+    "EOA_LETTER": {
+      "EOA_LETTER": 21
+    },
+    "AFFIDAVIT": {
+      "AFFIDAVIT": 17,
+      "UNKNOWN": 1
+    },
+    "NOC": {
+      "NOC": 19
+    },
+    "ACCREDITATION_CERTIFICATE": {
+      "ACCREDITATION_CERTIFICATE": 20
+    },
+    "FLOOR_PLAN": {
+      "FLOOR_PLAN": 1
+    }
+  },
+  "errors": [],
+  "field_errors": [
+    {
+      "document_id": "syn_case_00072_AFFIDAVIT",
+      "case_id": "syn_case_00072",
+      "field": "programme",
+      "expected": "Computer Engineering",
+      "predicted": "ComputerEngineering",
+      "transform": "clean"
+    },
+    {
+      "document_id": "syn_case_00073_AFFIDAVIT",
+      "case_id": "syn_case_00073",
+      "field": "institution_name",
+      "expected": "Northstar Institute of Technology 073",
+      "predicted": "Northstar Instituteof Technology073",
+      "transform": "rotated"
+    },
+    {
+      "document_id": "syn_case_00073_AFFIDAVIT",
+      "case_id": "syn_case_00073",
+      "field": "programme",
+      "expected": "Computer Engineering",
+      "predicted": "ComputerEngineering",
+      "transform": "rotated"
+    },
+    {
+      "document_id": "syn_case_00074_AFFIDAVIT",
+      "case_id": "syn_case_00074",
+      "field": "academic_year",
+      "expected": "2026-27",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00074_AFFIDAVIT",
+      "case_id": "syn_case_00074",
+      "field": "approved_intake",
+      "expected": "120",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00074_AFFIDAVIT",
+      "case_id": "syn_case_00074",
+      "field": "institution_id",
+      "expected": "SYN-26261-INST-0074",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00074_AFFIDAVIT",
+      "case_id": "syn_case_00074",
+      "field": "institution_name",
+      "expected": "Aster Institute of Technology 074",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00074_AFFIDAVIT",
+      "case_id": "syn_case_00074",
+      "field": "programme",
+      "expected": "Computer Engineering",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00074_AFFIDAVIT",
+      "case_id": "syn_case_00074",
+      "field": "reference",
+      "expected": "SYN-REF-VALIDATION-0074-1",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00074_AFFIDAVIT",
+      "case_id": "syn_case_00074",
+      "field": "valid_through",
+      "expected": "2027-08-31",
+      "predicted": "",
+      "transform": "unreadable"
+    }
+  ],
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.14",
+    "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "logical_cores": 32,
+    "ram_gib": 23.05,
+    "engine": "RapidOCR ONNX CPU / heading+regex v1",
+    "dependency_lock_sha256": "cd61a8206608b61de4968dc9997d29003318bf6d9ebd165af28246eb872abefa"
+  },
+  "integrity": {
+    "status": "PASS",
+    "cases": 120,
+    "documents": 474,
+    "template_entity_hash_reference_leakage": 0,
+    "manifest_sha256": "1e44af3db3868efbefea6a2b757f86aaad5592d33296138138679a1e9b720363"
+  },
+  "elapsed_seconds": 18.121045112609863,
+  "limitations": "Synthetic procedural oracles; two held-out layouts, no human gold-label review, no real institution documents. CER/WER measure extracted field values on six scan fixtures, not full-page transcription. Evidence-link metric checks structure, not legal sufficiency. No model training or real-world compliance accuracy claim."
+}

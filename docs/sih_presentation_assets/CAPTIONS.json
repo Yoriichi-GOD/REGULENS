@@ -1,0 +1,72 @@
+[
+  {
+    "file": "charts/01_accuracy_comparison.svg",
+    "raw": "raw/01_accuracy_comparison.json",
+    "title": "Same files, better structured interpretation",
+    "caption": "Same 96 packages and 384 documents per engine. Fields use 2684 expected values. Original parser baseline; no legal or real-document accuracy claim.",
+    "evaluation_script": "benchmarks/challenge_v2.py",
+    "derivation_script": "scripts/build_benchmark_assets_v2.py",
+    "sample": "96 held-out packages;384 documents;field denominators given in raw data",
+    "synthetic": true
+  },
+  {
+    "file": "charts/02_extraction_latency.svg",
+    "raw": "raw/02_extraction_latency.json",
+    "title": "Measured extraction latency by document class",
+    "caption": "Candidate direct extract; quality mixes differ by class. Includes first OCR initialization and warm calls. Shared Windows CPU; not HTTP upload or human time.",
+    "evaluation_script": "benchmarks/challenge_v2.py",
+    "derivation_script": "scripts/build_benchmark_assets_v2.py",
+    "sample": "96 held-out packages;384 documents;field denominators given in raw data",
+    "synthetic": true
+  },
+  {
+    "file": "charts/03_validation_reliability.svg",
+    "raw": "raw/03_validation_reliability.json",
+    "title": "Validation reliability with explicit uncertainty",
+    "caption": "Binary task presence across 96 packages. Positive/negative counts in raw. Integrity includes absence/unreadability and lexical/duplicate leads; not genuine forgery detection.",
+    "evaluation_script": "benchmarks/challenge_v2.py",
+    "derivation_script": "scripts/build_benchmark_assets_v2.py",
+    "sample": "96 held-out packages;384 documents;field denominators given in raw data",
+    "synthetic": true
+  },
+  {
+    "file": "charts/04_document_confusion_matrix.svg",
+    "raw": "raw/04_document_confusion_matrix.json",
+    "title": "Document classification confusion matrix",
+    "caption": "384 synthetic held-out document records across five truth classes. Heading-region matching after OCR; UNKNOWN is retained. No learned document classifier was trained.",
+    "evaluation_script": "benchmarks/challenge_v2.py",
+    "derivation_script": "scripts/build_benchmark_assets_v2.py",
+    "sample": "96 held-out packages;384 documents;field denominators given in raw data",
+    "synthetic": true
+  },
+  {
+    "file": "charts/05_anomaly_outcomes.svg",
+    "raw": "raw/05_anomaly_outcomes.json",
+    "title": "What was detected, missed or flagged incorrectly",
+    "caption": "96 packages evaluated per binary task. Negative counts and precision/recall are in raw. Duplicate/revision wording is a review lead; no manipulated-image or authenticity score.",
+    "evaluation_script": "benchmarks/challenge_v2.py",
+    "derivation_script": "scripts/build_benchmark_assets_v2.py",
+    "sample": "96 held-out packages;384 documents;field denominators given in raw data",
+    "synthetic": true
+  },
+  {
+    "file": "charts/06_review_outcomes.svg",
+    "raw": "raw/06_review_outcomes.json",
+    "title": "Preliminary review outcomes remain distinct",
+    "caption": "96 predicted cases. Source-unavailable cases are a subset of officer review, not an extra readiness class. Preliminary complete is not statutory approval.",
+    "evaluation_script": "benchmarks/challenge_v2.py",
+    "derivation_script": "scripts/build_benchmark_assets_v2.py",
+    "sample": "96 held-out packages;384 documents;field denominators given in raw data",
+    "synthetic": true
+  },
+  {
+    "file": "charts/07_field_reliability.svg",
+    "raw": "raw/07_field_reliability.json",
+    "title": "Field reliability: strengths and remaining errors",
+    "caption": "Same 384 records. Significant spaces remain exact-match errors. Name/programme OCR spacing and character confusions persist; identifiers are never guessed. Raw gives field denominators.",
+    "evaluation_script": "benchmarks/challenge_v2.py",
+    "derivation_script": "scripts/build_benchmark_assets_v2.py",
+    "sample": "96 held-out packages;384 documents;field denominators given in raw data",
+    "synthetic": true
+  }
+]

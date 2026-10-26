@@ -1,0 +1,1238 @@
+{
+  "at": "2026-10-25T11:39:24.267Z",
+  "base_url": "http://127.0.0.1:50686",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "All eleven routes: local fonts, neutral dark surfaces and truthful disclosure",
+      "status": "PASS",
+      "elapsed_ms": 985
+    },
+    {
+      "name": "Global search and empty search work without inventing totals",
+      "status": "PASS",
+      "elapsed_ms": 857
+    },
+    {
+      "name": "Keyboard skip link preserves the route and focuses content",
+      "status": "PASS",
+      "elapsed_ms": 289
+    },
+    {
+      "name": "Scene focus mode persists through navigation and reload",
+      "status": "PASS",
+      "elapsed_ms": 351
+    },
+    {
+      "name": "Evidence pixels retain source response, normal rendering, zoom and highlights",
+      "status": "PASS",
+      "elapsed_ms": 423
+    },
+    {
+      "name": "Infrastructure waits for the real floor plan and opens its source case",
+      "status": "PASS",
+      "elapsed_ms": 364
+    },
+    {
+      "name": "Operational text meets 4.5 contrast on sampled solid surfaces",
+      "status": "PASS",
+      "elapsed_ms": 55
+    },
+    {
+      "name": "Five viewport sizes contain all routes; laptop evidence appears above fold",
+      "status": "PASS",
+      "elapsed_ms": 4863
+    },
+    {
+      "name": "Mobile navigation, Escape and dialog keep keyboard access",
+      "status": "PASS",
+      "elapsed_ms": 453
+    },
+    {
+      "name": "Reduced motion disables animation and decorative art stays inert",
+      "status": "PASS",
+      "elapsed_ms": 265
+    },
+    {
+      "name": "No browser errors, unexpected failed requests or remote runtime dependencies",
+      "status": "PASS",
+      "elapsed_ms": 0
+    }
+  ],
+  "errors": [],
+  "badResponses": [],
+  "expectedAuthResponses": [
+    {
+      "url": "http://127.0.0.1:50686/api/v1/me",
+      "status": 401,
+      "reason": "Initial synthetic session discovery before demo session creation"
+    }
+  ],
+  "external": [],
+  "geometry": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "/",
+      "scroll": 1920
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "/applications",
+      "scroll": 1920
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "/queue",
+      "scroll": 1920
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "/applications/APP-DEMO-018",
+      "scroll": 1920
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "/intelligence/APP-DEMO-018",
+      "scroll": 1920
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "/sources",
+      "scroll": 1920
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "/rulebook",
+      "scroll": 1920
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "/infrastructure",
+      "scroll": 1920
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "/benchmarks",
+      "scroll": 1920
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "/audit",
+      "scroll": 1920
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "route": "/settings",
+      "scroll": 1920
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/",
+      "scroll": 1440
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/applications",
+      "scroll": 1440
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/queue",
+      "scroll": 1440
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/applications/APP-DEMO-018",
+      "scroll": 1440
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/intelligence/APP-DEMO-018",
+      "scroll": 1440
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/sources",
+      "scroll": 1440
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/rulebook",
+      "scroll": 1440
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/infrastructure",
+      "scroll": 1440
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/benchmarks",
+      "scroll": 1440
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/audit",
+      "scroll": 1440
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "/settings",
+      "scroll": 1440
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "route": "/",
+      "scroll": 1366
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "route": "/applications",
+      "scroll": 1366
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "route": "/queue",
+      "scroll": 1366
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "route": "/applications/APP-DEMO-018",
+      "scroll": 1366
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "route": "/intelligence/APP-DEMO-018",
+      "scroll": 1366
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "route": "/sources",
+      "scroll": 1366
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "route": "/rulebook",
+      "scroll": 1366
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "route": "/infrastructure",
+      "scroll": 1366
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "route": "/benchmarks",
+      "scroll": 1366
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "route": "/audit",
+      "scroll": 1366
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "route": "/settings",
+      "scroll": 1366
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "route": "/",
+      "scroll": 1024
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "route": "/applications",
+      "scroll": 1024
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "route": "/queue",
+      "scroll": 1024
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "route": "/applications/APP-DEMO-018",
+      "scroll": 1024
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "route": "/intelligence/APP-DEMO-018",
+      "scroll": 1024
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "route": "/sources",
+      "scroll": 1024
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "route": "/rulebook",
+      "scroll": 1024
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "route": "/infrastructure",
+      "scroll": 1024
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "route": "/benchmarks",
+      "scroll": 1024
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "route": "/audit",
+      "scroll": 1024
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "route": "/settings",
+      "scroll": 1024
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "/",
+      "scroll": 390
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "/applications",
+      "scroll": 390
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "/queue",
+      "scroll": 390
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "/applications/APP-DEMO-018",
+      "scroll": 390
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "/intelligence/APP-DEMO-018",
+      "scroll": 390
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "/sources",
+      "scroll": 390
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "/rulebook",
+      "scroll": 390
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "/infrastructure",
+      "scroll": 390
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "/benchmarks",
+      "scroll": 390
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "/audit",
+      "scroll": 390
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "/settings",
+      "scroll": 390
+    }
+  ],
+  "contrasts": [
+    {
+      "selector": "case-meta",
+      "text": "IncompleteSYN-26261-INST-0003Preliminary review ready",
+      "foreground": "rgb(206, 183, 150)",
+      "background": [
+        7,
+        6,
+        5
+      ],
+      "ratio": 10.45
+    },
+    {
+      "selector": "rail-heading",
+      "text": "SUBMITTED EVIDENCE3",
+      "foreground": "rgb(211, 172, 119)",
+      "background": [
+        15,
+        12,
+        9
+      ],
+      "ratio": 9.23
+    },
+    {
+      "selector": "STRONG",
+      "text": "Eoa letter",
+      "foreground": "rgb(237, 215, 182)",
+      "background": [
+        15,
+        12,
+        9
+      ],
+      "ratio": 13.93
+    },
+    {
+      "selector": "SPAN",
+      "text": "1 page · PDF",
+      "foreground": "rgb(189, 165, 130)",
+      "background": [
+        15,
+        12,
+        9
+      ],
+      "ratio": 8.24
+    },
+    {
+      "selector": "STRONG",
+      "text": "Noc",
+      "foreground": "rgb(237, 215, 182)",
+      "background": [
+        15,
+        12,
+        9
+      ],
+      "ratio": 13.93
+    },
+    {
+      "selector": "SPAN",
+      "text": "1 page · PDF",
+      "foreground": "rgb(189, 165, 130)",
+      "background": [
+        15,
+        12,
+        9
+      ],
+      "ratio": 8.24
+    },
+    {
+      "selector": "STRONG",
+      "text": "Accreditation certificate",
+      "foreground": "rgb(237, 215, 182)",
+      "background": [
+        15,
+        12,
+        9
+      ],
+      "ratio": 13.93
+    },
+    {
+      "selector": "SPAN",
+      "text": "1 page · PDF",
+      "foreground": "rgb(189, 165, 130)",
+      "background": [
+        15,
+        12,
+        9
+      ],
+      "ratio": 8.24
+    },
+    {
+      "selector": "rail-heading",
+      "text": "REFERENCE RECORDS",
+      "foreground": "rgb(211, 172, 119)",
+      "background": [
+        15,
+        12,
+        9
+      ],
+      "ratio": 9.23
+    },
+    {
+      "selector": "file-label",
+      "text": "syn_case_00003_EOA_LETTER.pdf",
+      "foreground": "rgb(224, 189, 138)",
+      "background": [
+        16,
+        13,
+        9
+      ],
+      "ratio": 10.9
+    },
+    {
+      "selector": "viewer-pagination",
+      "text": "Page 1 of 1 Original",
+      "foreground": "rgb(213, 188, 150)",
+      "background": [
+        16,
+        13,
+        9
+      ],
+      "ratio": 10.58
+    },
+    {
+      "selector": "SPAN",
+      "text": "Institution id",
+      "foreground": "rgb(204, 177, 139)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 9.12
+    },
+    {
+      "selector": "STRONG",
+      "text": "SYN-26261-INST-0003",
+      "foreground": "rgb(243, 213, 166)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 13.27
+    },
+    {
+      "selector": "SMALL",
+      "text": "Source text",
+      "foreground": "rgb(189, 165, 128)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 7.9
+    },
+    {
+      "selector": "SPAN",
+      "text": "Institution name",
+      "foreground": "rgb(204, 177, 139)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 9.12
+    },
+    {
+      "selector": "STRONG",
+      "text": "Northstar Institute of Technology 003",
+      "foreground": "rgb(243, 213, 166)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 13.27
+    },
+    {
+      "selector": "SMALL",
+      "text": "Source text",
+      "foreground": "rgb(189, 165, 128)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 7.9
+    },
+    {
+      "selector": "SPAN",
+      "text": "Academic year",
+      "foreground": "rgb(204, 177, 139)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 9.12
+    },
+    {
+      "selector": "STRONG",
+      "text": "2026-27",
+      "foreground": "rgb(243, 213, 166)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 13.27
+    },
+    {
+      "selector": "SMALL",
+      "text": "Source text",
+      "foreground": "rgb(189, 165, 128)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 7.9
+    },
+    {
+      "selector": "SPAN",
+      "text": "Approved intake",
+      "foreground": "rgb(204, 177, 139)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 9.12
+    },
+    {
+      "selector": "STRONG",
+      "text": "120",
+      "foreground": "rgb(243, 213, 166)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 13.27
+    },
+    {
+      "selector": "SMALL",
+      "text": "Source text",
+      "foreground": "rgb(189, 165, 128)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 7.9
+    },
+    {
+      "selector": "SPAN",
+      "text": "Valid through",
+      "foreground": "rgb(204, 177, 139)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 9.12
+    },
+    {
+      "selector": "STRONG",
+      "text": "2027-08-31",
+      "foreground": "rgb(243, 213, 166)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 13.27
+    },
+    {
+      "selector": "SMALL",
+      "text": "Source text",
+      "foreground": "rgb(189, 165, 128)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 7.9
+    },
+    {
+      "selector": "SPAN",
+      "text": "Reference",
+      "foreground": "rgb(204, 177, 139)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 9.12
+    },
+    {
+      "selector": "STRONG",
+      "text": "SYN-REF-TRAIN-0003-0",
+      "foreground": "rgb(243, 213, 166)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 13.27
+    },
+    {
+      "selector": "SMALL",
+      "text": "Source text",
+      "foreground": "rgb(189, 165, 128)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 7.9
+    },
+    {
+      "selector": "SPAN",
+      "text": "Programme",
+      "foreground": "rgb(204, 177, 139)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 9.12
+    },
+    {
+      "selector": "STRONG",
+      "text": "Computer Engineering",
+      "foreground": "rgb(243, 213, 166)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 13.27
+    },
+    {
+      "selector": "SMALL",
+      "text": "Source text",
+      "foreground": "rgb(189, 165, 128)",
+      "background": [
+        23,
+        17,
+        11
+      ],
+      "ratio": 7.9
+    },
+    {
+      "selector": "trust-strip",
+      "text": "Preliminary scrutiny only",
+      "foreground": "rgb(214, 186, 146)",
+      "background": [
+        28,
+        21,
+        13
+      ],
+      "ratio": 9.72
+    },
+    {
+      "selector": "finding-type",
+      "text": "Missing document",
+      "foreground": "rgb(208, 173, 123)",
+      "background": [
+        15,
+        12,
+        9
+      ],
+      "ratio": 9.24
+    },
+    {
+      "selector": "H3",
+      "text": "Simulation checklist requires an affidavit.",
+      "foreground": "rgb(244, 213, 163)",
+      "background": [
+        15,
+        12,
+        9
+      ],
+      "ratio": 13.83
+    },
+    {
+      "selector": "SPAN",
+      "text": "Observed",
+      "foreground": "rgb(196, 172, 135)",
+      "background": [
+        16,
+        13,
+        9
+      ],
+      "ratio": 8.86
+    },
+    {
+      "selector": "B",
+      "text": "Not submitted or in mock record",
+      "foreground": "rgb(242, 214, 172)",
+      "background": [
+        16,
+        13,
+        9
+      ],
+      "ratio": 13.83
+    },
+    {
+      "selector": "SPAN",
+      "text": "Reference",
+      "foreground": "rgb(196, 172, 135)",
+      "background": [
+        16,
+        13,
+        9
+      ],
+      "ratio": 8.86
+    },
+    {
+      "selector": "B",
+      "text": "AFFIDAVIT",
+      "foreground": "rgb(242, 214, 172)",
+      "background": [
+        16,
+        13,
+        9
+      ],
+      "ratio": 13.83
+    },
+    {
+      "selector": "BUTTON",
+      "text": "Application record",
+      "foreground": "rgb(241, 198, 141)",
+      "background": [
+        39,
+        27,
+        15
+      ],
+      "ratio": 10.56
+    },
+    {
+      "selector": "review-button",
+      "text": "Review ",
+      "foreground": "rgb(242, 200, 141)",
+      "background": [
+        40,
+        27,
+        14
+      ],
+      "ratio": 10.71
+    },
+    {
+      "selector": "finding-type",
+      "text": "Expired",
+      "foreground": "rgb(208, 173, 123)",
+      "background": [
+        15,
+        12,
+        9
+      ],
+      "ratio": 9.24
+    },
+    {
+      "selector": "H3",
+      "text": "Submitted evidence has passed its stated validity date.",
+      "foreground": "rgb(244, 213, 163)",
+      "background": [
+        15,
+        12,
+        9
+      ],
+      "ratio": 13.83
+    },
+    {
+      "selector": "SPAN",
+      "text": "Observed",
+      "foreground": "rgb(196, 172, 135)",
+      "background": [
+        16,
+        13,
+        9
+      ],
+      "ratio": 8.86
+    },
+    {
+      "selector": "B",
+      "text": "2026-09-30",
+      "foreground": "rgb(242, 214, 172)",
+      "background": [
+        16,
+        13,
+        9
+      ],
+      "ratio": 13.83
+    },
+    {
+      "selector": "SPAN",
+      "text": "Reference",
+      "foreground": "rgb(196, 172, 135)",
+      "background": [
+        16,
+        13,
+        9
+      ],
+      "ratio": 8.86
+    },
+    {
+      "selector": "B",
+      "text": "2026-10-25",
+      "foreground": "rgb(242, 214, 172)",
+      "background": [
+        16,
+        13,
+        9
+      ],
+      "ratio": 13.83
+    },
+    {
+      "selector": "BUTTON",
+      "text": "Document · p.1",
+      "foreground": "rgb(241, 198, 141)",
+      "background": [
+        39,
+        27,
+        15
+      ],
+      "ratio": 10.56
+    },
+    {
+      "selector": "BUTTON",
+      "text": "Application record",
+      "foreground": "rgb(241, 198, 141)",
+      "background": [
+        39,
+        27,
+        15
+      ],
+      "ratio": 10.56
+    },
+    {
+      "selector": "review-button",
+      "text": "Review ",
+      "foreground": "rgb(242, 200, 141)",
+      "background": [
+        40,
+        27,
+        14
+      ],
+      "ratio": 10.71
+    },
+    {
+      "selector": "finding-type",
+      "text": "Mismatch detected",
+      "foreground": "rgb(208, 173, 123)",
+      "background": [
+        15,
+        12,
+        9
+      ],
+      "ratio": 9.24
+    },
+    {
+      "selector": "H3",
+      "text": "Declared intake differs from the mock historical approval re",
+      "foreground": "rgb(244, 213, 163)",
+      "background": [
+        15,
+        12,
+        9
+      ],
+      "ratio": 13.83
+    },
+    {
+      "selector": "SPAN",
+      "text": "Observed",
+      "foreground": "rgb(196, 172, 135)",
+      "background": [
+        16,
+        13,
+        9
+      ],
+      "ratio": 8.86
+    },
+    {
+      "selector": "B",
+      "text": "180",
+      "foreground": "rgb(242, 214, 172)",
+      "background": [
+        16,
+        13,
+        9
+      ],
+      "ratio": 13.83
+    },
+    {
+      "selector": "SPAN",
+      "text": "Reference",
+      "foreground": "rgb(196, 172, 135)",
+      "background": [
+        16,
+        13,
+        9
+      ],
+      "ratio": 8.86
+    },
+    {
+      "selector": "B",
+      "text": "120",
+      "foreground": "rgb(242, 214, 172)",
+      "background": [
+        16,
+        13,
+        9
+      ],
+      "ratio": 13.83
+    },
+    {
+      "selector": "BUTTON",
+      "text": "Document · p.1",
+      "foreground": "rgb(241, 198, 141)",
+      "background": [
+        39,
+        27,
+        15
+      ],
+      "ratio": 10.56
+    },
+    {
+      "selector": "BUTTON",
+      "text": "Application record",
+      "foreground": "rgb(241, 198, 141)",
+      "background": [
+        39,
+        27,
+        15
+      ],
+      "ratio": 10.56
+    },
+    {
+      "selector": "BUTTON",
+      "text": "Mock history",
+      "foreground": "rgb(241, 198, 141)",
+      "background": [
+        39,
+        27,
+        15
+      ],
+      "ratio": 10.56
+    },
+    {
+      "selector": "review-button",
+      "text": "Review ",
+      "foreground": "rgb(242, 200, 141)",
+      "background": [
+        40,
+        27,
+        14
+      ],
+      "ratio": 10.71
+    },
+    {
+      "selector": "finding-type",
+      "text": "Potential anomaly",
+      "foreground": "rgb(208, 173, 123)",
+      "background": [
+        15,
+        12,
+        9
+      ],
+      "ratio": 9.24
+    },
+    {
+      "selector": "H3",
+      "text": "Document explicitly marks a correction pending; issuer confi",
+      "foreground": "rgb(244, 213, 163)",
+      "background": [
+        15,
+        12,
+        9
+      ],
+      "ratio": 13.83
+    },
+    {
+      "selector": "SPAN",
+      "text": "Observed",
+      "foreground": "rgb(196, 172, 135)",
+      "background": [
+        16,
+        13,
+        9
+      ],
+      "ratio": 8.86
+    },
+    {
+      "selector": "B",
+      "text": "DECLARED_REVISION_INDICATOR",
+      "foreground": "rgb(242, 214, 172)",
+      "background": [
+        16,
+        13,
+        9
+      ],
+      "ratio": 13.83
+    },
+    {
+      "selector": "SPAN",
+      "text": "Reference",
+      "foreground": "rgb(196, 172, 135)",
+      "background": [
+        16,
+        13,
+        9
+      ],
+      "ratio": 8.86
+    },
+    {
+      "selector": "B",
+      "text": "Issuer confirmation",
+      "foreground": "rgb(242, 214, 172)",
+      "background": [
+        16,
+        13,
+        9
+      ],
+      "ratio": 13.83
+    },
+    {
+      "selector": "BUTTON",
+      "text": "Document · p.1",
+      "foreground": "rgb(241, 198, 141)",
+      "background": [
+        39,
+        27,
+        15
+      ],
+      "ratio": 10.56
+    },
+    {
+      "selector": "review-button",
+      "text": "Review ",
+      "foreground": "rgb(242, 200, 141)",
+      "background": [
+        40,
+        27,
+        14
+      ],
+      "ratio": 10.71
+    },
+    {
+      "selector": "P",
+      "text": "Human review is recorded with actor, reason and time.",
+      "foreground": "rgb(195, 171, 132)",
+      "background": [
+        22,
+        16,
+        8
+      ],
+      "ratio": 8.53
+    }
+  ],
+  "previewEvidence": {
+    "url": "/api/v1/documents/doc_a0a0d1f1e9f54638/pages/1/preview",
+    "sha256": "b61057441bcfa1c856615124eaf0d0a67df7c783e407a4c8ce294f72302e3602",
+    "rendering": {
+      "filter": "none",
+      "opacity": "1",
+      "imageRendering": "auto",
+      "mixBlendMode": "normal",
+      "ancestors": [
+        {
+          "tag": "IMG",
+          "filter": "none",
+          "opacity": "1"
+        },
+        {
+          "tag": "DIV",
+          "filter": "none",
+          "opacity": "1"
+        },
+        {
+          "tag": "DIV",
+          "filter": "none",
+          "opacity": "1"
+        },
+        {
+          "tag": "SECTION",
+          "filter": "none",
+          "opacity": "1"
+        },
+        {
+          "tag": "DIV",
+          "filter": "none",
+          "opacity": "1"
+        },
+        {
+          "tag": "MAIN",
+          "filter": "none",
+          "opacity": "1"
+        },
+        {
+          "tag": "DIV",
+          "filter": "none",
+          "opacity": "1"
+        },
+        {
+          "tag": "DIV",
+          "filter": "none",
+          "opacity": "1"
+        },
+        {
+          "tag": "DIV",
+          "filter": "none",
+          "opacity": "1"
+        },
+        {
+          "tag": "DIV",
+          "filter": "none",
+          "opacity": "1"
+        },
+        {
+          "tag": "BODY",
+          "filter": "none",
+          "opacity": "1"
+        },
+        {
+          "tag": "HTML",
+          "filter": "none",
+          "opacity": "1"
+        }
+      ]
+    }
+  },
+  "scope": "Local Chrome; five viewport sizes, eleven routes; sampled contrast is not a complete accessibility certification."
+}

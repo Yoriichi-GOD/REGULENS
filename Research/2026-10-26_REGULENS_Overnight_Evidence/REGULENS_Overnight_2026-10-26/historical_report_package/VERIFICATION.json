@@ -1,0 +1,646 @@
+{
+  "status": "PASS",
+  "author": "Saishreek Singh",
+  "private_report": true,
+  "new_experiments": false,
+  "checks_passed": 104,
+  "checks": [
+    {
+      "name": "Frozen population counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Dataset manifest hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Source manifest canonical content hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Seven fields per test document",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Strict field values and errors",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Field error chart counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cohort derivations",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Template split",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Timing alignment and medians",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Latency bucket counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/applications.jsonl",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/documents.jsonl",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/fields.jsonl",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/findings.jsonl",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/WALKTHROUGH_REPORT.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/SOFTWARE_INTEGRITY_VERIFICATION.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/SECURITY_THREAT_MODEL.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/requirements.lock",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/backend/__init__.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/backend/db.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/backend/issuer.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/backend/main.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/backend/processing.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/backend/service.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/backend/tests/test_core.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/benchmarks/run.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/policies/demo_rules.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/scripts/build_diagrams.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/scripts/clean_room_smoke.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/scripts/fetch_datasets.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/scripts/finalize_evidence.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/scripts/generate_benchmark.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/scripts/make_contact_sheets.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/scripts/plot_results.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/scripts/seed_demo.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/scripts/start_dev.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source-snapshot/scripts/validate_generated_data.py",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/ARCHITECTURE.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/CASE_STUDIES.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/COMPLETION_SCORECARD.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/EXPERIMENTAL_RESULTS.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/LIMITATIONS.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/MODEL_CARD.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/POLICY_PROVENANCE.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/summary.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/config.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/environment.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/failures.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/predictions.jsonl",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/source_manifest.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/dataset_manifest.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/RESULTS.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/BACKEND_TEST_RESULTS.xml",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/WORKFLOW_TEST_RESULTS.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Frozen copy evidence/PIXEL_NOIR_TEST_RESULTS.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Exactly six deliverables",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_Research_Paper PDF pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_Research_Paper PDF page size",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_Research_Paper visible author",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_Research_Paper rendered pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_JP1 PDF pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_JP1 PDF page size",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_JP1 visible author",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_JP1 rendered pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_Evidence PDF pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_Evidence PDF page size",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_Evidence visible author",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_Evidence rendered pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Word ZIP integrity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Word native text and tables",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Word figure images",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Word author confirmed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Word two column body",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Word plain title style",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_JP1 ZIP integrity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_JP1 slide/chart/workbook counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_JP1 native tables",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_JP1 chart 1 numerical agreement",
+      "passed": true,
+      "detail": [
+        0.9,
+        1.0
+      ]
+    },
+    {
+      "name": "REGULENS_JP1 chart 2 numerical agreement",
+      "passed": true,
+      "detail": [
+        0.983725135624,
+        0.987341772152
+      ]
+    },
+    {
+      "name": "REGULENS_JP1 chart 3 numerical agreement",
+      "passed": true,
+      "detail": [
+        0.341176470588,
+        0.527777777778
+      ]
+    },
+    {
+      "name": "REGULENS_JP1 chart 4 numerical agreement",
+      "passed": true,
+      "detail": [
+        0.9375,
+        1.0,
+        0.888888888889,
+        0.63829787234
+      ]
+    },
+    {
+      "name": "REGULENS_JP1 chart 5 numerical agreement",
+      "passed": true,
+      "detail": [
+        80.0,
+        0.0
+      ]
+    },
+    {
+      "name": "REGULENS_JP1 chart 6 numerical agreement",
+      "passed": true,
+      "detail": [
+        0.9,
+        1.0,
+        0.9,
+        0.15
+      ]
+    },
+    {
+      "name": "REGULENS_JP1 finalizer integrity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_JP1 first party import",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_Evidence ZIP integrity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_Evidence slide/chart/workbook counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_Evidence native tables",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_Evidence chart 1 numerical agreement",
+      "passed": true,
+      "detail": [
+        60.0,
+        20.0,
+        40.0
+      ]
+    },
+    {
+      "name": "REGULENS_Evidence chart 2 numerical agreement",
+      "passed": true,
+      "detail": [
+        42.0,
+        36.0,
+        38.0,
+        40.0,
+        2.0
+      ]
+    },
+    {
+      "name": "REGULENS_Evidence chart 3 numerical agreement",
+      "passed": true,
+      "detail": [
+        1.0,
+        0.987341772152,
+        0.983725135624,
+        1.0
+      ]
+    },
+    {
+      "name": "REGULENS_Evidence chart 4 numerical agreement",
+      "passed": true,
+      "detail": [
+        0.9,
+        1.0,
+        0.9,
+        0.15
+      ]
+    },
+    {
+      "name": "REGULENS_Evidence chart 5 numerical agreement",
+      "passed": true,
+      "detail": [
+        0.9375,
+        1.0,
+        0.888888888889,
+        0.63829787234
+      ]
+    },
+    {
+      "name": "REGULENS_Evidence chart 6 numerical agreement",
+      "passed": true,
+      "detail": [
+        4.0,
+        4.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "name": "REGULENS_Evidence chart 7 numerical agreement",
+      "passed": true,
+      "detail": [
+        1.0,
+        0.571428571429
+      ]
+    },
+    {
+      "name": "REGULENS_Evidence chart 8 numerical agreement",
+      "passed": true,
+      "detail": [
+        0.341176470588,
+        0.527777777778
+      ]
+    },
+    {
+      "name": "REGULENS_Evidence chart 9 numerical agreement",
+      "passed": true,
+      "detail": [
+        152.0,
+        0.0,
+        2.0,
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "name": "REGULENS_Evidence chart 10 numerical agreement",
+      "passed": true,
+      "detail": [
+        20.0,
+        12.0,
+        11.0
+      ]
+    },
+    {
+      "name": "REGULENS_Evidence finalizer integrity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "REGULENS_Evidence first party import",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "PowerPoint native edit and reopen",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Conservative table warning resolved natively",
+      "passed": true,
+      "detail": {
+        "table_bottom_pt": 490.5,
+        "footer_top_pt": 495
+      }
+    },
+    {
+      "name": "Unchanged format reference 2112.06343v2.pdf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Unchanged format reference Team SN Jaypee.pdf",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "visual_review": {
+    "engine": "Microsoft Word and PowerPoint 16; PDF pages rendered and inspected",
+    "paper_pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "jp1_slides": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "evidence_slides": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "native_chart_edit_reopen": "Passed on disposable copies of both final decks; originals unchanged"
+  },
+  "limits": [
+    "Frozen synthetic evidence and repeated exposed test; no real-world validity claim",
+    "Paper figures are embedded images; editable text and tables; source figure data retained",
+    "Single conservative evidence table geometry warning resolved by actual native bounds and visual inspection",
+    "Native Office rendering used because packaged LibreOffice is absent and artifact PDF font embedding unavailable"
+  ]
+}

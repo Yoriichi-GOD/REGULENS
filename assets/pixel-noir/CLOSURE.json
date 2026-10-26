@@ -1,0 +1,29 @@
+{
+  "at": "2026-10-25T11:40:19.657267+00:00",
+  "status": "VERIFIED_LOCAL",
+  "root": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens",
+  "live_ui": "http://127.0.0.1:50686",
+  "ready": true,
+  "theme_served": "Pixel Noir",
+  "backend_tests": 20,
+  "original_workflow_groups": 12,
+  "pixel_noir_acceptance_groups": 11,
+  "route_viewport_checks": 55,
+  "contrast_samples": 69,
+  "min_sampled_contrast": 7.9,
+  "source_evidence_unchanged": true,
+  "backend_unchanged": true,
+  "sprite_outputs": 9,
+  "sprites_accepted": 5,
+  "sprites_omitted": 4,
+  "delivery": {
+    "path": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\submissions\\regulens-pixel-noir.zip",
+    "size_bytes": 63474639,
+    "sha256": "964278719552be687ddf586158f33a0cd2877c73e77f79b3bb2b5e76c29daf8c",
+    "verified_files": 766,
+    "zip_integrity": "PASS"
+  },
+  "package_smoke": "PASS_WITH_EXISTING_PYTHON_ENVIRONMENT",
+  "public_deployment": false,
+  "remaining_scope": "Existing local synthetic prototype; live government connectors and PDF trust-chain validation remain unavailable."
+}

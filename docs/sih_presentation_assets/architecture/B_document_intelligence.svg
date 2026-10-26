@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<title>B  Document intelligence pipeline</title>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 Z" fill="#315676"/></marker></defs>
+<rect width="1600" height="900" fill="#ffffff"/>
+<text x="60" y="64" font-family="Arial,sans-serif" font-size="34" font-weight="bold" fill="#142839">B  Document intelligence pipeline</text>
+<text x="60" y="103" font-family="Arial,sans-serif" font-size="20" fill="#596976">REGULENS local prototype | 26 October 2026 | synthetic data and simulation policy</text>
+<path d="M370.0,237.5 L445.0,237.5" stroke="#315676" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<polygon points="445.0,237.5 434.0,232.5 434.0,242.5" fill="#315676"/>
+<path d="M755.0,237.5 L830.0,237.5" stroke="#315676" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<polygon points="830.0,237.5 819.0,232.5 819.0,242.5" fill="#315676"/>
+<path d="M1140.0,237.5 L1210.0,237.5" stroke="#315676" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<polygon points="1210.0,237.5 1199.0,232.5 1199.0,242.5" fill="#315676"/>
+<path d="M1375.0,310.0 L1185.0,435.0" stroke="#315676" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<polygon points="1185.0,435.0 1196.9376704120648,433.13130389498065 1191.4415053973019,424.77713307254123" fill="#315676"/>
+<path d="M830.0,507.5 L755.0,507.5" stroke="#315676" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<polygon points="755.0,507.5 766.0,512.5 766.0,502.5" fill="#315676"/>
+<path d="M445.0,507.5 L370.0,507.5" stroke="#315676" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+<polygon points="370.0,507.5 381.0,512.5 381.0,502.5" fill="#315676"/>
+<g id="input"><rect x="60" y="165" width="310" height="145" rx="6" fill="#F6FAFD" stroke="#315676" stroke-width="2"/><text x="77" y="196" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#142839">Original bytes</text>
+<text x="77" y="230" font-family="Arial,sans-serif" font-size="19" fill="#304455">PDF, PNG or JPEG</text>
+<text x="77" y="257" font-family="Arial,sans-serif" font-size="19" fill="#304455">No document-directed tools</text>
+<text x="77" y="284" font-family="Arial,sans-serif" font-size="19" fill="#304455">Reject active/encrypted PDFs</text>
+</g>
+<g id="page"><rect x="445" y="165" width="310" height="145" rx="6" fill="#F6FAFD" stroke="#315676" stroke-width="2"/><text x="462" y="196" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#142839">Page preparation</text>
+<text x="462" y="230" font-family="Arial,sans-serif" font-size="19" fill="#304455">Embedded PDF line geometry</text>
+<text x="462" y="257" font-family="Arial,sans-serif" font-size="19" fill="#304455">Low-text PDF rasterization</text>
+<text x="462" y="284" font-family="Arial,sans-serif" font-size="19" fill="#304455">Raster image loaded as RGB</text>
+</g>
+<g id="ocr"><rect x="830" y="165" width="310" height="145" rx="6" fill="#F6FAFD" stroke="#315676" stroke-width="2"/><text x="847" y="196" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#142839">Text route</text>
+<text x="847" y="230" font-family="Arial,sans-serif" font-size="19" fill="#304455">Embedded text preferred</text>
+<text x="847" y="257" font-family="Arial,sans-serif" font-size="19" fill="#304455">RapidOCR when raster / low text</text>
+<text x="847" y="284" font-family="Arial,sans-serif" font-size="19" fill="#304455">Detection, angle and recognition</text>
+</g>
+<g id="segments"><rect x="1210" y="165" width="330" height="145" rx="6" fill="#F6FAFD" stroke="#315676" stroke-width="2"/><text x="1227" y="196" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#142839">Source segments</text>
+<text x="1227" y="230" font-family="Arial,sans-serif" font-size="19" fill="#304455">Text, page, normalized boxes</text>
+<text x="1227" y="257" font-family="Arial,sans-serif" font-size="19" fill="#304455">OCR score is uncalibrated</text>
+<text x="1227" y="284" font-family="Arial,sans-serif" font-size="19" fill="#304455">No authenticity confidence</text>
+</g>
+<g id="classfields"><rect x="830" y="435" width="710" height="145" rx="6" fill="#F6FAFD" stroke="#315676" stroke-width="2"/><text x="847" y="466" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#142839">Classification and field extraction</text>
+<text x="847" y="500" font-family="Arial,sans-serif" font-size="19" fill="#304455">Heading source-region match; UNKNOWN remains explicit</text>
+<text x="847" y="527" font-family="Arial,sans-serif" font-size="19" fill="#304455">Seven field labels; slope-aware rows; explicit date and numeric forms</text>
+<text x="847" y="554" font-family="Arial,sans-serif" font-size="19" fill="#304455">Original recognized text, field values and source regions are retained</text>
+</g>
+<g id="checks"><rect x="445" y="435" width="310" height="145" rx="6" fill="#F6FAFD" stroke="#315676" stroke-width="2"/><text x="462" y="466" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#142839">Validation and leads</text>
+<text x="462" y="500" font-family="Arial,sans-serif" font-size="19" fill="#304455">ID / year / intake / expiry checks</text>
+<text x="462" y="527" font-family="Arial,sans-serif" font-size="19" fill="#304455">SHA256 duplicate bytes</text>
+<text x="462" y="554" font-family="Arial,sans-serif" font-size="19" fill="#304455">Explicit revision wording only</text>
+</g>
+<g id="output"><rect x="60" y="435" width="310" height="145" rx="6" fill="#F6FAFD" stroke="#315676" stroke-width="2"/><text x="77" y="466" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#142839">Evidence and review</text>
+<text x="77" y="500" font-family="Arial,sans-serif" font-size="19" fill="#304455">Missing critical fields: review</text>
+<text x="77" y="527" font-family="Arial,sans-serif" font-size="19" fill="#304455">Unavailable issuer: unresolved</text>
+<text x="77" y="554" font-family="Arial,sans-serif" font-size="19" fill="#304455">Human checks original evidence</text>
+</g>
+<g id="planned"><rect x="445" y="670" width="695" height="110" rx="6" fill="#F4F6F8" stroke="#6C7A87" stroke-width="2" stroke-dasharray="8 5"/><text x="462" y="701" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#142839">Outside implemented baseline</text>
+<text x="462" y="735" font-family="Arial,sans-serif" font-size="19" fill="#304455">No trained forgery model, PDF signature trust or authorized issuer</text>
+<text x="462" y="762" font-family="Arial,sans-serif" font-size="19" fill="#304455">Geometric preprocessing must demonstrate validation benefit first</text>
+</g>
+<text x="60" y="810" font-family="Arial,sans-serif" font-size="18" fill="#596976">The OCR route uses pretrained bundled models; no REGULENS model training or fine-tuning is performed.</text>
+<text x="60" y="838" font-family="Arial,sans-serif" font-size="18" fill="#596976">Candidate interpretation aligns source rows and explicit values; it does not guess OCR characters or establish authenticity.</text>
+</svg>

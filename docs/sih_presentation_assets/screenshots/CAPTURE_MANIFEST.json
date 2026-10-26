@@ -1,0 +1,118 @@
+{
+  "at": "2026-10-25T21:38:04.173Z",
+  "base_url": "http://127.0.0.1:53041",
+  "store": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.runtime\\overnight-20261026\\workflow-store",
+  "status": "PASS",
+  "captures": [
+    {
+      "file": "01_dashboard.png",
+      "url": "http://127.0.0.1:53041/#/",
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "description": "Actual local dashboard; overview totals reflect the isolated store, including test-created records.",
+      "actions": "Open /#/; wait for fonts and artwork.",
+      "observed_case_heading": [],
+      "source": "Actual Chromium rendering; isolated synthetic store"
+    },
+    {
+      "file": "02_complete_case.png",
+      "url": "http://127.0.0.1:53041/#/applications/APP-DEMO-001",
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "description": "Actual APP-DEMO-001 case entry and preliminary findings.",
+      "actions": "Open /#/applications/APP-DEMO-001.",
+      "observed_case_heading": [
+        "Extension of approval · AY 2026-27 · VERSION 1Aranya Institute of Technology 000Preliminary completeSYN-26261-INST-0000Preliminary review ready Export JSON PDF report Run checks"
+      ],
+      "source": "Actual Chromium rendering; isolated synthetic store"
+    },
+    {
+      "file": "03_case_summary.png",
+      "url": "http://127.0.0.1:53041/#/applications/APP-DEMO-018",
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "description": "Actual APP-DEMO-018 case entry and preliminary findings.",
+      "actions": "Open /#/applications/APP-DEMO-018.",
+      "observed_case_heading": [
+        "Extension of approval · AY 2026-27 · VERSION 1Northstar Institute of Technology 003IncompleteSYN-26261-INST-0003Preliminary review ready Export JSON PDF report Run checks"
+      ],
+      "source": "Actual Chromium rendering; isolated synthetic store"
+    },
+    {
+      "file": "07_source_unavailable.png",
+      "url": "http://127.0.0.1:53041/#/applications/APP-DEMO-027",
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "description": "Actual APP-DEMO-027 case entry and preliminary findings.",
+      "actions": "Open /#/applications/APP-DEMO-027.",
+      "observed_case_heading": [
+        "Extension of approval · AY 2026-27 · VERSION 1Aranya Institute of Technology 015Requires reviewSYN-26261-INST-0015Preliminary review ready Export JSON PDF report Run checks"
+      ],
+      "source": "Actual Chromium rendering; isolated synthetic store"
+    },
+    {
+      "file": "04_missing_document_checklist.png",
+      "url": "http://127.0.0.1:53041/#/applications/APP-DEMO-018",
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "description": "Readable required/submitted/missing checklist, with retained rule provenance.",
+      "actions": "APP-DEMO-018: missing-affidavit finding > Application record.",
+      "observed_case_heading": [
+        "Extension of approval · AY 2026-27 · VERSION 1Northstar Institute of Technology 003IncompleteSYN-26261-INST-0003Preliminary review ready Export JSON PDF report Run checks"
+      ],
+      "source": "Actual Chromium rendering; isolated synthetic store"
+    },
+    {
+      "file": "05_evidence_linked_expiry.png",
+      "url": "http://127.0.0.1:53041/#/applications/APP-DEMO-018",
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "description": "Selected expiry finding remains associated with the unfiltered original NOC date region. Strongest technical screenshot.",
+      "actions": "APP-DEMO-018: expiry finding > Document p.1.",
+      "observed_case_heading": [
+        "Extension of approval · AY 2026-27 · VERSION 1Northstar Institute of Technology 003IncompleteSYN-26261-INST-0003Preliminary review ready Export JSON PDF report Run checks"
+      ],
+      "source": "Actual Chromium rendering; isolated synthetic store"
+    },
+    {
+      "file": "06_plain_language_review.png",
+      "url": "http://127.0.0.1:53041/#/applications/APP-DEMO-018",
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "description": "Plain-language review outcomes explain that notes do not resolve the finding. No review saved.",
+      "actions": "APP-DEMO-018: missing-affidavit finding > Review.",
+      "observed_case_heading": [
+        "Extension of approval · AY 2026-27 · VERSION 1Northstar Institute of Technology 003IncompleteSYN-26261-INST-0003Preliminary review ready Export JSON PDF report Run checks"
+      ],
+      "source": "Actual Chromium rendering; isolated synthetic store"
+    },
+    {
+      "file": "08_simulation_rulebook.png",
+      "url": "http://127.0.0.1:53041/#/rulebook",
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "description": "Actual rulebook explicitly labels simulation interpretations.",
+      "actions": "Open /#/rulebook.",
+      "observed_case_heading": [],
+      "source": "Actual Chromium rendering; isolated synthetic store"
+    }
+  ],
+  "errors": [],
+  "notice": "Real application screenshots of fictional cases. Automated replay, not participant study. Report PDF is actual server export; PNG rendering is labelled separately."
+}

@@ -1,0 +1,31 @@
+{
+  "at": "2026-10-26T01:00:03.351854+00:00",
+  "status": "PASS",
+  "charts_reviewed": [
+    "01_accuracy_comparison.svg",
+    "02_extraction_latency.svg",
+    "03_validation_reliability.svg",
+    "04_document_confusion_matrix.svg",
+    "05_anomaly_outcomes.svg",
+    "06_review_outcomes.svg",
+    "07_field_reliability.svg"
+  ],
+  "architecture_reviewed": [
+    "A_system_architecture.svg",
+    "B_document_intelligence.svg",
+    "C_regulatory_decision.svg"
+  ],
+  "app_captures_reviewed": [
+    "01_dashboard.png",
+    "02_complete_case.png",
+    "03_case_summary.png",
+    "04_missing_document_checklist.png",
+    "05_evidence_linked_expiry.png",
+    "06_plain_language_review.png",
+    "07_source_unavailable.png",
+    "08_simulation_rulebook.png"
+  ],
+  "actual_pdf_pages": 2,
+  "pdf_render_source": "8a686031731e0a598fcec8d837985b4bbe75f902204a3214f0b2260e591bf21b",
+  "corrections": "Fixed figure legend/value overlap,stack labels,encoding subtitle and stale-case/early-preview capture races. No metrics changed. App document pixels remain unfiltered. Report is dense but text is legible/no clipping;not redesigned."
+}

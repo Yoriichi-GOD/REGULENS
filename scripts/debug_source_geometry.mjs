@@ -1,0 +1,8 @@
+import {chromium,expect} from '../frontend/node_modules/@playwright/test/index.mjs';import fs from 'node:fs/promises';
+const r=JSON.parse(await fs.readFile('.runtime/overnight-20261026/ports.json','utf8'));const b=await chromium.launch({channel:'chrome',headless:true});const page=await b.newPage({viewport:{width:1440,height:900}});
+for(const [width,height] of [[1440,900],[1366,768],[1024,900],[390,844]]){
+ await page.setViewportSize({width,height});await page.goto(r.ui_url+'/#/applications/APP-DEMO-018');await expect(page.getByRole('region',{name:'Case review summary'})).toBeVisible();await page.evaluate(()=>document.fonts.ready);
+ const f=page.locator('.finding-card').filter({hasText:'Submitted evidence has passed its stated validity date.'});await f.getByRole('button',{name:'Document · p.1',exact:true}).click();await expect(page.getByTestId('evidence-highlight')).toBeVisible();await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+ console.log(JSON.stringify(await page.evaluate(()=>{const box=s=>{const e=document.querySelector(s),b=e.getBoundingClientRect(),c=getComputedStyle(e);return {x:b.x,y:b.y,w:b.width,h:b.height,scrollTop:e.scrollTop,clientHeight:e.clientHeight,scrollHeight:e.scrollHeight,flex:c.flex,position:c.position,overflow:c.overflow}};return {width:innerWidth,scrollY,viewer:box('.viewer'),canvas:box('.page-canvas'),highlight:box('.evidence-highlight'),association:box('.source-association'),topbar:box('.topbar')}})));
+ await page.screenshot({path:'.runtime/overnight-20261026/review-flow/debug-'+width+'.png'});
+}await b.close();

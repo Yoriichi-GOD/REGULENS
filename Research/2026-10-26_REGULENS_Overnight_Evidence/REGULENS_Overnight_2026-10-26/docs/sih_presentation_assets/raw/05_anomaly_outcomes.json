@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "tn": 92,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0
+  },
+  "year": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "tn": 92,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0
+  },
+  "intake": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 0,
+    "tn": 84,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0
+  },
+  "duplicate_input": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "tn": 92,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0
+  },
+  "revision_indicator": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "tn": 92,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0
+  }
+}

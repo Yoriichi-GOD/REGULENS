@@ -1,0 +1,32 @@
+{
+  "missing_document": {
+    "tp": 8,
+    "fp": 0,
+    "fn": 0,
+    "tn": 88,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0
+  },
+  "all_discrepancies": {
+    "tp": 20,
+    "fp": 0,
+    "fn": 0,
+    "tn": 76,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0
+  },
+  "all_integrity": {
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "tn": 80,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0
+  }
+}

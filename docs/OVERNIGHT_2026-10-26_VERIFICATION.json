@@ -1,0 +1,180 @@
+{
+  "at": "2026-10-26T01:04:15.111817+00:00",
+  "status": "PASS_FOR_AUTHORIZED_SCOPE",
+  "question_coverage": {
+    "at": "2026-10-26T01:04:15.111310+00:00",
+    "status": "PASS",
+    "numbered_questions": 103,
+    "answered": 103,
+    "all_ids_present": true,
+    "parts": {
+      "1": {
+        "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+        "evidence": "103answers+25-row implementation matrix"
+      },
+      "2": {
+        "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+        "evidence": "A-D25requirements"
+      },
+      "3": {
+        "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+        "evidence": "15answers+3actual SVG/Mermaid diagrams"
+      },
+      "4": {
+        "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+        "evidence": "15answers+executed model trace+4approach comparisons"
+      },
+      "5": {
+        "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+        "evidence": "15answers+inventory/split/license/regen records"
+      },
+      "6": {
+        "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+        "evidence": "A-K140-row scorecard+raw predictions+limits"
+      },
+      "7": {
+        "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+        "evidence": "7editable measured charts+rawJSON/CSV/captions"
+      },
+      "8": {
+        "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+        "evidence": "13answers+12rule provenance rows+3examples"
+      },
+      "9": {
+        "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+        "evidence": "3cases x11facts+real captures+actual PDF"
+      },
+      "10": {
+        "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+        "evidence": "15answers+5risks+resource/tenant tests"
+      },
+      "11": {
+        "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+        "evidence": "10answers+3impact statements+human-study protocol"
+      },
+      "12": {
+        "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+        "evidence": "10answers+5ranked differentiators+SIH26262limits"
+      },
+      "13": {
+        "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+        "evidence": "17sections+assets+reproduction"
+      },
+      "14": {
+        "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+        "evidence": "Exactly6prescribed slide content briefs,noPPT"
+      }
+    },
+    "note": "Coverage is an editorial/checklist audit, not scientific validation. All unavailable measurements and institutional dependencies remain disclosed."
+  },
+  "figures": {
+    "charts": 7,
+    "diagrams": 3,
+    "mermaid_sources": 3,
+    "real_app_views": 8,
+    "report_pages": 2,
+    "visually_reviewed": true,
+    "limits": "Sampled visual review;SVG native text preserved. Export report remains dense;not redesigned after freeze."
+  },
+  "tests": {
+    "backend_passed": 42,
+    "review_flow_groups": 7,
+    "original_workflow_checks": 12,
+    "pixel_regression_groups": 11,
+    "route_viewport_combinations": 55,
+    "final_frontend_build": "PASS",
+    "original_runtime_desktop_mobile": "PASS"
+  },
+  "frozen_candidate_and_evaluator_unchanged": true,
+  "dataset_manifest_sha256": "a0cb68d246f4f0aec07f03fb4ebe1def489337f6bad306421293dc75ef3ef7f4",
+  "final_readiness": {
+    "baseline_correct": 75,
+    "candidate_correct": 95,
+    "applications": 96
+  },
+  "final_fields": {
+    "baseline_correct": 1858,
+    "candidate_correct": 2190,
+    "expected": 2684
+  },
+  "raw_benchmark_rows": 140,
+  "regeneration_exact_files": 954,
+  "original_domain_preservation": {
+    "migrations": {
+      "original_rows": 1,
+      "current_rows": 1,
+      "all_original_rows_unchanged": true
+    },
+    "institutions": {
+      "original_rows": 9,
+      "current_rows": 9,
+      "all_original_rows_unchanged": true
+    },
+    "applications": {
+      "original_rows": 9,
+      "current_rows": 9,
+      "all_original_rows_unchanged": true
+    },
+    "documents": {
+      "original_rows": 30,
+      "current_rows": 30,
+      "all_original_rows_unchanged": true
+    },
+    "findings": {
+      "original_rows": 65,
+      "current_rows": 65,
+      "all_original_rows_unchanged": true
+    },
+    "verifications": {
+      "original_rows": 49,
+      "current_rows": 49,
+      "all_original_rows_unchanged": true
+    },
+    "records": {
+      "original_rows": 9,
+      "current_rows": 9,
+      "all_original_rows_unchanged": true
+    },
+    "reviews": {
+      "original_rows": 3,
+      "current_rows": 3,
+      "all_original_rows_unchanged": true
+    },
+    "runs": {
+      "original_rows": 18,
+      "current_rows": 18,
+      "all_original_rows_unchanged": true
+    },
+    "sessions": {
+      "original_rows": 23,
+      "current_rows": 26,
+      "all_original_rows_unchanged": true
+    },
+    "rulepacks": {
+      "original_rows": 1,
+      "current_rows": 1,
+      "all_original_rows_unchanged": true
+    },
+    "audit": {
+      "original_rows": 145,
+      "current_rows": 148,
+      "all_original_rows_unchanged": true
+    }
+  },
+  "original_blob_hashes_preserved": 24,
+  "historical_files_preserved": 284,
+  "runtime": "http://127.0.0.1:50686/#/",
+  "commit": "NOT AVAILABLE:no Git repository",
+  "limits": [
+    "Synthetic procedural labels/shared renderer;no real-form gold set",
+    "All executable rules are simulation;no approved complete interpretation",
+    "No genuine forgery/authorized issuer/PKI/QR or human-time baseline",
+    "Name/programme errors and4partial mock matches disclosed",
+    "No production authentication/encryption/retention/read-audit/container/load proof"
+  ],
+  "archive_status": "Final archive integrity and SHA256 recorded separately in Research/2026-10-26_REGULENS_Overnight_Evidence/VERIFICATION.json;no recursive self-hash.",
+  "closure_at": "2026-10-26T01:04:15.208463+00:00",
+  "heartbeat_status": "PAUSED_CONFIRMED",
+  "template_generalization_limit": "Parameterized template IDs disjoint;alias/font/renderer families shared. No independent real-template-family generalization established.",
+  "temporary_server": "Owned isolated verification server stopped after tests;normal original-store app remains active."
+}

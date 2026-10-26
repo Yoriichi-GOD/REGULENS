@@ -1,0 +1,83 @@
+{
+  "at": "2026-10-25T11:34:33.490Z",
+  "routes": [
+    {
+      "route": "/",
+      "heading": "Review operations",
+      "links": 16,
+      "buttons": 1,
+      "status": "RENDERED"
+    },
+    {
+      "route": "/applications",
+      "heading": "Applications",
+      "links": 18,
+      "buttons": 8,
+      "status": "RENDERED"
+    },
+    {
+      "route": "/queue",
+      "heading": "Review queue",
+      "links": 14,
+      "buttons": 8,
+      "status": "RENDERED"
+    },
+    {
+      "route": "/applications/APP-DEMO-018",
+      "heading": "Northstar Institute of Technology 003",
+      "links": 6,
+      "buttons": 36,
+      "status": "RENDERED"
+    },
+    {
+      "route": "/intelligence/APP-DEMO-018",
+      "heading": "Northstar Institute of Technology 003",
+      "links": 6,
+      "buttons": 36,
+      "status": "RENDERED"
+    },
+    {
+      "route": "/sources",
+      "heading": "Verify the source. Preserve the uncertainty.",
+      "links": 0,
+      "buttons": 36,
+      "status": "RENDERED"
+    },
+    {
+      "route": "/rulebook",
+      "heading": "Rules you can trace.",
+      "links": 2,
+      "buttons": 13,
+      "status": "RENDERED"
+    },
+    {
+      "route": "/infrastructure",
+      "heading": "Submitted plans. Bounded conclusions.",
+      "links": 1,
+      "buttons": 0,
+      "status": "RENDERED"
+    },
+    {
+      "route": "/benchmarks",
+      "heading": "Measured. Reproducible. Scoped.",
+      "links": 0,
+      "buttons": 1,
+      "status": "RENDERED"
+    },
+    {
+      "route": "/audit",
+      "heading": "A reviewable chain of actions.",
+      "links": 0,
+      "buttons": 143,
+      "status": "RENDERED"
+    },
+    {
+      "route": "/settings",
+      "heading": "Clear boundaries by design.",
+      "links": 0,
+      "buttons": 0,
+      "status": "RENDERED"
+    }
+  ],
+  "errors": []
+}

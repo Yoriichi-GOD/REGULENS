@@ -1,0 +1,15 @@
+{
+  "source": {
+    "dataset": "nielsr/funsd",
+    "card": "https://huggingface.co/datasets/nielsr/funsd/raw/main/README.md",
+    "license": "REVIEW_REQUIRED",
+    "purpose": "Noisy forms. Does not establish AICTE performance."
+  },
+  "at": "2026-10-25T08:30:06.452264+00:00",
+  "requested_samples": 2,
+  "downloaded_samples": 0,
+  "redistribution": "Not bundled",
+  "mode": "metadata-only",
+  "card_sha256": "4a13ee5ca5538f4566dbbc74d61ea5a3cc3dac68bddfe6c9bd7137e006552e55",
+  "status": "METADATA_ACQUIRED_NO_SAMPLES"
+}

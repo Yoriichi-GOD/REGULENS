@@ -1,0 +1,5 @@
+name,status_accuracy,correct_cases,finding_precision,finding_recall,finding_f1,tp,fp,fn,status_wilson_95
+Embedded-text baseline,0.9,36,0.8823529411764706,1.0,0.9375,30,4,0,"[0.7694792561952611, 0.9604211124044252]"
+OCR + evidence checks,1.0,40,1.0,1.0,1.0,30,0,0,"[0.9123754607496077, 1]"
+Ablation: no issuer source,0.9,36,1.0,0.8,0.8888888888888888,24,0,6,"[0.7694792561952611, 0.9604211124044252]"
+Ablation: no category filter,0.15,6,0.46875,1.0,0.6382978723404256,30,34,0,"[0.07061091708507435, 0.2907262603902003]"

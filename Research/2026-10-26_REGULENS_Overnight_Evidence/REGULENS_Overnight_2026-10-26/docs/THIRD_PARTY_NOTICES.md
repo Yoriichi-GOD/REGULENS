@@ -1,0 +1,7 @@
+# Distribution review notes
+
+No project-wide license was selected or changed on the user's behalf. Original code remains subject to the owner's licensing decision. Third-party packages and model weights retain their own terms. Exact installed package versions, declared license metadata, project references and ONNX model hashes are in THIRD_PARTY_METADATA.json. Metadata is an inventory, not a legal compatibility opinion.
+
+Review PyMuPDF's AGPL/commercial terms before distributing or hosting a derivative application. RapidOCR and its bundled models, ONNX Runtime, OpenCV, ReportLab, Pillow, FastAPI, Matplotlib and cryptography require their respective notices and terms. React, Vite, Lucide and transitive browser packages are in frontend/package-lock.json. Pixel Noir bundles Pixelify Sans, Silkscreen, IBM Plex Sans and IBM Plex Mono through the pinned Fontsource packages in frontend/package-lock.json. Their OFL notices are included in frontend/public/regulens/pixel-noir/licenses/. No remote font service is requested by the built interface. The user-supplied Pixel Noir art kit is retained as its provenance; no broader artwork redistribution rights are asserted here.
+
+The APH PDF is a government-hosted reference with a recorded hash; this project does not claim its authorship or endorsement. No external benchmark images are included. Publisher dataset cards were inspected; no automatic terms acceptance or unrestricted dataset redistribution is asserted.

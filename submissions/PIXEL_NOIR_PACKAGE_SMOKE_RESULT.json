@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "archive": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\submissions\\regulens-pixel-noir.zip",
+  "extracted_to": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.runtime\\pixel-noir\\package-smoke-1792928387262822900",
+  "fresh_store_result": {
+    "status": "PASS",
+    "fresh_store": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.runtime\\pixel-noir\\package-smoke-1792928387262822900\\.runtime\\clean-room-1792928388702797400",
+    "computed_applications": 6,
+    "golden_cases": {
+      "APP-DEMO-001": "PRELIMINARY_COMPLETE",
+      "APP-DEMO-018": "INCOMPLETE",
+      "APP-DEMO-027": "REQUIRES_REVIEW"
+    },
+    "occupied_port_preserved": true,
+    "pdf_report": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.runtime\\pixel-noir\\package-smoke-1792928387262822900\\.runtime\\clean-room-1792928388702797400\\sample_report.pdf",
+    "ocr_documents_parsed": 1,
+    "ocr_institution_id_extracted": true
+  },
+  "frontend_static_assets_served": [
+    {
+      "url": "/regulens/pixel-noir/favicon.png",
+      "bytes": 8239
+    },
+    {
+      "url": "/assets/index-DkSdnrnv.js",
+      "bytes": 327126
+    },
+    {
+      "url": "/assets/index-6NqKO96B.css",
+      "bytes": 81115
+    },
+    {
+      "url": "/regulens/pixel-noir/header-archive.webp",
+      "bytes": 192322
+    },
+    {
+      "url": "/regulens/pixel-noir/workspace-background.webp",
+      "bytes": 226326
+    },
+    {
+      "url": "/regulens/pixel-noir/postal-camera-pixel-variant.png",
+      "bytes": 43366
+    },
+    {
+      "url": "/regulens/pixel-noir/sprites/06-lantern-and-open-book.png",
+      "bytes": 432067
+    }
+  ],
+  "nine_sprite_outputs": true,
+  "original_kit_included": true,
+  "dependency_scope": "Existing verified Python environment; no fresh OS/package installation was repeated.",
+  "archive_sha256": "964278719552be687ddf586158f33a0cd2877c73e77f79b3bb2b5e76c29daf8c"
+}

@@ -1,0 +1,120 @@
+{"application_id": "syn_case_00000", "expected": []}
+{"application_id": "syn_case_00001", "expected": ["required_document:MISSING_DOCUMENT"]}
+{"application_id": "syn_case_00002", "expected": []}
+{"application_id": "syn_case_00003", "expected": ["expiry:EXPIRED"]}
+{"application_id": "syn_case_00004", "expected": ["year:YEAR_REVIEW_REQUIRED"]}
+{"application_id": "syn_case_00005", "expected": ["identity:MISMATCH_DETECTED", "issuer:MISMATCH_DETECTED"]}
+{"application_id": "syn_case_00006", "expected": []}
+{"application_id": "syn_case_00007", "expected": []}
+{"application_id": "syn_case_00008", "expected": ["intake:MISMATCH_DETECTED"]}
+{"application_id": "syn_case_00009", "expected": ["infrastructure:PHYSICAL_INSPECTION_REQUIRED", "intake:INTAKE_CHANGE_REQUIRES_REVIEW"]}
+{"application_id": "syn_case_00010", "expected": ["intake:INTAKE_CHANGE_REQUIRES_REVIEW", "required_document:MISSING_DOCUMENT"]}
+{"application_id": "syn_case_00011", "expected": []}
+{"application_id": "syn_case_00012", "expected": []}
+{"application_id": "syn_case_00013", "expected": []}
+{"application_id": "syn_case_00014", "expected": ["integrity:EXTRACTION_INCONCLUSIVE"]}
+{"application_id": "syn_case_00015", "expected": ["issuer:SOURCE_UNAVAILABLE"]}
+{"application_id": "syn_case_00016", "expected": ["issuer:MISMATCH_DETECTED"]}
+{"application_id": "syn_case_00017", "expected": ["integrity:DUPLICATE_INPUT"]}
+{"application_id": "syn_case_00018", "expected": ["integrity:POTENTIAL_ANOMALY"]}
+{"application_id": "syn_case_00019", "expected": []}
+{"application_id": "syn_case_00020", "expected": []}
+{"application_id": "syn_case_00021", "expected": ["required_document:MISSING_DOCUMENT"]}
+{"application_id": "syn_case_00022", "expected": []}
+{"application_id": "syn_case_00023", "expected": ["expiry:EXPIRED"]}
+{"application_id": "syn_case_00024", "expected": ["year:YEAR_REVIEW_REQUIRED"]}
+{"application_id": "syn_case_00025", "expected": ["identity:MISMATCH_DETECTED", "issuer:MISMATCH_DETECTED"]}
+{"application_id": "syn_case_00026", "expected": []}
+{"application_id": "syn_case_00027", "expected": []}
+{"application_id": "syn_case_00028", "expected": ["intake:MISMATCH_DETECTED"]}
+{"application_id": "syn_case_00029", "expected": ["infrastructure:PHYSICAL_INSPECTION_REQUIRED", "intake:INTAKE_CHANGE_REQUIRES_REVIEW"]}
+{"application_id": "syn_case_00030", "expected": ["intake:INTAKE_CHANGE_REQUIRES_REVIEW", "required_document:MISSING_DOCUMENT"]}
+{"application_id": "syn_case_00031", "expected": []}
+{"application_id": "syn_case_00032", "expected": []}
+{"application_id": "syn_case_00033", "expected": []}
+{"application_id": "syn_case_00034", "expected": ["integrity:EXTRACTION_INCONCLUSIVE"]}
+{"application_id": "syn_case_00035", "expected": ["issuer:SOURCE_UNAVAILABLE"]}
+{"application_id": "syn_case_00036", "expected": ["issuer:MISMATCH_DETECTED"]}
+{"application_id": "syn_case_00037", "expected": ["integrity:DUPLICATE_INPUT"]}
+{"application_id": "syn_case_00038", "expected": ["integrity:POTENTIAL_ANOMALY"]}
+{"application_id": "syn_case_00039", "expected": []}
+{"application_id": "syn_case_00040", "expected": []}
+{"application_id": "syn_case_00041", "expected": ["required_document:MISSING_DOCUMENT"]}
+{"application_id": "syn_case_00042", "expected": []}
+{"application_id": "syn_case_00043", "expected": ["expiry:EXPIRED"]}
+{"application_id": "syn_case_00044", "expected": ["year:YEAR_REVIEW_REQUIRED"]}
+{"application_id": "syn_case_00045", "expected": ["identity:MISMATCH_DETECTED", "issuer:MISMATCH_DETECTED"]}
+{"application_id": "syn_case_00046", "expected": []}
+{"application_id": "syn_case_00047", "expected": []}
+{"application_id": "syn_case_00048", "expected": ["intake:MISMATCH_DETECTED"]}
+{"application_id": "syn_case_00049", "expected": ["infrastructure:PHYSICAL_INSPECTION_REQUIRED", "intake:INTAKE_CHANGE_REQUIRES_REVIEW"]}
+{"application_id": "syn_case_00050", "expected": ["intake:INTAKE_CHANGE_REQUIRES_REVIEW", "required_document:MISSING_DOCUMENT"]}
+{"application_id": "syn_case_00051", "expected": []}
+{"application_id": "syn_case_00052", "expected": []}
+{"application_id": "syn_case_00053", "expected": []}
+{"application_id": "syn_case_00054", "expected": ["integrity:EXTRACTION_INCONCLUSIVE"]}
+{"application_id": "syn_case_00055", "expected": ["issuer:SOURCE_UNAVAILABLE"]}
+{"application_id": "syn_case_00056", "expected": ["issuer:MISMATCH_DETECTED"]}
+{"application_id": "syn_case_00057", "expected": ["integrity:DUPLICATE_INPUT"]}
+{"application_id": "syn_case_00058", "expected": ["integrity:POTENTIAL_ANOMALY"]}
+{"application_id": "syn_case_00059", "expected": []}
+{"application_id": "syn_case_00060", "expected": []}
+{"application_id": "syn_case_00061", "expected": ["required_document:MISSING_DOCUMENT"]}
+{"application_id": "syn_case_00062", "expected": []}
+{"application_id": "syn_case_00063", "expected": ["expiry:EXPIRED"]}
+{"application_id": "syn_case_00064", "expected": ["year:YEAR_REVIEW_REQUIRED"]}
+{"application_id": "syn_case_00065", "expected": ["identity:MISMATCH_DETECTED", "issuer:MISMATCH_DETECTED"]}
+{"application_id": "syn_case_00066", "expected": []}
+{"application_id": "syn_case_00067", "expected": []}
+{"application_id": "syn_case_00068", "expected": ["intake:MISMATCH_DETECTED"]}
+{"application_id": "syn_case_00069", "expected": ["infrastructure:PHYSICAL_INSPECTION_REQUIRED", "intake:INTAKE_CHANGE_REQUIRES_REVIEW"]}
+{"application_id": "syn_case_00070", "expected": ["intake:INTAKE_CHANGE_REQUIRES_REVIEW", "required_document:MISSING_DOCUMENT"]}
+{"application_id": "syn_case_00071", "expected": []}
+{"application_id": "syn_case_00072", "expected": []}
+{"application_id": "syn_case_00073", "expected": []}
+{"application_id": "syn_case_00074", "expected": ["integrity:EXTRACTION_INCONCLUSIVE"]}
+{"application_id": "syn_case_00075", "expected": ["issuer:SOURCE_UNAVAILABLE"]}
+{"application_id": "syn_case_00076", "expected": ["issuer:MISMATCH_DETECTED"]}
+{"application_id": "syn_case_00077", "expected": ["integrity:DUPLICATE_INPUT"]}
+{"application_id": "syn_case_00078", "expected": ["integrity:POTENTIAL_ANOMALY"]}
+{"application_id": "syn_case_00079", "expected": []}
+{"application_id": "syn_case_00080", "expected": []}
+{"application_id": "syn_case_00081", "expected": ["required_document:MISSING_DOCUMENT"]}
+{"application_id": "syn_case_00082", "expected": []}
+{"application_id": "syn_case_00083", "expected": ["expiry:EXPIRED"]}
+{"application_id": "syn_case_00084", "expected": ["year:YEAR_REVIEW_REQUIRED"]}
+{"application_id": "syn_case_00085", "expected": ["identity:MISMATCH_DETECTED", "issuer:MISMATCH_DETECTED"]}
+{"application_id": "syn_case_00086", "expected": []}
+{"application_id": "syn_case_00087", "expected": []}
+{"application_id": "syn_case_00088", "expected": ["intake:MISMATCH_DETECTED"]}
+{"application_id": "syn_case_00089", "expected": ["infrastructure:PHYSICAL_INSPECTION_REQUIRED", "intake:INTAKE_CHANGE_REQUIRES_REVIEW"]}
+{"application_id": "syn_case_00090", "expected": ["intake:INTAKE_CHANGE_REQUIRES_REVIEW", "required_document:MISSING_DOCUMENT"]}
+{"application_id": "syn_case_00091", "expected": []}
+{"application_id": "syn_case_00092", "expected": []}
+{"application_id": "syn_case_00093", "expected": []}
+{"application_id": "syn_case_00094", "expected": ["integrity:EXTRACTION_INCONCLUSIVE"]}
+{"application_id": "syn_case_00095", "expected": ["issuer:SOURCE_UNAVAILABLE"]}
+{"application_id": "syn_case_00096", "expected": ["issuer:MISMATCH_DETECTED"]}
+{"application_id": "syn_case_00097", "expected": ["integrity:DUPLICATE_INPUT"]}
+{"application_id": "syn_case_00098", "expected": ["integrity:POTENTIAL_ANOMALY"]}
+{"application_id": "syn_case_00099", "expected": []}
+{"application_id": "syn_case_00100", "expected": []}
+{"application_id": "syn_case_00101", "expected": ["required_document:MISSING_DOCUMENT"]}
+{"application_id": "syn_case_00102", "expected": []}
+{"application_id": "syn_case_00103", "expected": ["expiry:EXPIRED"]}
+{"application_id": "syn_case_00104", "expected": ["year:YEAR_REVIEW_REQUIRED"]}
+{"application_id": "syn_case_00105", "expected": ["identity:MISMATCH_DETECTED", "issuer:MISMATCH_DETECTED"]}
+{"application_id": "syn_case_00106", "expected": []}
+{"application_id": "syn_case_00107", "expected": []}
+{"application_id": "syn_case_00108", "expected": ["intake:MISMATCH_DETECTED"]}
+{"application_id": "syn_case_00109", "expected": ["infrastructure:PHYSICAL_INSPECTION_REQUIRED", "intake:INTAKE_CHANGE_REQUIRES_REVIEW"]}
+{"application_id": "syn_case_00110", "expected": ["intake:INTAKE_CHANGE_REQUIRES_REVIEW", "required_document:MISSING_DOCUMENT"]}
+{"application_id": "syn_case_00111", "expected": []}
+{"application_id": "syn_case_00112", "expected": []}
+{"application_id": "syn_case_00113", "expected": []}
+{"application_id": "syn_case_00114", "expected": ["integrity:EXTRACTION_INCONCLUSIVE"]}
+{"application_id": "syn_case_00115", "expected": ["issuer:SOURCE_UNAVAILABLE"]}
+{"application_id": "syn_case_00116", "expected": ["issuer:MISMATCH_DETECTED"]}
+{"application_id": "syn_case_00117", "expected": ["integrity:DUPLICATE_INPUT"]}
+{"application_id": "syn_case_00118", "expected": ["integrity:POTENTIAL_ANOMALY"]}
+{"application_id": "syn_case_00119", "expected": []}

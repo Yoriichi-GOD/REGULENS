@@ -1,0 +1,48 @@
+INFO:     Started server process [47992]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:65426 (Press CTRL+C to quit)
+INFO:     127.0.0.1:65427 - "GET /health/ready HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/demo/session HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_593e50d3d86d4c20/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_593e50d3d86d4c20/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_593e50d3d86d4c20/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_593e50d3d86d4c20/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_593e50d3d86d4c20/validate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "GET /api/v1/applications/APP_593e50d3d86d4c20/report.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_f67e7b9dccff4b77/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_f67e7b9dccff4b77/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_f67e7b9dccff4b77/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_f67e7b9dccff4b77/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_f67e7b9dccff4b77/validate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "GET /api/v1/applications/APP_f67e7b9dccff4b77/report.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_5a310e31bcb14850/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_5a310e31bcb14850/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_5a310e31bcb14850/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_5a310e31bcb14850/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_5a310e31bcb14850/validate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "GET /api/v1/applications/APP_5a310e31bcb14850/report.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_68e5bb2eb90b487e/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_68e5bb2eb90b487e/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_68e5bb2eb90b487e/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_68e5bb2eb90b487e/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_68e5bb2eb90b487e/validate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "GET /api/v1/applications/APP_68e5bb2eb90b487e/report.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_11b0f7632df948be/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_11b0f7632df948be/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_11b0f7632df948be/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_11b0f7632df948be/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_11b0f7632df948be/validate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "GET /api/v1/applications/APP_11b0f7632df948be/report.pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_6b37e832a0f94217/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_6b37e832a0f94217/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_6b37e832a0f94217/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_6b37e832a0f94217/documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "POST /api/v1/applications/APP_6b37e832a0f94217/validate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65427 - "GET /api/v1/applications/APP_6b37e832a0f94217/report.pdf HTTP/1.1" 200 OK

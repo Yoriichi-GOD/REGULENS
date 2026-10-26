@@ -1,0 +1,450 @@
+{
+  "run_id": "20261025T084727-1e44af3",
+  "started_at": "2026-10-25T08:47:26.987018+00:00",
+  "finished_at": "2026-10-25T08:48:04.048888+00:00",
+  "dataset_hash": "1e44af3db3868efbefea6a2b757f86aaad5592d33296138138679a1e9b720363",
+  "split": "test",
+  "test_cases": 40,
+  "documents": 158,
+  "ocr_documents": 6,
+  "metrics": {
+    "status_accuracy": 1.0,
+    "status_macro_f1": 1.0,
+    "finding_precision": 1.0,
+    "finding_recall": 1.0,
+    "finding_f1": 1.0,
+    "field_exact_match": 0.9837251356238698,
+    "field_right": 1088,
+    "field_total": 1106,
+    "class_accuracy": 0.9873417721518988,
+    "field_value_cer_on_scans": 0.3411764705882353,
+    "field_value_wer_on_scans": 0.5277777777777778,
+    "evidence_link_rate": 1.0,
+    "evidence_refs": 80,
+    "false_live_verified": 0
+  },
+  "latency": {
+    "median_ms": 1.9718999974429607,
+    "p95_ms": 3.8007000111974776,
+    "n": 158,
+    "first_document_ms": 3.8007000111974776
+  },
+  "comparisons": [
+    {
+      "name": "Embedded-text baseline",
+      "status_accuracy": 0.9,
+      "correct_cases": 36,
+      "finding_precision": 0.8823529411764706,
+      "finding_recall": 1.0,
+      "finding_f1": 0.9375,
+      "tp": 30,
+      "fp": 4,
+      "fn": 0,
+      "status_wilson_95": [
+        0.7694792561952611,
+        0.9604211124044252
+      ]
+    },
+    {
+      "name": "OCR + evidence checks",
+      "status_accuracy": 1.0,
+      "correct_cases": 40,
+      "finding_precision": 1.0,
+      "finding_recall": 1.0,
+      "finding_f1": 1.0,
+      "tp": 30,
+      "fp": 0,
+      "fn": 0,
+      "status_wilson_95": [
+        0.9123754607496077,
+        1
+      ]
+    },
+    {
+      "name": "Ablation: no issuer source",
+      "status_accuracy": 0.9,
+      "correct_cases": 36,
+      "finding_precision": 1.0,
+      "finding_recall": 0.8,
+      "finding_f1": 0.8888888888888888,
+      "tp": 24,
+      "fp": 0,
+      "fn": 6,
+      "status_wilson_95": [
+        0.7694792561952611,
+        0.9604211124044252
+      ]
+    },
+    {
+      "name": "Ablation: no category filter",
+      "status_accuracy": 0.15,
+      "correct_cases": 6,
+      "finding_precision": 0.46875,
+      "finding_recall": 1.0,
+      "finding_f1": 0.6382978723404256,
+      "tp": 30,
+      "fp": 34,
+      "fn": 0,
+      "status_wilson_95": [
+        0.07061091708507435,
+        0.2907262603902003
+      ]
+    }
+  ],
+  "confusion_matrix": {
+    "PRELIMINARY_COMPLETE": {
+      "PRELIMINARY_COMPLETE": 16
+    },
+    "INCOMPLETE": {
+      "INCOMPLETE": 4
+    },
+    "REQUIRES_REVIEW": {
+      "REQUIRES_REVIEW": 20
+    }
+  },
+  "class_confusion_matrix": {
+    "EOA_LETTER": {
+      "EOA_LETTER": 42
+    },
+    "AFFIDAVIT": {
+      "AFFIDAVIT": 34,
+      "UNKNOWN": 2
+    },
+    "NOC": {
+      "NOC": 38
+    },
+    "ACCREDITATION_CERTIFICATE": {
+      "ACCREDITATION_CERTIFICATE": 40
+    },
+    "FLOOR_PLAN": {
+      "FLOOR_PLAN": 2
+    }
+  },
+  "errors": [],
+  "field_errors": [
+    {
+      "document_id": "syn_case_00093_AFFIDAVIT",
+      "case_id": "syn_case_00093",
+      "field": "institution_name",
+      "expected": "Northstar Institute of Technology 093",
+      "predicted": "NorthstarInstituteofTechnology093",
+      "transform": "rotated"
+    },
+    {
+      "document_id": "syn_case_00093_AFFIDAVIT",
+      "case_id": "syn_case_00093",
+      "field": "programme",
+      "expected": "Computer Engineering",
+      "predicted": "ComputerEngineering",
+      "transform": "rotated"
+    },
+    {
+      "document_id": "syn_case_00094_AFFIDAVIT",
+      "case_id": "syn_case_00094",
+      "field": "academic_year",
+      "expected": "2026-27",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00094_AFFIDAVIT",
+      "case_id": "syn_case_00094",
+      "field": "approved_intake",
+      "expected": "120",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00094_AFFIDAVIT",
+      "case_id": "syn_case_00094",
+      "field": "institution_id",
+      "expected": "SYN-26261-INST-0094",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00094_AFFIDAVIT",
+      "case_id": "syn_case_00094",
+      "field": "institution_name",
+      "expected": "Aster Institute of Technology 094",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00094_AFFIDAVIT",
+      "case_id": "syn_case_00094",
+      "field": "programme",
+      "expected": "Computer Engineering",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00094_AFFIDAVIT",
+      "case_id": "syn_case_00094",
+      "field": "reference",
+      "expected": "SYN-REF-TEST-0094-1",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00094_AFFIDAVIT",
+      "case_id": "syn_case_00094",
+      "field": "valid_through",
+      "expected": "2027-08-31",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00113_AFFIDAVIT",
+      "case_id": "syn_case_00113",
+      "field": "institution_name",
+      "expected": "Northstar Institute of Technology 113",
+      "predicted": "NorthstarInstituteofTechnology113",
+      "transform": "rotated"
+    },
+    {
+      "document_id": "syn_case_00113_AFFIDAVIT",
+      "case_id": "syn_case_00113",
+      "field": "programme",
+      "expected": "Computer Engineering",
+      "predicted": "ComputerEngineering",
+      "transform": "rotated"
+    },
+    {
+      "document_id": "syn_case_00114_AFFIDAVIT",
+      "case_id": "syn_case_00114",
+      "field": "academic_year",
+      "expected": "2026-27",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00114_AFFIDAVIT",
+      "case_id": "syn_case_00114",
+      "field": "approved_intake",
+      "expected": "120",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00114_AFFIDAVIT",
+      "case_id": "syn_case_00114",
+      "field": "institution_id",
+      "expected": "SYN-26261-INST-0114",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00114_AFFIDAVIT",
+      "case_id": "syn_case_00114",
+      "field": "institution_name",
+      "expected": "Aster Institute of Technology 114",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00114_AFFIDAVIT",
+      "case_id": "syn_case_00114",
+      "field": "programme",
+      "expected": "Computer Engineering",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00114_AFFIDAVIT",
+      "case_id": "syn_case_00114",
+      "field": "reference",
+      "expected": "SYN-REF-TEST-0114-1",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00114_AFFIDAVIT",
+      "case_id": "syn_case_00114",
+      "field": "valid_through",
+      "expected": "2027-08-31",
+      "predicted": "",
+      "transform": "unreadable"
+    }
+  ],
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.14",
+    "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "logical_cores": 32,
+    "ram_gib": 23.05,
+    "engine": "RapidOCR ONNX CPU / heading+regex v1",
+    "dependency_lock_sha256": "2ae7bb9a1651470afe09f695a9660ae5627288d99a084fd00dfcb3e021053a70"
+  },
+  "integrity": {
+    "status": "PASS",
+    "cases": 120,
+    "documents": 474,
+    "template_entity_hash_reference_leakage": 0,
+    "manifest_sha256": "1e44af3db3868efbefea6a2b757f86aaad5592d33296138138679a1e9b720363"
+  },
+  "elapsed_seconds": 37.43172645568848,
+  "limitations": "Synthetic procedural oracles; two held-out layouts, no human gold-label review, no real institution documents. CER/WER measure extracted field values on six scan fixtures, not full-page transcription. Evidence-link metric checks structure, not legal sufficiency. No model training or real-world compliance accuracy claim.",
+  "latency_samples_ms": [
+    3.8007000111974776,
+    2.1607999806292355,
+    2.4176999868359417,
+    2.1074999822303653,
+    1.6556000045966357,
+    1.7611999937798828,
+    1.6414999845437706,
+    1.9956000032834709,
+    1.9878000020980835,
+    1.9715999951586127,
+    1.676999992923811,
+    1.6191999893635511,
+    1.677299995208159,
+    1.776200020685792,
+    9.955199988326058,
+    2.018400002270937,
+    1.9457000016700476,
+    2.077799988910556,
+    1.6290999774355441,
+    1.6194999916478992,
+    1.6044999938458204,
+    1.5971999964676797,
+    1.9666999869514257,
+    1.9438000163063407,
+    1.9967000116594136,
+    1.9708999898284674,
+    1.7327000095974654,
+    1.6309999919030815,
+    1.7097999807447195,
+    1.6258999821729958,
+    1.9660000107251108,
+    1.963999995496124,
+    2.0064999989699572,
+    2.0283999911043793,
+    1.6706999740563333,
+    1.6288000042550266,
+    1.6647999873384833,
+    1.6811999958008528,
+    1.709500007564202,
+    1.9702999852597713,
+    2.0077000081073493,
+    1.9961000070907176,
+    1.6610000166110694,
+    1.8133000121451914,
+    1.6949999844655395,
+    1.7678000149317086,
+    1.9847000075969845,
+    3155.7555999897886,
+    2.431500004604459,
+    2.1508999925572425,
+    1.6617999935988337,
+    2039.0197999950033,
+    2.8344000165816396,
+    2.4622000055387616,
+    2.6535999786574394,
+    459.74829999613576,
+    2.513699990231544,
+    2.1323999972082675,
+    1.7073999915737659,
+    1.9008000090252608,
+    1.7611999937798828,
+    1.6938000044319779,
+    2.2295000089798123,
+    2.0343000069260597,
+    2.1056999976281077,
+    2.0490000024437904,
+    1.750199997331947,
+    1.7409000138286501,
+    1.730799995129928,
+    1.7162000003736466,
+    1.670199999352917,
+    2.0637000270653516,
+    2.019699983065948,
+    2.1453000081237406,
+    2.0908000005874783,
+    1.7700000025797635,
+    1.6887999954633415,
+    1.7693999980110675,
+    1.67420000070706,
+    2.1379999816417694,
+    2.059999998891726,
+    2.0847000123467296,
+    2.048299997113645,
+    1.7162000003736466,
+    1.9880000036209822,
+    1.9964999810326844,
+    2.560499997343868,
+    2.0389999845065176,
+    2.282300003571436,
+    1.7080999969039112,
+    1.6842000186443329,
+    1.7054000054486096,
+    1.7871999880298972,
+    2.300299995113164,
+    2.16159998672083,
+    2.067699999315664,
+    2.1109000081196427,
+    2.840400004060939,
+    1.7729999963194132,
+    1.8905000179074705,
+    1.787300017895177,
+    2.091600006679073,
+    2.15719998232089,
+    2.0871000015176833,
+    2.0887000137008727,
+    1.660000008996576,
+    1.740699983201921,
+    1.7362000071443617,
+    1.7222999886143953,
+    2.066600020043552,
+    2.0317000162322074,
+    2.2293000074569136,
+    2.1019999985583127,
+    1.6814999980852008,
+    1.6610000166110694,
+    1.8866999889723957,
+    1.6843000194057822,
+    1.808000000892207,
+    2.068399975541979,
+    2.2050999978091568,
+    2.184599987231195,
+    2.120299992384389,
+    2.233899984275922,
+    1.858700008597225,
+    2.090699999826029,
+    2.871599979698658,
+    1828.8968999986537,
+    2.432400011457503,
+    2.0973999926354736,
+    1.6368000069633126,
+    912.8656000248156,
+    2.2529000125359744,
+    1.7859000072348863,
+    2.0770000119227916,
+    362.4500000150874,
+    2.498999994713813,
+    2.0960999827366322,
+    1.702700013993308,
+    1.647700002649799,
+    1.680999994277954,
+    1.6848999948706478,
+    2.0004000107292086,
+    1.9852000114042312,
+    2.0306000078562647,
+    2.024800021899864,
+    1.717899984214455,
+    1.656600012211129,
+    1.618400012375787,
+    1.660699985222891,
+    1.644900010433048,
+    2.0176999969407916,
+    2.0029000006616116,
+    1.9867999944835901,
+    1.9721999997273088,
+    1.641800015931949,
+    1.6907999815884978,
+    1.652699982514605,
+    1.6500000201631337
+  ],
+  "source_manifest_sha256": "5e55ad64bbe5f75a8abac38165075ede3279776987f464a0fbc8bb149a49824b",
+  "scan_field_coverage": 0.6666666666666666
+}

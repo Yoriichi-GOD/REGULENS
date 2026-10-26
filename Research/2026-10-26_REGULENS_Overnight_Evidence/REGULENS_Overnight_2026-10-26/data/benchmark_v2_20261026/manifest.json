@@ -1,0 +1,89 @@
+{
+  "name": "REGULENS-SYNTH-CHALLENGE",
+  "version": 2,
+  "seed": 2626102,
+  "applications": 240,
+  "documents": 960,
+  "classes": [
+    "EOA_LETTER",
+    "AFFIDAVIT",
+    "NOC",
+    "ACCREDITATION_CERTIFICATE",
+    "FLOOR_PLAN"
+  ],
+  "scenarios": [
+    "clean",
+    "missing_affidavit",
+    "record_substitution",
+    "expired_certificate",
+    "old_approval_year",
+    "institution_id_typo",
+    "name_punctuation",
+    "similar_name_distinct_id",
+    "intake_discrepancy",
+    "proposed_increase",
+    "missing_increase_evidence",
+    "ledger_without_receipt",
+    "clean_scan",
+    "rotated_scan",
+    "unreadable_scan",
+    "issuer_offline",
+    "issuer_mismatch",
+    "duplicate_input",
+    "revision_indicator",
+    "document_prompt_injection",
+    "benign_revision_quotation",
+    "invalid_date",
+    "policy_out_of_range",
+    "missing_critical_id"
+  ],
+  "quality_strata": [
+    "digital",
+    "clean_scan",
+    "rotated_scan",
+    "blurred_scan",
+    "low_resolution",
+    "low_contrast",
+    "jpeg_scan",
+    "unreadable_scan"
+  ],
+  "splits": {
+    "train": {
+      "applications": 96,
+      "documents": 384,
+      "template_ids": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "validation": {
+      "applications": 48,
+      "documents": 192,
+      "template_ids": [
+        4,
+        5
+      ]
+    },
+    "test": {
+      "applications": 96,
+      "documents": 384,
+      "template_ids": [
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  },
+  "metadata_hashes": {
+    "applications.jsonl": "42975a610b8d63dc6f41202e72333b987e194d9bf58e2e1ffb3b0dce82b644a7",
+    "documents.jsonl": "8ca7da1a349ef3c256a26c64ecf4a974e6c67912f6f4831ed4be8c7d7c353a59",
+    "transcripts.jsonl": "df96975d2561f76afbd1e771fcda6b95411e7f8e197c790281b0b9d34d87c0a3"
+  },
+  "generator_sha256": "266ef46f5992fa1a070b9b00c8d863523c0c1721bd5d934dcc1480957823d3d3",
+  "synthetic_only": true,
+  "license": "Generated local fixtures; no external samples; distribution license not selected",
+  "limitations": "Procedural labels, shared generator mechanisms, English only, no real-document or legal validity; field boxes not independently adjudicated."
+}

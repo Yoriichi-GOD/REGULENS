@@ -1,0 +1,15 @@
+{
+  "source": {
+    "dataset": "jsdnrs/ICDAR2019-SROIE",
+    "card": "https://huggingface.co/datasets/jsdnrs/ICDAR2019-SROIE/raw/main/README.md",
+    "license": "CC-BY-4.0 (publisher card)",
+    "purpose": "Receipt OCR only. Domain differs from institutional documents."
+  },
+  "at": "2026-10-25T08:27:00.209303+00:00",
+  "requested_samples": 2,
+  "downloaded_samples": 0,
+  "redistribution": "Not bundled",
+  "mode": "metadata-only",
+  "card_sha256": "5378251883667a341bd6cdf5e8a4dab7139a0fd9f653de8286001a5294fa3066",
+  "status": "METADATA_ACQUIRED_NO_SAMPLES"
+}

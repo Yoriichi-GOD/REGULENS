@@ -1,0 +1,18 @@
+{
+  "selected_at": "2026-10-25T21:14:17.161375+00:00",
+  "candidate": "candidate2",
+  "selection_basis": "Development 94/96 and validation 47/48 readiness; strict fields 81.1848% and 77.1982%. Text name/programme spacing remains weak. No test predictions examined. No additional tuning after this freeze.",
+  "dataset_manifest_sha256": "a0cb68d246f4f0aec07f03fb4ebe1def489337f6bad306421293dc75ef3ef7f4",
+  "source_hashes": {
+    "backend/processing.py": "f09da4073f627f1d0058ed681df2a1ce22c7eb092b793ad922cb3c9b7e967edd",
+    "backend/service.py": "ce61018d39163dbdd106aab555b79391b7a49cb657692b9d9b5259d887427648",
+    "backend/issuer.py": "299eff2523279c94cbb425c15cbb7983b78cf0e2575a57decd4b20579692c25d",
+    "backend/db.py": "2bdd4280a0edabcbcf36e57f1cac6ccb0d24660050242ff9c8be3187bb0d63f0",
+    "backend/main.py": "505f473a48113592e2cf9cb9a595537073e64e9c34ee2e16ce9bf33017251424",
+    "backend/review_context.py": "b44366537f994810535650500aaaa41790b5b3928de7b244c2ab373ad7008b99",
+    "policies/demo_rules.json": "9f05758e412fa8eb3a6ac6e8ff91043c5b42452a9a16f57a54256919cde192f7"
+  },
+  "evaluation_script_sha256": "e598f7ffe81be80aaa6b12950d54ba5834a45a1dadc4de64ef04d18e7a996c40",
+  "git_commit": "NOT AVAILABLE: source folder has no Git repository",
+  "test_exposure": "Final-test inputs were generated procedurally in advance; no final-test predictions or scores seen before freeze. Shared rendering mechanisms remain a limitation."
+}

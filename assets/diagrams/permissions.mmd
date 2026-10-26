@@ -1,0 +1,10 @@
+flowchart LR
+ Applicant[Applicant: own institution] --> Upload[Upload and rectify]
+ Officer[Scrutiny officer] --> Review[Checks, corrections, preliminary review]
+ Admin[Policy administrator] --> Policy[Version simulation rules]
+ Auditor[Auditor and demo visitor] --> Read[Read evidence and audit]
+ Upload --> Auth[Server authorization and tenant check]
+ Review --> Auth
+ Policy --> Auth
+ Read --> Auth
+ Auth --> Store[Evidence store and history]

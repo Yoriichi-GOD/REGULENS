@@ -1,0 +1,1883 @@
+{
+  "academic_year": "2026-27",
+  "assigned_officer": "Meera Rao · demo identity",
+  "category": "EOA_SELF_DISCLOSURE",
+  "created_at": "2026-10-25T20:13:20.414171+00:00",
+  "current_run": "run_5d0f5aae65c443f0",
+  "declared_fields": {
+    "approved_intake": 120,
+    "programme": "Computer Engineering"
+  },
+  "delta": {
+    "added": [
+      "issuer:SOURCE_UNAVAILABLE"
+    ],
+    "resolved": []
+  },
+  "documents_count": 4,
+  "findings_count": 4,
+  "id": "APP-DEMO-027",
+  "institution_id": "SYN-26261-INST-0015",
+  "institution_name": "Aranya Institute of Technology 015",
+  "is_synthetic": true,
+  "readiness": "REQUIRES_REVIEW",
+  "record_documents": [],
+  "reference_date": "2026-10-25",
+  "registry": {
+    "SYN-REF-TRAIN-0015-0": {
+      "academic_year": "2026-27",
+      "approved_intake": 120,
+      "institution_id": "SYN-26261-INST-0015",
+      "institution_name": "Aranya Institute of Technology 015",
+      "programme": "Computer Engineering",
+      "reference": "SYN-REF-TRAIN-0015-0",
+      "valid_through": "2027-08-31"
+    },
+    "SYN-REF-TRAIN-0015-1": {
+      "academic_year": "2026-27",
+      "approved_intake": 120,
+      "institution_id": "SYN-26261-INST-0015",
+      "institution_name": "Aranya Institute of Technology 015",
+      "programme": "Computer Engineering",
+      "reference": "SYN-REF-TRAIN-0015-1",
+      "valid_through": "2027-08-31"
+    },
+    "SYN-REF-TRAIN-0015-2": {
+      "academic_year": "2026-27",
+      "approved_intake": 120,
+      "institution_id": "SYN-26261-INST-0015",
+      "institution_name": "Aranya Institute of Technology 015",
+      "programme": "Computer Engineering",
+      "reference": "SYN-REF-TRAIN-0015-2",
+      "valid_through": "2027-08-31"
+    },
+    "SYN-REF-TRAIN-0015-3": {
+      "academic_year": "2026-27",
+      "approved_intake": 120,
+      "institution_id": "SYN-26261-INST-0015",
+      "institution_name": "Aranya Institute of Technology 015",
+      "programme": "Computer Engineering",
+      "reference": "SYN-REF-TRAIN-0015-3",
+      "valid_through": "2027-08-31"
+    }
+  },
+  "source_mode": "offline",
+  "state": "PRELIMINARY_REVIEW_READY",
+  "submission_version": 1,
+  "updated_at": "2026-10-25T20:13:20.527792+00:00",
+  "documents": [
+    {
+      "active": true,
+      "application_id": "APP-DEMO-027",
+      "created_at": "2026-10-25T20:13:20.427174+00:00",
+      "extraction": {
+        "classification": "EOA_LETTER",
+        "classification_method": "HEADING_BASELINE_V1",
+        "fields": [
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.24002376021795205,
+              0.41245707023043593,
+              0.2596056976680801
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "institution_id",
+            "normalized_value": "SYN-26261-INST-0015",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 176,
+            "text": "Institution ID: SYN-26261-INST-0015",
+            "value": "SYN-26261-INST-0015"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.2899049953723464,
+              0.545909105829832,
+              0.30948695094455164
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "institution_name",
+            "normalized_value": "Aranya Institute of Technology 015",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 214,
+            "text": "Institution name: Aranya Institute of Technology 015",
+            "value": "Aranya Institute of Technology 015"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.3397862305267407,
+              0.299253755457261,
+              0.35936818609894594
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "academic_year",
+            "normalized_value": "2026-27",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 264,
+            "text": "Academic year: 2026-27",
+            "value": "2026-27"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.389667465681135,
+              0.2712604682986476,
+              0.40924942125334024
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "approved_intake",
+            "normalized_value": 120,
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 289,
+            "text": "Approved intake: 120",
+            "value": "120"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.43954870083552927,
+              0.31385541643415177,
+              0.45913065640773454
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "valid_through",
+            "normalized_value": "2027-08-31",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 308,
+            "text": "Valid through: 2027-08-31",
+            "value": "2027-08-31"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.48942993598992357,
+              0.4101579682165835,
+              0.5090118915621289
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "reference",
+            "normalized_value": "SYN-REF-TRAIN-0015-0",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 330,
+            "text": "Reference: SYN-REF-TRAIN-0015-0",
+            "value": "SYN-REF-TRAIN-0015-0"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.5393111711443178,
+              0.3989848160944065,
+              0.5588931267165231
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "programme",
+            "normalized_value": "Computer Engineering",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 362,
+            "text": "Programme: Computer Engineering",
+            "value": "Computer Engineering"
+          }
+        ],
+        "pages": [
+          {
+            "engine": "EMBEDDED_TEXT",
+            "height": 842,
+            "page": 1,
+            "width": 595
+          }
+        ],
+        "quality": "READABLE",
+        "segments": [
+          {
+            "bbox_norm": [
+              0.06722689075630252,
+              0.011045129735226302,
+              0.46872271369485297,
+              0.02739904951879361
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "REGULENS / FICTIONAL EDUCATIONAL RECORD"
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.07451306159592581,
+              0.4723360975249475,
+              0.10395011992465855
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "EXTENSION OF APPROVAL"
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.11558788236133276,
+              0.5715025829667805,
+              0.13027434904048674
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "EXAMPLE EDUCATIONAL REGULATORY DOCUMENT - NOT OFFICIAL"
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.17842042247926254,
+              0.5656806497012867,
+              0.1964097374125501
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "SYNTHETIC DEMO / NO GOVERNMENT ENDORSEMENT"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.24002376021795205,
+              0.41245707023043593,
+              0.2596056976680801
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Institution ID: SYN-26261-INST-0015"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.2899049953723464,
+              0.545909105829832,
+              0.30948695094455164
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Institution name: Aranya Institute of Technology 015"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.3397862305267407,
+              0.299253755457261,
+              0.35936818609894594
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Academic year: 2026-27"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.389667465681135,
+              0.2712604682986476,
+              0.40924942125334024
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Approved intake: 120"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.43954870083552927,
+              0.31385541643415177,
+              0.45913065640773454
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Valid through: 2027-08-31"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.48942993598992357,
+              0.4101579682165835,
+              0.5090118915621289
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Reference: SYN-REF-TRAIN-0015-0"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.5393111711443178,
+              0.3989848160944065,
+              0.5588931267165231
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Programme: Computer Engineering"
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.8994358814810347,
+              0.6077898810891544,
+              0.9141223028549955
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Fictional issuer. A printed signature or QR image does not establish authenticity."
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.9231888506021749,
+              0.5682353556657038,
+              0.9378752719761357
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Preliminary document research only. All institution identifiers are synthetic."
+          }
+        ],
+        "signals": [],
+        "signature_status": "NOT_VERIFIED",
+        "text": "REGULENS / FICTIONAL EDUCATIONAL RECORD\nEXTENSION OF APPROVAL\nEXAMPLE EDUCATIONAL REGULATORY DOCUMENT - NOT OFFICIAL\nSYNTHETIC DEMO / NO GOVERNMENT ENDORSEMENT\nInstitution ID: SYN-26261-INST-0015\nInstitution name: Aranya Institute of Technology 015\nAcademic year: 2026-27\nApproved intake: 120\nValid through: 2027-08-31\nReference: SYN-REF-TRAIN-0015-0\nProgramme: Computer Engineering\nFictional issuer. A printed signature or QR image does not establish authenticity.\nPreliminary document research only. All institution identifiers are synthetic."
+      },
+      "id": "doc_1d75bdd22f5e494c",
+      "mime": "application/pdf",
+      "original_name": "syn_case_00015_EOA_LETTER.pdf",
+      "pages": 1,
+      "sha256": "672ea313fa2fb4709ab790498ae29a2a1caa83acb17607082b588e59a4e03c83",
+      "type": "EOA_LETTER",
+      "uploader": "dataset-seeder",
+      "version": 1
+    },
+    {
+      "active": true,
+      "application_id": "APP-DEMO-027",
+      "created_at": "2026-10-25T20:13:20.440211+00:00",
+      "extraction": {
+        "classification": "AFFIDAVIT",
+        "classification_method": "HEADING_BASELINE_V1",
+        "fields": [
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.24002376021795205,
+              0.41245707023043593,
+              0.2596056976680801
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "institution_id",
+            "normalized_value": "SYN-26261-INST-0015",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 164,
+            "text": "Institution ID: SYN-26261-INST-0015",
+            "value": "SYN-26261-INST-0015"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.2899049953723464,
+              0.545909105829832,
+              0.30948695094455164
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "institution_name",
+            "normalized_value": "Aranya Institute of Technology 015",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 202,
+            "text": "Institution name: Aranya Institute of Technology 015",
+            "value": "Aranya Institute of Technology 015"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.3397862305267407,
+              0.299253755457261,
+              0.35936818609894594
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "academic_year",
+            "normalized_value": "2026-27",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 252,
+            "text": "Academic year: 2026-27",
+            "value": "2026-27"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.389667465681135,
+              0.2712604682986476,
+              0.40924942125334024
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "approved_intake",
+            "normalized_value": 120,
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 277,
+            "text": "Approved intake: 120",
+            "value": "120"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.43954870083552927,
+              0.31385541643415177,
+              0.45913065640773454
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "valid_through",
+            "normalized_value": "2027-08-31",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 296,
+            "text": "Valid through: 2027-08-31",
+            "value": "2027-08-31"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.48942993598992357,
+              0.4101579682165835,
+              0.5090118915621289
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "reference",
+            "normalized_value": "SYN-REF-TRAIN-0015-1",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 318,
+            "text": "Reference: SYN-REF-TRAIN-0015-1",
+            "value": "SYN-REF-TRAIN-0015-1"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.5393111711443178,
+              0.3989848160944065,
+              0.5588931267165231
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "programme",
+            "normalized_value": "Computer Engineering",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 350,
+            "text": "Programme: Computer Engineering",
+            "value": "Computer Engineering"
+          }
+        ],
+        "pages": [
+          {
+            "engine": "EMBEDDED_TEXT",
+            "height": 842,
+            "page": 1,
+            "width": 595
+          }
+        ],
+        "quality": "READABLE",
+        "segments": [
+          {
+            "bbox_norm": [
+              0.06722689075630252,
+              0.011045129735226302,
+              0.46872271369485297,
+              0.02739904951879361
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "REGULENS / FICTIONAL EDUCATIONAL RECORD"
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.07451306159592581,
+              0.22856470957523634,
+              0.10395011992465855
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "AFFIDAVIT"
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.11558788236133276,
+              0.5715025829667805,
+              0.13027434904048674
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "EXAMPLE EDUCATIONAL REGULATORY DOCUMENT - NOT OFFICIAL"
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.17842042247926254,
+              0.5656806497012867,
+              0.1964097374125501
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "SYNTHETIC DEMO / NO GOVERNMENT ENDORSEMENT"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.24002376021795205,
+              0.41245707023043593,
+              0.2596056976680801
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Institution ID: SYN-26261-INST-0015"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.2899049953723464,
+              0.545909105829832,
+              0.30948695094455164
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Institution name: Aranya Institute of Technology 015"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.3397862305267407,
+              0.299253755457261,
+              0.35936818609894594
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Academic year: 2026-27"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.389667465681135,
+              0.2712604682986476,
+              0.40924942125334024
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Approved intake: 120"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.43954870083552927,
+              0.31385541643415177,
+              0.45913065640773454
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Valid through: 2027-08-31"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.48942993598992357,
+              0.4101579682165835,
+              0.5090118915621289
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Reference: SYN-REF-TRAIN-0015-1"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.5393111711443178,
+              0.3989848160944065,
+              0.5588931267165231
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Programme: Computer Engineering"
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.8994358814810347,
+              0.6077898810891544,
+              0.9141223028549955
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Fictional issuer. A printed signature or QR image does not establish authenticity."
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.9231888506021749,
+              0.5682353556657038,
+              0.9378752719761357
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Preliminary document research only. All institution identifiers are synthetic."
+          }
+        ],
+        "signals": [],
+        "signature_status": "NOT_VERIFIED",
+        "text": "REGULENS / FICTIONAL EDUCATIONAL RECORD\nAFFIDAVIT\nEXAMPLE EDUCATIONAL REGULATORY DOCUMENT - NOT OFFICIAL\nSYNTHETIC DEMO / NO GOVERNMENT ENDORSEMENT\nInstitution ID: SYN-26261-INST-0015\nInstitution name: Aranya Institute of Technology 015\nAcademic year: 2026-27\nApproved intake: 120\nValid through: 2027-08-31\nReference: SYN-REF-TRAIN-0015-1\nProgramme: Computer Engineering\nFictional issuer. A printed signature or QR image does not establish authenticity.\nPreliminary document research only. All institution identifiers are synthetic."
+      },
+      "id": "doc_634ee4e7a9f543e6",
+      "mime": "application/pdf",
+      "original_name": "syn_case_00015_AFFIDAVIT.pdf",
+      "pages": 1,
+      "sha256": "6654f7ed4ed186cbd9566f1575806511643d4dfe7064577aab445966ad59dc2b",
+      "type": "AFFIDAVIT",
+      "uploader": "dataset-seeder",
+      "version": 1
+    },
+    {
+      "active": true,
+      "application_id": "APP-DEMO-027",
+      "created_at": "2026-10-25T20:13:20.453719+00:00",
+      "extraction": {
+        "classification": "NOC",
+        "classification_method": "HEADING_BASELINE_V1",
+        "fields": [
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.24002376021795205,
+              0.41245707023043593,
+              0.2596056976680801
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "institution_id",
+            "normalized_value": "SYN-26261-INST-0015",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 179,
+            "text": "Institution ID: SYN-26261-INST-0015",
+            "value": "SYN-26261-INST-0015"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.2899049953723464,
+              0.545909105829832,
+              0.30948695094455164
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "institution_name",
+            "normalized_value": "Aranya Institute of Technology 015",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 217,
+            "text": "Institution name: Aranya Institute of Technology 015",
+            "value": "Aranya Institute of Technology 015"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.3397862305267407,
+              0.299253755457261,
+              0.35936818609894594
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "academic_year",
+            "normalized_value": "2026-27",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 267,
+            "text": "Academic year: 2026-27",
+            "value": "2026-27"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.389667465681135,
+              0.2712604682986476,
+              0.40924942125334024
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "approved_intake",
+            "normalized_value": 120,
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 292,
+            "text": "Approved intake: 120",
+            "value": "120"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.43954870083552927,
+              0.31385541643415177,
+              0.45913065640773454
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "valid_through",
+            "normalized_value": "2027-08-31",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 311,
+            "text": "Valid through: 2027-08-31",
+            "value": "2027-08-31"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.48942993598992357,
+              0.4101579682165835,
+              0.5090118915621289
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "reference",
+            "normalized_value": "SYN-REF-TRAIN-0015-2",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 333,
+            "text": "Reference: SYN-REF-TRAIN-0015-2",
+            "value": "SYN-REF-TRAIN-0015-2"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.5393111711443178,
+              0.3989848160944065,
+              0.5588931267165231
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "programme",
+            "normalized_value": "Computer Engineering",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 365,
+            "text": "Programme: Computer Engineering",
+            "value": "Computer Engineering"
+          }
+        ],
+        "pages": [
+          {
+            "engine": "EMBEDDED_TEXT",
+            "height": 842,
+            "page": 1,
+            "width": 595
+          }
+        ],
+        "quality": "READABLE",
+        "segments": [
+          {
+            "bbox_norm": [
+              0.06722689075630252,
+              0.011045129735226302,
+              0.46872271369485297,
+              0.02739904951879361
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "REGULENS / FICTIONAL EDUCATIONAL RECORD"
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.07451306159592581,
+              0.5092739586068803,
+              0.10395011992465855
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "NO OBJECTION CERTIFICATE"
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.11558788236133276,
+              0.5715025829667805,
+              0.13027434904048674
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "EXAMPLE EDUCATIONAL REGULATORY DOCUMENT - NOT OFFICIAL"
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.17842042247926254,
+              0.5656806497012867,
+              0.1964097374125501
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "SYNTHETIC DEMO / NO GOVERNMENT ENDORSEMENT"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.24002376021795205,
+              0.41245707023043593,
+              0.2596056976680801
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Institution ID: SYN-26261-INST-0015"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.2899049953723464,
+              0.545909105829832,
+              0.30948695094455164
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Institution name: Aranya Institute of Technology 015"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.3397862305267407,
+              0.299253755457261,
+              0.35936818609894594
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Academic year: 2026-27"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.389667465681135,
+              0.2712604682986476,
+              0.40924942125334024
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Approved intake: 120"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.43954870083552927,
+              0.31385541643415177,
+              0.45913065640773454
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Valid through: 2027-08-31"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.48942993598992357,
+              0.4101579682165835,
+              0.5090118915621289
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Reference: SYN-REF-TRAIN-0015-2"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.5393111711443178,
+              0.3989848160944065,
+              0.5588931267165231
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Programme: Computer Engineering"
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.8994358814810347,
+              0.6077898810891544,
+              0.9141223028549955
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Fictional issuer. A printed signature or QR image does not establish authenticity."
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.9231888506021749,
+              0.5682353556657038,
+              0.9378752719761357
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Preliminary document research only. All institution identifiers are synthetic."
+          }
+        ],
+        "signals": [],
+        "signature_status": "NOT_VERIFIED",
+        "text": "REGULENS / FICTIONAL EDUCATIONAL RECORD\nNO OBJECTION CERTIFICATE\nEXAMPLE EDUCATIONAL REGULATORY DOCUMENT - NOT OFFICIAL\nSYNTHETIC DEMO / NO GOVERNMENT ENDORSEMENT\nInstitution ID: SYN-26261-INST-0015\nInstitution name: Aranya Institute of Technology 015\nAcademic year: 2026-27\nApproved intake: 120\nValid through: 2027-08-31\nReference: SYN-REF-TRAIN-0015-2\nProgramme: Computer Engineering\nFictional issuer. A printed signature or QR image does not establish authenticity.\nPreliminary document research only. All institution identifiers are synthetic."
+      },
+      "id": "doc_bd6e237462ea4581",
+      "mime": "application/pdf",
+      "original_name": "syn_case_00015_NOC.pdf",
+      "pages": 1,
+      "sha256": "6e66bc98398f4e7744e4e3375c80177dd0bbbe3c0081eb9992c79adf584e41d6",
+      "type": "NOC",
+      "uploader": "dataset-seeder",
+      "version": 1
+    },
+    {
+      "active": true,
+      "application_id": "APP-DEMO-027",
+      "created_at": "2026-10-25T20:13:20.467723+00:00",
+      "extraction": {
+        "classification": "ACCREDITATION_CERTIFICATE",
+        "classification_method": "HEADING_BASELINE_V1",
+        "fields": [
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.24002376021795205,
+              0.41245707023043593,
+              0.2596056976680801
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "institution_id",
+            "normalized_value": "SYN-26261-INST-0015",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 180,
+            "text": "Institution ID: SYN-26261-INST-0015",
+            "value": "SYN-26261-INST-0015"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.2899049953723464,
+              0.545909105829832,
+              0.30948695094455164
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "institution_name",
+            "normalized_value": "Aranya Institute of Technology 015",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 218,
+            "text": "Institution name: Aranya Institute of Technology 015",
+            "value": "Aranya Institute of Technology 015"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.3397862305267407,
+              0.299253755457261,
+              0.35936818609894594
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "academic_year",
+            "normalized_value": "2026-27",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 268,
+            "text": "Academic year: 2026-27",
+            "value": "2026-27"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.389667465681135,
+              0.2712604682986476,
+              0.40924942125334024
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "approved_intake",
+            "normalized_value": 120,
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 293,
+            "text": "Approved intake: 120",
+            "value": "120"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.43954870083552927,
+              0.31385541643415177,
+              0.45913065640773454
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "valid_through",
+            "normalized_value": "2027-08-31",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 312,
+            "text": "Valid through: 2027-08-31",
+            "value": "2027-08-31"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.48942993598992357,
+              0.4101579682165835,
+              0.5090118915621289
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "reference",
+            "normalized_value": "SYN-REF-TRAIN-0015-3",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 334,
+            "text": "Reference: SYN-REF-TRAIN-0015-3",
+            "value": "SYN-REF-TRAIN-0015-3"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.5393111711443178,
+              0.3989848160944065,
+              0.5588931267165231
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "field_key": "programme",
+            "normalized_value": "Computer Engineering",
+            "page": 1,
+            "review_status": "MACHINE_EXTRACTED",
+            "source_offset": 366,
+            "text": "Programme: Computer Engineering",
+            "value": "Computer Engineering"
+          }
+        ],
+        "pages": [
+          {
+            "engine": "EMBEDDED_TEXT",
+            "height": 842,
+            "page": 1,
+            "width": 595
+          }
+        ],
+        "quality": "READABLE",
+        "segments": [
+          {
+            "bbox_norm": [
+              0.06722689075630252,
+              0.011045129735226302,
+              0.46872271369485297,
+              0.02739904951879361
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "REGULENS / FICTIONAL EDUCATIONAL RECORD"
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.07451306159592581,
+              0.5293916077173056,
+              0.10395011992465855
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "ACCREDITATION CERTIFICATE"
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.11558788236133276,
+              0.5715025829667805,
+              0.13027434904048674
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "EXAMPLE EDUCATIONAL REGULATORY DOCUMENT - NOT OFFICIAL"
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.17842042247926254,
+              0.5656806497012867,
+              0.1964097374125501
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "SYNTHETIC DEMO / NO GOVERNMENT ENDORSEMENT"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.24002376021795205,
+              0.41245707023043593,
+              0.2596056976680801
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Institution ID: SYN-26261-INST-0015"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.2899049953723464,
+              0.545909105829832,
+              0.30948695094455164
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Institution name: Aranya Institute of Technology 015"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.3397862305267407,
+              0.299253755457261,
+              0.35936818609894594
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Academic year: 2026-27"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.389667465681135,
+              0.2712604682986476,
+              0.40924942125334024
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Approved intake: 120"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.43954870083552927,
+              0.31385541643415177,
+              0.45913065640773454
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Valid through: 2027-08-31"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.48942993598992357,
+              0.4101579682165835,
+              0.5090118915621289
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Reference: SYN-REF-TRAIN-0015-3"
+          },
+          {
+            "bbox_norm": [
+              0.08067226890756303,
+              0.5393111711443178,
+              0.3989848160944065,
+              0.5588931267165231
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Programme: Computer Engineering"
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.8994358814810347,
+              0.6077898810891544,
+              0.9141223028549955
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Fictional issuer. A printed signature or QR image does not establish authenticity."
+          },
+          {
+            "bbox_norm": [
+              0.07058823529411765,
+              0.9231888506021749,
+              0.5682353556657038,
+              0.9378752719761357
+            ],
+            "confidence": null,
+            "engine": "EMBEDDED_TEXT",
+            "page": 1,
+            "text": "Preliminary document research only. All institution identifiers are synthetic."
+          }
+        ],
+        "signals": [],
+        "signature_status": "NOT_VERIFIED",
+        "text": "REGULENS / FICTIONAL EDUCATIONAL RECORD\nACCREDITATION CERTIFICATE\nEXAMPLE EDUCATIONAL REGULATORY DOCUMENT - NOT OFFICIAL\nSYNTHETIC DEMO / NO GOVERNMENT ENDORSEMENT\nInstitution ID: SYN-26261-INST-0015\nInstitution name: Aranya Institute of Technology 015\nAcademic year: 2026-27\nApproved intake: 120\nValid through: 2027-08-31\nReference: SYN-REF-TRAIN-0015-3\nProgramme: Computer Engineering\nFictional issuer. A printed signature or QR image does not establish authenticity.\nPreliminary document research only. All institution identifiers are synthetic."
+      },
+      "id": "doc_56cf154300884055",
+      "mime": "application/pdf",
+      "original_name": "syn_case_00015_ACCREDITATION_CERTIFICATE.pdf",
+      "pages": 1,
+      "sha256": "a9085a40faaf38fe3c151f242636a776779dfa91c62be5d29ac51b7010884b0f",
+      "type": "ACCREDITATION_CERTIFICATE",
+      "uploader": "dataset-seeder",
+      "version": 1
+    }
+  ],
+  "findings": [
+    {
+      "application_id": "APP-DEMO-027",
+      "check_key": "issuer",
+      "created_at": "2026-10-25T20:13:20.489235+00:00",
+      "evidence_refs": [
+        {
+          "bbox_norm": [
+            0.08067226890756303,
+            0.48942993598992357,
+            0.4101579682165835,
+            0.5090118915621289
+          ],
+          "document_id": "doc_1d75bdd22f5e494c",
+          "field_key": "reference",
+          "interpretation": "MACHINE_EXTRACTED",
+          "kind": "DOCUMENT_FIELD",
+          "original_value": null,
+          "page": 1,
+          "value": "SYN-REF-TRAIN-0015-0"
+        },
+        {
+          "attempt_id": "verify_3a9395b86a354680",
+          "kind": "VERIFICATION"
+        }
+      ],
+      "expected": "MATCHED_IN_DEMO_REGISTRY",
+      "id": "finding_91e77c5f51da48a8",
+      "message": "Issuer source check requires attention.",
+      "observed": "SOURCE_UNAVAILABLE",
+      "outcome": "SOURCE_UNAVAILABLE",
+      "reviewer_disposition": null,
+      "rule_ref": {
+        "id": "DEMO_ISSUER",
+        "pack_id": "APH_DEMO_V1",
+        "revision_hash": "d1bdaaa96187c266784e79c81acda21fafa9f8c29da98ba2fea90ad6a31584eb",
+        "source": {
+          "captured_at": "2026-10-25",
+          "chapter": "Annexure 2",
+          "clause": "2.1(i) supports affidavit research. Remaining predicates are simulation assumptions, not validated mandatory APH requirements.",
+          "extraction_method": "Simulation predicates; official applicability review required",
+          "pdf_page": 97,
+          "printed_page": 81,
+          "source_content_hash": "153d54816f2cf11489218e239113544e8d49b73680009688baa7dc4880636051",
+          "title": "AICTE Approval Process Handbook 2024-25 to 2026-27",
+          "url": "https://cdnbbsr.s3waas.gov.in/s35938b4d054136e5d59ada6ec9c295d7a/uploads/2025/03/2025031399.pdf"
+        },
+        "status": "DEMO_INTERPRETATION"
+      },
+      "run_id": "run_5d0f5aae65c443f0",
+      "severity": "REVIEW_REQUIRED",
+      "suggested_action": "Inspect evidence and request clarification; no statutory decision"
+    },
+    {
+      "application_id": "APP-DEMO-027",
+      "check_key": "issuer",
+      "created_at": "2026-10-25T20:13:20.495235+00:00",
+      "evidence_refs": [
+        {
+          "bbox_norm": [
+            0.08067226890756303,
+            0.48942993598992357,
+            0.4101579682165835,
+            0.5090118915621289
+          ],
+          "document_id": "doc_634ee4e7a9f543e6",
+          "field_key": "reference",
+          "interpretation": "MACHINE_EXTRACTED",
+          "kind": "DOCUMENT_FIELD",
+          "original_value": null,
+          "page": 1,
+          "value": "SYN-REF-TRAIN-0015-1"
+        },
+        {
+          "attempt_id": "verify_5b2abff14fc7430e",
+          "kind": "VERIFICATION"
+        }
+      ],
+      "expected": "MATCHED_IN_DEMO_REGISTRY",
+      "id": "finding_bedd94b161234758",
+      "message": "Issuer source check requires attention.",
+      "observed": "SOURCE_UNAVAILABLE",
+      "outcome": "SOURCE_UNAVAILABLE",
+      "reviewer_disposition": null,
+      "rule_ref": {
+        "id": "DEMO_ISSUER",
+        "pack_id": "APH_DEMO_V1",
+        "revision_hash": "d1bdaaa96187c266784e79c81acda21fafa9f8c29da98ba2fea90ad6a31584eb",
+        "source": {
+          "captured_at": "2026-10-25",
+          "chapter": "Annexure 2",
+          "clause": "2.1(i) supports affidavit research. Remaining predicates are simulation assumptions, not validated mandatory APH requirements.",
+          "extraction_method": "Simulation predicates; official applicability review required",
+          "pdf_page": 97,
+          "printed_page": 81,
+          "source_content_hash": "153d54816f2cf11489218e239113544e8d49b73680009688baa7dc4880636051",
+          "title": "AICTE Approval Process Handbook 2024-25 to 2026-27",
+          "url": "https://cdnbbsr.s3waas.gov.in/s35938b4d054136e5d59ada6ec9c295d7a/uploads/2025/03/2025031399.pdf"
+        },
+        "status": "DEMO_INTERPRETATION"
+      },
+      "run_id": "run_5d0f5aae65c443f0",
+      "severity": "REVIEW_REQUIRED",
+      "suggested_action": "Inspect evidence and request clarification; no statutory decision"
+    },
+    {
+      "application_id": "APP-DEMO-027",
+      "check_key": "issuer",
+      "created_at": "2026-10-25T20:13:20.502739+00:00",
+      "evidence_refs": [
+        {
+          "bbox_norm": [
+            0.08067226890756303,
+            0.48942993598992357,
+            0.4101579682165835,
+            0.5090118915621289
+          ],
+          "document_id": "doc_bd6e237462ea4581",
+          "field_key": "reference",
+          "interpretation": "MACHINE_EXTRACTED",
+          "kind": "DOCUMENT_FIELD",
+          "original_value": null,
+          "page": 1,
+          "value": "SYN-REF-TRAIN-0015-2"
+        },
+        {
+          "attempt_id": "verify_92a048fd85b444ba",
+          "kind": "VERIFICATION"
+        }
+      ],
+      "expected": "MATCHED_IN_DEMO_REGISTRY",
+      "id": "finding_502772352aef4d28",
+      "message": "Issuer source check requires attention.",
+      "observed": "SOURCE_UNAVAILABLE",
+      "outcome": "SOURCE_UNAVAILABLE",
+      "reviewer_disposition": null,
+      "rule_ref": {
+        "id": "DEMO_ISSUER",
+        "pack_id": "APH_DEMO_V1",
+        "revision_hash": "d1bdaaa96187c266784e79c81acda21fafa9f8c29da98ba2fea90ad6a31584eb",
+        "source": {
+          "captured_at": "2026-10-25",
+          "chapter": "Annexure 2",
+          "clause": "2.1(i) supports affidavit research. Remaining predicates are simulation assumptions, not validated mandatory APH requirements.",
+          "extraction_method": "Simulation predicates; official applicability review required",
+          "pdf_page": 97,
+          "printed_page": 81,
+          "source_content_hash": "153d54816f2cf11489218e239113544e8d49b73680009688baa7dc4880636051",
+          "title": "AICTE Approval Process Handbook 2024-25 to 2026-27",
+          "url": "https://cdnbbsr.s3waas.gov.in/s35938b4d054136e5d59ada6ec9c295d7a/uploads/2025/03/2025031399.pdf"
+        },
+        "status": "DEMO_INTERPRETATION"
+      },
+      "run_id": "run_5d0f5aae65c443f0",
+      "severity": "REVIEW_REQUIRED",
+      "suggested_action": "Inspect evidence and request clarification; no statutory decision"
+    },
+    {
+      "application_id": "APP-DEMO-027",
+      "check_key": "issuer",
+      "created_at": "2026-10-25T20:13:20.509787+00:00",
+      "evidence_refs": [
+        {
+          "bbox_norm": [
+            0.08067226890756303,
+            0.48942993598992357,
+            0.4101579682165835,
+            0.5090118915621289
+          ],
+          "document_id": "doc_56cf154300884055",
+          "field_key": "reference",
+          "interpretation": "MACHINE_EXTRACTED",
+          "kind": "DOCUMENT_FIELD",
+          "original_value": null,
+          "page": 1,
+          "value": "SYN-REF-TRAIN-0015-3"
+        },
+        {
+          "attempt_id": "verify_25d665476d414350",
+          "kind": "VERIFICATION"
+        }
+      ],
+      "expected": "MATCHED_IN_DEMO_REGISTRY",
+      "id": "finding_2a3ea6d65e184727",
+      "message": "Issuer source check requires attention.",
+      "observed": "SOURCE_UNAVAILABLE",
+      "outcome": "SOURCE_UNAVAILABLE",
+      "reviewer_disposition": null,
+      "rule_ref": {
+        "id": "DEMO_ISSUER",
+        "pack_id": "APH_DEMO_V1",
+        "revision_hash": "d1bdaaa96187c266784e79c81acda21fafa9f8c29da98ba2fea90ad6a31584eb",
+        "source": {
+          "captured_at": "2026-10-25",
+          "chapter": "Annexure 2",
+          "clause": "2.1(i) supports affidavit research. Remaining predicates are simulation assumptions, not validated mandatory APH requirements.",
+          "extraction_method": "Simulation predicates; official applicability review required",
+          "pdf_page": 97,
+          "printed_page": 81,
+          "source_content_hash": "153d54816f2cf11489218e239113544e8d49b73680009688baa7dc4880636051",
+          "title": "AICTE Approval Process Handbook 2024-25 to 2026-27",
+          "url": "https://cdnbbsr.s3waas.gov.in/s35938b4d054136e5d59ada6ec9c295d7a/uploads/2025/03/2025031399.pdf"
+        },
+        "status": "DEMO_INTERPRETATION"
+      },
+      "run_id": "run_5d0f5aae65c443f0",
+      "severity": "REVIEW_REQUIRED",
+      "suggested_action": "Inspect evidence and request clarification; no statutory decision"
+    }
+  ],
+  "records": [
+    {
+      "academic_year": "2025-26",
+      "approved_intake": 120,
+      "authorization": "SYNTHETIC_LOCAL_ONLY",
+      "id": "record_APP-DEMO-027",
+      "institution_id": "SYN-26261-INST-0015",
+      "source": "MOCK_HISTORICAL_APPROVAL",
+      "ter_payment_status": "PAID_IN_DEMO_LEDGER"
+    }
+  ],
+  "verifications": [
+    {
+      "application_id": "APP-DEMO-027",
+      "authorization": "SYNTHETIC_LOCAL_ONLY",
+      "cryptographic_pdf_status": "NOT_VERIFIED",
+      "document_id": "doc_1d75bdd22f5e494c",
+      "id": "verify_3a9395b86a354680",
+      "integration_version": "mock-hmac-v1",
+      "live_or_mock": "MOCK",
+      "matched_fields": [],
+      "mismatched_fields": [],
+      "reason": "Simulated offline; manual confirmation required",
+      "reference": "SYN-REF-TRAIN-0015-0",
+      "request_hash": "2badbf7d73ded6ff541edd89e8eee70409065f4a3ea91c29961f017313ca6374",
+      "requested_at": "2026-10-25T20:13:20.482231+00:00",
+      "response_at": "2026-10-25T20:13:20.482231+00:00",
+      "response_hash": "48b07c000cebcf19ffbc5441daa64e6f6da3553801b2dff4e4a98d46d2264e11",
+      "response_hmac": "5f3f9330c31ce2058b0094999098092e6e6fd75bdc589e1a317747174f6e54ab",
+      "response_integrity": "VALID_LOCAL_TEST_HMAC",
+      "run_id": "run_5d0f5aae65c443f0",
+      "source": "FICTIONAL_ISSUER_REGISTRY",
+      "status": "SOURCE_UNAVAILABLE"
+    },
+    {
+      "application_id": "APP-DEMO-027",
+      "authorization": "SYNTHETIC_LOCAL_ONLY",
+      "cryptographic_pdf_status": "NOT_VERIFIED",
+      "document_id": "doc_634ee4e7a9f543e6",
+      "id": "verify_5b2abff14fc7430e",
+      "integration_version": "mock-hmac-v1",
+      "live_or_mock": "MOCK",
+      "matched_fields": [],
+      "mismatched_fields": [],
+      "reason": "Simulated offline; manual confirmation required",
+      "reference": "SYN-REF-TRAIN-0015-1",
+      "request_hash": "2badbf7d73ded6ff541edd89e8eee70409065f4a3ea91c29961f017313ca6374",
+      "requested_at": "2026-10-25T20:13:20.489235+00:00",
+      "response_at": "2026-10-25T20:13:20.489235+00:00",
+      "response_hash": "0706b7dad39b5fe35d3108a34f73db6e5b3b9ad1d438e8c475a39499fd0d8e03",
+      "response_hmac": "9ebe63a4842e3987facf972d227aabb33854334cf311b03cd23a74c752356ccf",
+      "response_integrity": "VALID_LOCAL_TEST_HMAC",
+      "run_id": "run_5d0f5aae65c443f0",
+      "source": "FICTIONAL_ISSUER_REGISTRY",
+      "status": "SOURCE_UNAVAILABLE"
+    },
+    {
+      "application_id": "APP-DEMO-027",
+      "authorization": "SYNTHETIC_LOCAL_ONLY",
+      "cryptographic_pdf_status": "NOT_VERIFIED",
+      "document_id": "doc_bd6e237462ea4581",
+      "id": "verify_92a048fd85b444ba",
+      "integration_version": "mock-hmac-v1",
+      "live_or_mock": "MOCK",
+      "matched_fields": [],
+      "mismatched_fields": [],
+      "reason": "Simulated offline; manual confirmation required",
+      "reference": "SYN-REF-TRAIN-0015-2",
+      "request_hash": "2badbf7d73ded6ff541edd89e8eee70409065f4a3ea91c29961f017313ca6374",
+      "requested_at": "2026-10-25T20:13:20.495235+00:00",
+      "response_at": "2026-10-25T20:13:20.495235+00:00",
+      "response_hash": "a9020673829450c0830ad541845bfeba0616eb474a6c520abbcdc386efaa53a5",
+      "response_hmac": "cec8c4063021d777f226801383021efe458a736f654140b6145e5aa629925eda",
+      "response_integrity": "VALID_LOCAL_TEST_HMAC",
+      "run_id": "run_5d0f5aae65c443f0",
+      "source": "FICTIONAL_ISSUER_REGISTRY",
+      "status": "SOURCE_UNAVAILABLE"
+    },
+    {
+      "application_id": "APP-DEMO-027",
+      "authorization": "SYNTHETIC_LOCAL_ONLY",
+      "cryptographic_pdf_status": "NOT_VERIFIED",
+      "document_id": "doc_56cf154300884055",
+      "id": "verify_25d665476d414350",
+      "integration_version": "mock-hmac-v1",
+      "live_or_mock": "MOCK",
+      "matched_fields": [],
+      "mismatched_fields": [],
+      "reason": "Simulated offline; manual confirmation required",
+      "reference": "SYN-REF-TRAIN-0015-3",
+      "request_hash": "2badbf7d73ded6ff541edd89e8eee70409065f4a3ea91c29961f017313ca6374",
+      "requested_at": "2026-10-25T20:13:20.502739+00:00",
+      "response_at": "2026-10-25T20:13:20.502739+00:00",
+      "response_hash": "b70b0bd10bb1be879d688df771de6476f767c0ecc36a9af4ad017c8207a95bcb",
+      "response_hmac": "8dcf174c4420df974253f57a9f0893c3b9f34f12f194cd766ddf21db5a375a82",
+      "response_integrity": "VALID_LOCAL_TEST_HMAC",
+      "run_id": "run_5d0f5aae65c443f0",
+      "source": "FICTIONAL_ISSUER_REGISTRY",
+      "status": "SOURCE_UNAVAILABLE"
+    }
+  ],
+  "runs": [
+    {
+      "application_id": "APP-DEMO-027",
+      "applied_rules": [
+        "DEMO_REQUIRED_EOA",
+        "DEMO_AFFIDAVIT",
+        "DEMO_VALIDITY",
+        "DEMO_IDENTITY",
+        "DEMO_YEAR",
+        "DEMO_INTAKE",
+        "DEMO_ISSUER",
+        "DEMO_INTEGRITY"
+      ],
+      "at": "2026-10-25T20:13:20.523791+00:00",
+      "document_ids": [
+        "doc_1d75bdd22f5e494c",
+        "doc_634ee4e7a9f543e6",
+        "doc_bd6e237462ea4581",
+        "doc_56cf154300884055"
+      ],
+      "finding_ids": [
+        "finding_91e77c5f51da48a8",
+        "finding_bedd94b161234758",
+        "finding_502772352aef4d28",
+        "finding_2a3ea6d65e184727"
+      ],
+      "id": "run_5d0f5aae65c443f0",
+      "readiness": "REQUIRES_REVIEW",
+      "rule_pack": {
+        "effective_from": "2024-04-01",
+        "id": "APH_DEMO_V1",
+        "label": "DEMO_INTERPRETATIONS",
+        "revision_hash": "d1bdaaa96187c266784e79c81acda21fafa9f8c29da98ba2fea90ad6a31584eb",
+        "rules": [
+          {
+            "categories": [
+              "EOA_SELF_DISCLOSURE",
+              "INCREASE_IN_INTAKE"
+            ],
+            "document_type": "EOA_LETTER",
+            "id": "DEMO_REQUIRED_EOA",
+            "message": "Previous approval evidence is missing.",
+            "predicate": "required_document",
+            "severity": "MISSING",
+            "status": "ACTIVE"
+          },
+          {
+            "categories": [
+              "EOA_SELF_DISCLOSURE",
+              "INCREASE_IN_INTAKE"
+            ],
+            "document_type": "AFFIDAVIT",
+            "id": "DEMO_AFFIDAVIT",
+            "message": "Simulation checklist requires an affidavit.",
+            "predicate": "required_document",
+            "severity": "MISSING",
+            "status": "ACTIVE"
+          },
+          {
+            "categories": [
+              "INCREASE_IN_INTAKE"
+            ],
+            "document_type": "NOC",
+            "id": "DEMO_NOC",
+            "message": "Simulation intake-change checklist requires a NOC.",
+            "predicate": "required_document",
+            "severity": "MISSING",
+            "status": "ACTIVE"
+          },
+          {
+            "categories": [
+              "INCREASE_IN_INTAKE"
+            ],
+            "document_type": "FLOOR_PLAN",
+            "id": "DEMO_PLAN",
+            "message": "Floor-plan evidence is missing; physical facilities cannot be determined.",
+            "predicate": "required_document",
+            "severity": "MISSING",
+            "status": "ACTIVE"
+          },
+          {
+            "categories": [
+              "EOA_SELF_DISCLOSURE",
+              "INCREASE_IN_INTAKE"
+            ],
+            "id": "DEMO_VALIDITY",
+            "message": "Submitted evidence has passed its stated validity date.",
+            "predicate": "expiry",
+            "severity": "REVIEW_REQUIRED",
+            "status": "ACTIVE"
+          },
+          {
+            "categories": [
+              "EOA_SELF_DISCLOSURE",
+              "INCREASE_IN_INTAKE"
+            ],
+            "id": "DEMO_IDENTITY",
+            "message": "The document institution identifier differs from this application.",
+            "predicate": "identity",
+            "severity": "REVIEW_REQUIRED",
+            "status": "ACTIVE"
+          },
+          {
+            "categories": [
+              "EOA_SELF_DISCLOSURE",
+              "INCREASE_IN_INTAKE"
+            ],
+            "id": "DEMO_YEAR",
+            "message": "Approval year differs from the application's reference year.",
+            "predicate": "year",
+            "severity": "REVIEW_REQUIRED",
+            "status": "ACTIVE"
+          },
+          {
+            "categories": [
+              "EOA_SELF_DISCLOSURE",
+              "INCREASE_IN_INTAKE"
+            ],
+            "id": "DEMO_INTAKE",
+            "message": "Declared intake differs from the mock historical approval record.",
+            "predicate": "intake",
+            "severity": "REVIEW_REQUIRED",
+            "status": "ACTIVE"
+          },
+          {
+            "categories": [
+              "EOA_SELF_DISCLOSURE",
+              "INCREASE_IN_INTAKE"
+            ],
+            "id": "DEMO_ISSUER",
+            "message": "Issuer source check requires attention.",
+            "predicate": "issuer",
+            "severity": "REVIEW_REQUIRED",
+            "status": "ACTIVE"
+          },
+          {
+            "categories": [
+              "EOA_SELF_DISCLOSURE",
+              "INCREASE_IN_INTAKE"
+            ],
+            "id": "DEMO_INTEGRITY",
+            "message": "Potential integrity indicator; this is not proof of forgery.",
+            "predicate": "integrity",
+            "severity": "REVIEW_REQUIRED",
+            "status": "ACTIVE"
+          },
+          {
+            "categories": [
+              "INCREASE_IN_INTAKE"
+            ],
+            "id": "DEMO_INFRA",
+            "message": "Submitted plan cannot prove actual facilities. Physical inspection is required.",
+            "predicate": "infrastructure",
+            "severity": "REVIEW_REQUIRED",
+            "status": "ACTIVE"
+          },
+          {
+            "categories": [
+              "EOA_SELF_DISCLOSURE"
+            ],
+            "document_type": "ACCREDITATION_CERTIFICATE",
+            "id": "DRAFT_ACCREDITATION",
+            "message": "Candidate only: accreditation is not universally mandatory.",
+            "predicate": "required_document",
+            "severity": "MISSING",
+            "status": "DRAFT"
+          }
+        ],
+        "source": {
+          "captured_at": "2026-10-25",
+          "chapter": "Annexure 2",
+          "clause": "2.1(i) supports affidavit research. Remaining predicates are simulation assumptions, not validated mandatory APH requirements.",
+          "extraction_method": "Simulation predicates; official applicability review required",
+          "pdf_page": 97,
+          "printed_page": 81,
+          "source_content_hash": "153d54816f2cf11489218e239113544e8d49b73680009688baa7dc4880636051",
+          "title": "AICTE Approval Process Handbook 2024-25 to 2026-27",
+          "url": "https://cdnbbsr.s3waas.gov.in/s35938b4d054136e5d59ada6ec9c295d7a/uploads/2025/03/2025031399.pdf"
+        },
+        "status": "ACTIVE",
+        "valid_through": "2027-03-31",
+        "verified_by": "Local simulation administrator; not AICTE",
+        "version": 1
+      },
+      "submission_version": 1
+    }
+  ],
+  "review_context": {
+    "checklist": [
+      {
+        "document_type": "EOA_LETTER",
+        "required_by": "DEMO_REQUIRED_EOA",
+        "state": "SUBMITTED",
+        "document_ids": [
+          "doc_1d75bdd22f5e494c"
+        ],
+        "basis": "Active category-specific simulation checklist; official applicability is unvalidated",
+        "category": "EOA_SELF_DISCLOSURE",
+        "policy_revision": "d1bdaaa96187c266784e79c81acda21fafa9f8c29da98ba2fea90ad6a31584eb",
+        "authority": "DEMO_INTERPRETATIONS"
+      },
+      {
+        "document_type": "AFFIDAVIT",
+        "required_by": "DEMO_AFFIDAVIT",
+        "state": "SUBMITTED",
+        "document_ids": [
+          "doc_634ee4e7a9f543e6"
+        ],
+        "basis": "Active category-specific simulation checklist; official applicability is unvalidated",
+        "category": "EOA_SELF_DISCLOSURE",
+        "policy_revision": "d1bdaaa96187c266784e79c81acda21fafa9f8c29da98ba2fea90ad6a31584eb",
+        "authority": "DEMO_INTERPRETATIONS"
+      }
+    ],
+    "priorities": [
+      {
+        "finding_id": "finding_91e77c5f51da48a8",
+        "reason": "The available evidence does not resolve this check. Inspect its limits and record what still requires confirmation.",
+        "action": "Inspect the unresolved check",
+        "tone": "uncertain"
+      },
+      {
+        "finding_id": "finding_bedd94b161234758",
+        "reason": "The available evidence does not resolve this check. Inspect its limits and record what still requires confirmation.",
+        "action": "Inspect the unresolved check",
+        "tone": "uncertain"
+      },
+      {
+        "finding_id": "finding_502772352aef4d28",
+        "reason": "The available evidence does not resolve this check. Inspect its limits and record what still requires confirmation.",
+        "action": "Inspect the unresolved check",
+        "tone": "uncertain"
+      },
+      {
+        "finding_id": "finding_2a3ea6d65e184727",
+        "reason": "The available evidence does not resolve this check. Inspect its limits and record what still requires confirmation.",
+        "action": "Inspect the unresolved check",
+        "tone": "uncertain"
+      }
+    ],
+    "uncertainties": [
+      {
+        "finding_id": "finding_91e77c5f51da48a8",
+        "outcome": "SOURCE_UNAVAILABLE",
+        "message": "Issuer source check requires attention."
+      },
+      {
+        "finding_id": "finding_bedd94b161234758",
+        "outcome": "SOURCE_UNAVAILABLE",
+        "message": "Issuer source check requires attention."
+      },
+      {
+        "finding_id": "finding_502772352aef4d28",
+        "outcome": "SOURCE_UNAVAILABLE",
+        "message": "Issuer source check requires attention."
+      },
+      {
+        "finding_id": "finding_2a3ea6d65e184727",
+        "outcome": "SOURCE_UNAVAILABLE",
+        "message": "Issuer source check requires attention."
+      }
+    ],
+    "ranking_basis": "Workflow order: missing checklist evidence, conflicting values, then unresolved verification. This is not a legal severity or fraud ranking.",
+    "policy_revision": "d1bdaaa96187c266784e79c81acda21fafa9f8c29da98ba2fea90ad6a31584eb",
+    "checklist_available": true,
+    "run_id": "run_5d0f5aae65c443f0",
+    "run_at": "2026-10-25T20:13:20.523791+00:00",
+    "evidence_changed_since_run": false,
+    "review_notice": "Recording a finding review preserves its evidence and does not resolve the finding or grant approval. A rectification request asks for missing or corrected evidence in the local workflow."
+  }
+}

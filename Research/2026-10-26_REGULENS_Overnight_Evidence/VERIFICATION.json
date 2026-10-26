@@ -1,0 +1,13 @@
+{
+  "at": "2026-10-26T01:04:19.088816+00:00",
+  "status": "PASS",
+  "zip": "REGULENS_Overnight_All_Deliverables.zip",
+  "archive_sha256": "036fd2c17c1e7c8fb9bffdb8698213754ee0159631c2609745ecdef3dea75850",
+  "archive_bytes": 74159581,
+  "file_entries": 1702,
+  "all_payload_sha256_verified": 1701,
+  "zip_crc_test": "PASS",
+  "historical_six_deliverables_included": true,
+  "contents": "103answers,17-sectionpack,A-Kscorecard,3diagrams/Mermaid,7SVGcharts/raw,captures/report,corpora,baseline/candidate/backend/scripts/dependency manifests,6historical deliverables",
+  "excluded": "Temporary databases/sessions/signing keys,installed runtimes/model binaries,node_modules,large frontend art/build and unrelated projects. Evidence bundle is not a complete app installer."
+}

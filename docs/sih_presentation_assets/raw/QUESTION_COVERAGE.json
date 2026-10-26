@@ -1,0 +1,66 @@
+{
+  "at": "2026-10-26T01:04:15.111310+00:00",
+  "status": "PASS",
+  "numbered_questions": 103,
+  "answered": 103,
+  "all_ids_present": true,
+  "parts": {
+    "1": {
+      "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+      "evidence": "103answers+25-row implementation matrix"
+    },
+    "2": {
+      "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+      "evidence": "A-D25requirements"
+    },
+    "3": {
+      "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+      "evidence": "15answers+3actual SVG/Mermaid diagrams"
+    },
+    "4": {
+      "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+      "evidence": "15answers+executed model trace+4approach comparisons"
+    },
+    "5": {
+      "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+      "evidence": "15answers+inventory/split/license/regen records"
+    },
+    "6": {
+      "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+      "evidence": "A-K140-row scorecard+raw predictions+limits"
+    },
+    "7": {
+      "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+      "evidence": "7editable measured charts+rawJSON/CSV/captions"
+    },
+    "8": {
+      "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+      "evidence": "13answers+12rule provenance rows+3examples"
+    },
+    "9": {
+      "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+      "evidence": "3cases x11facts+real captures+actual PDF"
+    },
+    "10": {
+      "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+      "evidence": "15answers+5risks+resource/tenant tests"
+    },
+    "11": {
+      "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+      "evidence": "10answers+3impact statements+human-study protocol"
+    },
+    "12": {
+      "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+      "evidence": "10answers+5ranked differentiators+SIH26262limits"
+    },
+    "13": {
+      "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+      "evidence": "17sections+assets+reproduction"
+    },
+    "14": {
+      "status": "COVERED_WITH_EXPLICIT_LIMITATIONS",
+      "evidence": "Exactly6prescribed slide content briefs,noPPT"
+    }
+  },
+  "note": "Coverage is an editorial/checklist audit, not scientific validation. All unavailable measurements and institutional dependencies remain disclosed."
+}

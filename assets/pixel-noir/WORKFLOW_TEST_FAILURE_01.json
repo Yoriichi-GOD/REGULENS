@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-25T11:20:32.262Z",
+  "base_url": "http://127.0.0.1:54730",
+  "checks": [
+    {
+      "name": "Overview shows actual API totals",
+      "status": "PASS",
+      "elapsed_ms": 861
+    },
+    {
+      "name": "Queue search persists in URL",
+      "status": "PASS",
+      "elapsed_ms": 289
+    },
+    {
+      "name": "Expired finding opens exact field region",
+      "status": "FAIL",
+      "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.finding-card').filter({ hasText: 'Submitted evidence has passed its stated validity date.' }).getByRole('button', { name: 'Document Â· p.1', exact: true })\u001b[22m\n"
+    }
+  ],
+  "page_errors": [],
+  "status": "FAIL"
+}

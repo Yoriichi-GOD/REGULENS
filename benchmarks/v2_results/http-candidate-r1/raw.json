@@ -1,0 +1,290 @@
+[
+  {
+    "quality": "digital",
+    "repeat": 1,
+    "application_id": "APP_593e50d3d86d4c20",
+    "upload_documents": [
+      {
+        "document_id": "v2_train_00_0_EOA_LETTER",
+        "type": "EOA_LETTER",
+        "quality": "digital",
+        "sha256": "d09e0dbca9e0b03d25eb94667d3eb2772c445009776302d2427ba662a896944f",
+        "elapsed_ms": 913.8839999795891,
+        "status_code": 200,
+        "pages": 1
+      },
+      {
+        "document_id": "v2_train_06_0_AFFIDAVIT",
+        "type": "AFFIDAVIT",
+        "quality": "digital",
+        "sha256": "4a538369360efc75455b9e13dd7104b8de3042afaa9d85dbf927704139255035",
+        "elapsed_ms": 927.6893999776803,
+        "status_code": 200,
+        "pages": 1
+      },
+      {
+        "document_id": "v2_train_05_0_NOC",
+        "type": "NOC",
+        "quality": "digital",
+        "sha256": "229377011d4f5e5fa436fa3d200f00e197961b4c4d1de4ba0e9f980d15378234",
+        "elapsed_ms": 906.9298999966122,
+        "status_code": 200,
+        "pages": 1
+      },
+      {
+        "document_id": "v2_train_04_0_ACCREDITATION_CERTIFICATE",
+        "type": "ACCREDITATION_CERTIFICATE",
+        "quality": "digital",
+        "sha256": "69ba2ee6ac2d723b68339c871a522053f6f484648715ef4f8204d44b3fc7104d",
+        "elapsed_ms": 908.0557999841403,
+        "status_code": 200,
+        "pages": 1
+      }
+    ],
+    "validate_ms": 70.70010001189075,
+    "pdf_export_ms": 24.9545999977272,
+    "create_upload_check_export_ms": 3783.5720000148285,
+    "readiness": "REQUIRES_REVIEW",
+    "notice": "Timing fixture mixes source institutions deliberately; outcome is not an accuracy label."
+  },
+  {
+    "quality": "digital",
+    "repeat": 2,
+    "application_id": "APP_f67e7b9dccff4b77",
+    "upload_documents": [
+      {
+        "document_id": "v2_train_00_0_EOA_LETTER",
+        "type": "EOA_LETTER",
+        "quality": "digital",
+        "sha256": "d09e0dbca9e0b03d25eb94667d3eb2772c445009776302d2427ba662a896944f",
+        "elapsed_ms": 950.9959999995772,
+        "status_code": 200,
+        "pages": 1
+      },
+      {
+        "document_id": "v2_train_06_0_AFFIDAVIT",
+        "type": "AFFIDAVIT",
+        "quality": "digital",
+        "sha256": "4a538369360efc75455b9e13dd7104b8de3042afaa9d85dbf927704139255035",
+        "elapsed_ms": 945.948699984001,
+        "status_code": 200,
+        "pages": 1
+      },
+      {
+        "document_id": "v2_train_05_0_NOC",
+        "type": "NOC",
+        "quality": "digital",
+        "sha256": "229377011d4f5e5fa436fa3d200f00e197961b4c4d1de4ba0e9f980d15378234",
+        "elapsed_ms": 950.9140999871306,
+        "status_code": 200,
+        "pages": 1
+      },
+      {
+        "document_id": "v2_train_04_0_ACCREDITATION_CERTIFICATE",
+        "type": "ACCREDITATION_CERTIFICATE",
+        "quality": "digital",
+        "sha256": "69ba2ee6ac2d723b68339c871a522053f6f484648715ef4f8204d44b3fc7104d",
+        "elapsed_ms": 946.8021999928169,
+        "status_code": 200,
+        "pages": 1
+      }
+    ],
+    "validate_ms": 70.55400000535883,
+    "pdf_export_ms": 22.49810000648722,
+    "create_upload_check_export_ms": 3903.0630000052042,
+    "readiness": "REQUIRES_REVIEW",
+    "notice": "Timing fixture mixes source institutions deliberately; outcome is not an accuracy label."
+  },
+  {
+    "quality": "digital",
+    "repeat": 3,
+    "application_id": "APP_5a310e31bcb14850",
+    "upload_documents": [
+      {
+        "document_id": "v2_train_00_0_EOA_LETTER",
+        "type": "EOA_LETTER",
+        "quality": "digital",
+        "sha256": "d09e0dbca9e0b03d25eb94667d3eb2772c445009776302d2427ba662a896944f",
+        "elapsed_ms": 937.1758000052068,
+        "status_code": 200,
+        "pages": 1
+      },
+      {
+        "document_id": "v2_train_06_0_AFFIDAVIT",
+        "type": "AFFIDAVIT",
+        "quality": "digital",
+        "sha256": "4a538369360efc75455b9e13dd7104b8de3042afaa9d85dbf927704139255035",
+        "elapsed_ms": 941.1255000159144,
+        "status_code": 200,
+        "pages": 1
+      },
+      {
+        "document_id": "v2_train_05_0_NOC",
+        "type": "NOC",
+        "quality": "digital",
+        "sha256": "229377011d4f5e5fa436fa3d200f00e197961b4c4d1de4ba0e9f980d15378234",
+        "elapsed_ms": 924.4106000114698,
+        "status_code": 200,
+        "pages": 1
+      },
+      {
+        "document_id": "v2_train_04_0_ACCREDITATION_CERTIFICATE",
+        "type": "ACCREDITATION_CERTIFICATE",
+        "quality": "digital",
+        "sha256": "69ba2ee6ac2d723b68339c871a522053f6f484648715ef4f8204d44b3fc7104d",
+        "elapsed_ms": 902.0872999972198,
+        "status_code": 200,
+        "pages": 1
+      }
+    ],
+    "validate_ms": 71.98239999706857,
+    "pdf_export_ms": 23.448699997970834,
+    "create_upload_check_export_ms": 3825.134500017157,
+    "readiness": "REQUIRES_REVIEW",
+    "notice": "Timing fixture mixes source institutions deliberately; outcome is not an accuracy label."
+  },
+  {
+    "quality": "clean_scan",
+    "repeat": 1,
+    "application_id": "APP_68e5bb2eb90b487e",
+    "upload_documents": [
+      {
+        "document_id": "v2_train_01_0_EOA_LETTER",
+        "type": "EOA_LETTER",
+        "quality": "clean_scan",
+        "sha256": "2d728eba87862de18af760fb52cc9ca5d1e7db9b16d80eb80db51651a4710756",
+        "elapsed_ms": 5001.356599997962,
+        "status_code": 200,
+        "pages": 1
+      },
+      {
+        "document_id": "v2_train_00_0_AFFIDAVIT",
+        "type": "AFFIDAVIT",
+        "quality": "clean_scan",
+        "sha256": "401d11deb50ad8867f35a2c063cf1033cc91aab4e1faec75c1083920837729d0",
+        "elapsed_ms": 5014.5403999777045,
+        "status_code": 200,
+        "pages": 1
+      },
+      {
+        "document_id": "v2_train_06_0_NOC",
+        "type": "NOC",
+        "quality": "clean_scan",
+        "sha256": "9e27db6f7096380e3045b4cd414d921bcf78ab6173e9308566e90a10a3f5884b",
+        "elapsed_ms": 4864.835300017148,
+        "status_code": 200,
+        "pages": 1
+      },
+      {
+        "document_id": "v2_train_05_0_ACCREDITATION_CERTIFICATE",
+        "type": "ACCREDITATION_CERTIFICATE",
+        "quality": "clean_scan",
+        "sha256": "8fbb8b7e78fb5fe120ab606ff94f1bf5a3b3d854c64c1671f25ba74ffdd40c6a",
+        "elapsed_ms": 4915.6643000023905,
+        "status_code": 200,
+        "pages": 1
+      }
+    ],
+    "validate_ms": 71.40099999378435,
+    "pdf_export_ms": 23.360000021057203,
+    "create_upload_check_export_ms": 19915.211699990323,
+    "readiness": "REQUIRES_REVIEW",
+    "notice": "Timing fixture mixes source institutions deliberately; outcome is not an accuracy label."
+  },
+  {
+    "quality": "clean_scan",
+    "repeat": 2,
+    "application_id": "APP_11b0f7632df948be",
+    "upload_documents": [
+      {
+        "document_id": "v2_train_01_0_EOA_LETTER",
+        "type": "EOA_LETTER",
+        "quality": "clean_scan",
+        "sha256": "2d728eba87862de18af760fb52cc9ca5d1e7db9b16d80eb80db51651a4710756",
+        "elapsed_ms": 4794.242200005101,
+        "status_code": 200,
+        "pages": 1
+      },
+      {
+        "document_id": "v2_train_00_0_AFFIDAVIT",
+        "type": "AFFIDAVIT",
+        "quality": "clean_scan",
+        "sha256": "401d11deb50ad8867f35a2c063cf1033cc91aab4e1faec75c1083920837729d0",
+        "elapsed_ms": 4703.713199996855,
+        "status_code": 200,
+        "pages": 1
+      },
+      {
+        "document_id": "v2_train_06_0_NOC",
+        "type": "NOC",
+        "quality": "clean_scan",
+        "sha256": "9e27db6f7096380e3045b4cd414d921bcf78ab6173e9308566e90a10a3f5884b",
+        "elapsed_ms": 4860.755500005325,
+        "status_code": 200,
+        "pages": 1
+      },
+      {
+        "document_id": "v2_train_05_0_ACCREDITATION_CERTIFICATE",
+        "type": "ACCREDITATION_CERTIFICATE",
+        "quality": "clean_scan",
+        "sha256": "8fbb8b7e78fb5fe120ab606ff94f1bf5a3b3d854c64c1671f25ba74ffdd40c6a",
+        "elapsed_ms": 5209.599299996626,
+        "status_code": 200,
+        "pages": 1
+      }
+    ],
+    "validate_ms": 88.75190000981092,
+    "pdf_export_ms": 23.545100004412234,
+    "create_upload_check_export_ms": 19696.360400004778,
+    "readiness": "REQUIRES_REVIEW",
+    "notice": "Timing fixture mixes source institutions deliberately; outcome is not an accuracy label."
+  },
+  {
+    "quality": "clean_scan",
+    "repeat": 3,
+    "application_id": "APP_6b37e832a0f94217",
+    "upload_documents": [
+      {
+        "document_id": "v2_train_01_0_EOA_LETTER",
+        "type": "EOA_LETTER",
+        "quality": "clean_scan",
+        "sha256": "2d728eba87862de18af760fb52cc9ca5d1e7db9b16d80eb80db51651a4710756",
+        "elapsed_ms": 4828.517100017052,
+        "status_code": 200,
+        "pages": 1
+      },
+      {
+        "document_id": "v2_train_00_0_AFFIDAVIT",
+        "type": "AFFIDAVIT",
+        "quality": "clean_scan",
+        "sha256": "401d11deb50ad8867f35a2c063cf1033cc91aab4e1faec75c1083920837729d0",
+        "elapsed_ms": 4742.402100004256,
+        "status_code": 200,
+        "pages": 1
+      },
+      {
+        "document_id": "v2_train_06_0_NOC",
+        "type": "NOC",
+        "quality": "clean_scan",
+        "sha256": "9e27db6f7096380e3045b4cd414d921bcf78ab6173e9308566e90a10a3f5884b",
+        "elapsed_ms": 4903.878299985081,
+        "status_code": 200,
+        "pages": 1
+      },
+      {
+        "document_id": "v2_train_05_0_ACCREDITATION_CERTIFICATE",
+        "type": "ACCREDITATION_CERTIFICATE",
+        "quality": "clean_scan",
+        "sha256": "8fbb8b7e78fb5fe120ab606ff94f1bf5a3b3d854c64c1671f25ba74ffdd40c6a",
+        "elapsed_ms": 4921.794800000498,
+        "status_code": 200,
+        "pages": 1
+      }
+    ],
+    "validate_ms": 72.59510000585578,
+    "pdf_export_ms": 23.993400012841448,
+    "create_upload_check_export_ms": 19509.14609999745,
+    "readiness": "REQUIRES_REVIEW",
+    "notice": "Timing fixture mixes source institutions deliberately; outcome is not an accuracy label."
+  }
+]

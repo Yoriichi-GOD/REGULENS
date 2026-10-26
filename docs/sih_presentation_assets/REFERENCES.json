@@ -1,0 +1,57 @@
+{
+  "checked_at": "2026-10-25T21:19:28.598082+00:00",
+  "sources": [
+    {
+      "url": "https://sih.gov.in/sih2026PS",
+      "status": "403 Forbidden on direct read",
+      "support": "Official directory attempted; current exact PS wording/deadline NOT independently verified",
+      "scope": "User-supplied SIH26261 identity is retained as supplied."
+    },
+    {
+      "url": "https://gujacpc.admissions.nic.in/document/aicte-approval-process-handbook-2024-25-to-2026-27/",
+      "status": "Accessible government landing page",
+      "support": "Lists Approval Process Handbook 2024-25 to 2026-27 and links government-hosted PDF",
+      "scope": "Retained PDF hash and inspected anchors govern clauses; no amendment-completeness claim."
+    },
+    {
+      "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1983013&lang=2&reg=48",
+      "status": "Accessible primary release during audit",
+      "support": "Handbook release context",
+      "scope": "Not proof of individual rule applicability."
+    },
+    {
+      "url": "https://github.com/RapidAI/RapidOCR",
+      "status": "Accessible primary repository",
+      "support": "Upstream OCR toolbox and PaddleOCR-to-ONNX context; source Apache-2.0 statement",
+      "scope": "Installed 1.4.4 files and actual execution trace determine REGULENS behavior, not current main branch."
+    },
+    {
+      "url": "https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/version2.x/ppocr/blog/PP-OCRv4_introduction.md",
+      "status": "Primary technical report found",
+      "support": "Upstream PP-OCRv4 technical context",
+      "scope": "REGULENS uses converted pretrained artifacts, not its own training or upstream benchmark results."
+    },
+    {
+      "url": "https://arxiv.org/abs/1911.08947",
+      "status": "Primary research record verified",
+      "title": "Real-time Scene Text Detection with Differentiable Binarization",
+      "authors": "Minghui Liao; Zhaoyi Wan; Cong Yao; Kai Chen; Xiang Bai",
+      "support": "Relevant detector-method background",
+      "scope": "Not a REGULENS experiment; no imported performance numbers."
+    },
+    {
+      "url": "https://arxiv.org/abs/2206.03001",
+      "status": "Primary research record verified",
+      "title": "PP-OCRv3: More Attempts for the Improvement of Ultra Lightweight OCR System",
+      "support": "Predecessor OCR-system background",
+      "scope": "Related work only; installed model is PP-OCRv4, not a REGULENS PP-OCRv3 comparison."
+    },
+    {
+      "url": "https://pymupdf.readthedocs.io/en/latest/recipes-text.html",
+      "status": "Official documentation reference",
+      "support": "PDF text extraction geometry background",
+      "scope": "Installed package/source and tests govern exact local behavior."
+    }
+  ],
+  "excluded_reference": "An exploratory arXiv URL 2303.01829 resolved to unrelated neural-network biology research and is intentionally not cited as OCR evidence."
+}

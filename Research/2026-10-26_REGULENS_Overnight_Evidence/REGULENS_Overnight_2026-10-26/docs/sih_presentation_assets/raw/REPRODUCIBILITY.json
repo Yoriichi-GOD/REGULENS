@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "regeneration_files": 954,
+  "differing_files": [],
+  "v1_exposed_regression": {
+    "readiness": 1.0,
+    "class": 0.9873417721518988,
+    "field_right": 1088,
+    "field_total": 1106,
+    "findings_f1": 1.0,
+    "applications": 40,
+    "documents": 158
+  },
+  "limit": "V1 is exposed/regression only. V2 exact bytes reproducible in the same installed environment; timing/UUID/audit timestamps not deterministic."
+}

@@ -1,0 +1,68 @@
+{
+  "at": "2026-10-25T11:35:36.060Z",
+  "base_url": "http://127.0.0.1:55876",
+  "checks": [
+    {
+      "name": "Overview shows actual API totals",
+      "status": "PASS",
+      "elapsed_ms": 962
+    },
+    {
+      "name": "Queue search persists in URL",
+      "status": "PASS",
+      "elapsed_ms": 326
+    },
+    {
+      "name": "Expired finding opens exact field region",
+      "status": "PASS",
+      "elapsed_ms": 429
+    },
+    {
+      "name": "Record and rule evidence are inspectable",
+      "status": "PASS",
+      "elapsed_ms": 168
+    },
+    {
+      "name": "Dialog keyboard focus stays contained and Escape closes it",
+      "status": "PASS",
+      "elapsed_ms": 83
+    },
+    {
+      "name": "Human review persists and export downloads",
+      "status": "PASS",
+      "elapsed_ms": 663
+    },
+    {
+      "name": "Mock outage is unavailable and can be retried",
+      "status": "PASS",
+      "elapsed_ms": 913
+    },
+    {
+      "name": "Three golden cases remain distinct",
+      "status": "PASS",
+      "elapsed_ms": 267
+    },
+    {
+      "name": "Real upload and rectification retains prior evidence",
+      "status": "PASS",
+      "elapsed_ms": 4915
+    },
+    {
+      "name": "Rulebook, infrastructure, audit, benchmark and settings render",
+      "status": "PASS",
+      "elapsed_ms": 2175
+    },
+    {
+      "name": "Read-only identity is enforced in browser and API",
+      "status": "PASS",
+      "elapsed_ms": 114
+    },
+    {
+      "name": "Responsive 1024 and 390 layouts contain page width",
+      "status": "PASS",
+      "elapsed_ms": 706
+    }
+  ],
+  "page_errors": [],
+  "status": "PASS"
+}

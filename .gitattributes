@@ -1,0 +1,3 @@
+# Preserve source, corpus and historical evidence bytes across checkouts.
+# Frozen SHA256 records depend on retaining their original line endings.
+* -text

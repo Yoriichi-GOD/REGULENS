@@ -1,0 +1,166 @@
+{
+  "v1": {
+    "path": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\data\\generated",
+    "manifest_sha256": "1e44af3db3868efbefea6a2b757f86aaad5592d33296138138679a1e9b720363",
+    "applications": 120,
+    "documents": 474,
+    "unique_document_hashes": 468,
+    "classes": {
+      "EOA_LETTER": 126,
+      "AFFIDAVIT": 108,
+      "NOC": 114,
+      "ACCREDITATION_CERTIFICATE": 120,
+      "FLOOR_PLAN": 6
+    },
+    "expected_readiness_counts": {
+      "PRELIMINARY_COMPLETE": 48,
+      "INCOMPLETE": 12,
+      "REQUIRES_REVIEW": 60
+    },
+    "literal_clean_scenario": 6,
+    "non_complete_oracle_cases": 72,
+    "scenarios": {
+      "clean": 6,
+      "missing_affidavit": 6,
+      "record_substitution": 6,
+      "expired_certificate": 6,
+      "old_approval_year": 6,
+      "institution_id_typo": 6,
+      "name_punctuation": 6,
+      "similar_name_distinct_id": 6,
+      "intake_discrepancy": 6,
+      "proposed_increase": 6,
+      "missing_increase_evidence": 6,
+      "ledger_without_receipt": 6,
+      "scan": 6,
+      "rotated_scan": 6,
+      "unreadable_scan": 6,
+      "issuer_offline": 6,
+      "issuer_mismatch": 6,
+      "duplicate_input": 6,
+      "revision_indicator": 6,
+      "document_prompt_injection": 6
+    },
+    "qualities": {
+      "digital": 456,
+      "clean": 6,
+      "rotated": 6,
+      "unreadable": 6
+    },
+    "splits": {
+      "train": {
+        "applications": 60,
+        "documents": 237,
+        "template_ids": [
+          0,
+          1,
+          2
+        ]
+      },
+      "validation": {
+        "applications": 20,
+        "documents": 79,
+        "template_ids": [
+          3
+        ]
+      },
+      "test": {
+        "applications": 40,
+        "documents": 158,
+        "template_ids": [
+          4,
+          5
+        ]
+      }
+    },
+    "license": "Generated synthetic fixtures; distribution license not selected"
+  },
+  "v2": {
+    "path": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\data\\benchmark_v2_20261026",
+    "manifest_sha256": "a0cb68d246f4f0aec07f03fb4ebe1def489337f6bad306421293dc75ef3ef7f4",
+    "applications": 240,
+    "documents": 960,
+    "unique_document_hashes": 950,
+    "classes": {
+      "EOA_LETTER": 250,
+      "AFFIDAVIT": 220,
+      "NOC": 230,
+      "ACCREDITATION_CERTIFICATE": 240,
+      "FLOOR_PLAN": 20
+    },
+    "expected_readiness_counts": {
+      "PRELIMINARY_COMPLETE": 90,
+      "INCOMPLETE": 20,
+      "REQUIRES_REVIEW": 130
+    },
+    "literal_clean_scenario": 10,
+    "non_complete_oracle_cases": 150,
+    "scenarios": {
+      "clean": 10,
+      "missing_affidavit": 10,
+      "record_substitution": 10,
+      "expired_certificate": 10,
+      "old_approval_year": 10,
+      "institution_id_typo": 10,
+      "name_punctuation": 10,
+      "similar_name_distinct_id": 10,
+      "intake_discrepancy": 10,
+      "proposed_increase": 10,
+      "missing_increase_evidence": 10,
+      "ledger_without_receipt": 10,
+      "clean_scan": 10,
+      "rotated_scan": 10,
+      "unreadable_scan": 10,
+      "issuer_offline": 10,
+      "issuer_mismatch": 10,
+      "duplicate_input": 10,
+      "revision_indicator": 10,
+      "document_prompt_injection": 10,
+      "benign_revision_quotation": 10,
+      "invalid_date": 10,
+      "policy_out_of_range": 10,
+      "missing_critical_id": 10
+    },
+    "qualities": {
+      "digital": 122,
+      "clean_scan": 133,
+      "rotated_scan": 142,
+      "blurred_scan": 143,
+      "low_resolution": 143,
+      "low_contrast": 137,
+      "jpeg_scan": 130,
+      "unreadable_scan": 10
+    },
+    "splits": {
+      "train": {
+        "applications": 96,
+        "documents": 384,
+        "template_ids": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "validation": {
+        "applications": 48,
+        "documents": 192,
+        "template_ids": [
+          4,
+          5
+        ]
+      },
+      "test": {
+        "applications": 96,
+        "documents": 384,
+        "template_ids": [
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    },
+    "license": "Generated synthetic fixtures; distribution license not selected"
+  }
+}

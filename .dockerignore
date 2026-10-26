@@ -1,0 +1,7 @@
+.venv
+.runtime
+.git
+frontend/node_modules
+data
+assets
+benchmarks/results

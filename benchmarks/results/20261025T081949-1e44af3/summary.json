@@ -1,0 +1,352 @@
+{
+  "run_id": "20261025T081949-1e44af3",
+  "started_at": "2026-10-25T08:19:49.743319+00:00",
+  "finished_at": "2026-10-25T08:20:22.146611+00:00",
+  "dataset_hash": "1e44af3db3868efbefea6a2b757f86aaad5592d33296138138679a1e9b720363",
+  "split": "test",
+  "test_cases": 40,
+  "documents": 158,
+  "ocr_documents": 6,
+  "metrics": {
+    "status_accuracy": 1.0,
+    "status_macro_f1": 1.0,
+    "finding_precision": 1.0,
+    "finding_recall": 1.0,
+    "finding_f1": 1.0,
+    "field_exact_match": 0.976491862567812,
+    "field_right": 1080,
+    "field_total": 1106,
+    "class_accuracy": 0.9873417721518988,
+    "field_value_cer_on_scans": 0.5794117647058824,
+    "field_value_wer_on_scans": 0.6388888888888888,
+    "evidence_link_rate": 1.0,
+    "evidence_refs": 80,
+    "false_live_verified": 0
+  },
+  "latency": {
+    "median_ms": 1.9301000138511881,
+    "p95_ms": 12.95080001000315,
+    "n": 158,
+    "first_document_ms": 93.04159999010153
+  },
+  "comparisons": [
+    {
+      "name": "Embedded-text baseline",
+      "status_accuracy": 0.9,
+      "correct_cases": 36,
+      "finding_precision": 0.8823529411764706,
+      "finding_recall": 1.0,
+      "finding_f1": 0.9375,
+      "tp": 30,
+      "fp": 4,
+      "fn": 0,
+      "status_wilson_95": [
+        0.7694792561952611,
+        0.9604211124044252
+      ]
+    },
+    {
+      "name": "OCR + evidence checks",
+      "status_accuracy": 1.0,
+      "correct_cases": 40,
+      "finding_precision": 1.0,
+      "finding_recall": 1.0,
+      "finding_f1": 1.0,
+      "tp": 30,
+      "fp": 0,
+      "fn": 0,
+      "status_wilson_95": [
+        0.9123754607496077,
+        1
+      ]
+    },
+    {
+      "name": "Ablation: no issuer source",
+      "status_accuracy": 0.9,
+      "correct_cases": 36,
+      "finding_precision": 1.0,
+      "finding_recall": 0.8,
+      "finding_f1": 0.8888888888888888,
+      "tp": 24,
+      "fp": 0,
+      "fn": 6,
+      "status_wilson_95": [
+        0.7694792561952611,
+        0.9604211124044252
+      ]
+    },
+    {
+      "name": "Ablation: no category filter",
+      "status_accuracy": 0.15,
+      "correct_cases": 6,
+      "finding_precision": 0.46875,
+      "finding_recall": 1.0,
+      "finding_f1": 0.6382978723404256,
+      "tp": 30,
+      "fp": 34,
+      "fn": 0,
+      "status_wilson_95": [
+        0.07061091708507435,
+        0.2907262603902003
+      ]
+    }
+  ],
+  "confusion_matrix": {
+    "PRELIMINARY_COMPLETE": {
+      "PRELIMINARY_COMPLETE": 16
+    },
+    "INCOMPLETE": {
+      "INCOMPLETE": 4
+    },
+    "REQUIRES_REVIEW": {
+      "REQUIRES_REVIEW": 20
+    }
+  },
+  "class_confusion_matrix": {
+    "EOA_LETTER": {
+      "EOA_LETTER": 42
+    },
+    "AFFIDAVIT": {
+      "AFFIDAVIT": 34,
+      "UNKNOWN": 2
+    },
+    "NOC": {
+      "NOC": 38
+    },
+    "ACCREDITATION_CERTIFICATE": {
+      "ACCREDITATION_CERTIFICATE": 40
+    },
+    "FLOOR_PLAN": {
+      "FLOOR_PLAN": 2
+    }
+  },
+  "errors": [],
+  "field_errors": [
+    {
+      "document_id": "syn_case_00092_AFFIDAVIT",
+      "case_id": "syn_case_00092",
+      "field": "institution_id",
+      "expected": "SYN-26261-INST-0092",
+      "predicted": "",
+      "transform": "clean"
+    },
+    {
+      "document_id": "syn_case_00093_AFFIDAVIT",
+      "case_id": "syn_case_00093",
+      "field": "academic_year",
+      "expected": "2026-27",
+      "predicted": "",
+      "transform": "rotated"
+    },
+    {
+      "document_id": "syn_case_00093_AFFIDAVIT",
+      "case_id": "syn_case_00093",
+      "field": "approved_intake",
+      "expected": "120",
+      "predicted": "",
+      "transform": "rotated"
+    },
+    {
+      "document_id": "syn_case_00093_AFFIDAVIT",
+      "case_id": "syn_case_00093",
+      "field": "institution_id",
+      "expected": "SYN-26261-INST-0093",
+      "predicted": "",
+      "transform": "rotated"
+    },
+    {
+      "document_id": "syn_case_00093_AFFIDAVIT",
+      "case_id": "syn_case_00093",
+      "field": "institution_name",
+      "expected": "Northstar Institute of Technology 093",
+      "predicted": "",
+      "transform": "rotated"
+    },
+    {
+      "document_id": "syn_case_00093_AFFIDAVIT",
+      "case_id": "syn_case_00093",
+      "field": "programme",
+      "expected": "Computer Engineering",
+      "predicted": "ComputerEngineering",
+      "transform": "rotated"
+    },
+    {
+      "document_id": "syn_case_00094_AFFIDAVIT",
+      "case_id": "syn_case_00094",
+      "field": "academic_year",
+      "expected": "2026-27",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00094_AFFIDAVIT",
+      "case_id": "syn_case_00094",
+      "field": "approved_intake",
+      "expected": "120",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00094_AFFIDAVIT",
+      "case_id": "syn_case_00094",
+      "field": "institution_id",
+      "expected": "SYN-26261-INST-0094",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00094_AFFIDAVIT",
+      "case_id": "syn_case_00094",
+      "field": "institution_name",
+      "expected": "Aster Institute of Technology 094",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00094_AFFIDAVIT",
+      "case_id": "syn_case_00094",
+      "field": "programme",
+      "expected": "Computer Engineering",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00094_AFFIDAVIT",
+      "case_id": "syn_case_00094",
+      "field": "reference",
+      "expected": "SYN-REF-TEST-0094-1",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00094_AFFIDAVIT",
+      "case_id": "syn_case_00094",
+      "field": "valid_through",
+      "expected": "2027-08-31",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00112_AFFIDAVIT",
+      "case_id": "syn_case_00112",
+      "field": "institution_id",
+      "expected": "SYN-26261-INST-0112",
+      "predicted": "",
+      "transform": "clean"
+    },
+    {
+      "document_id": "syn_case_00113_AFFIDAVIT",
+      "case_id": "syn_case_00113",
+      "field": "academic_year",
+      "expected": "2026-27",
+      "predicted": "",
+      "transform": "rotated"
+    },
+    {
+      "document_id": "syn_case_00113_AFFIDAVIT",
+      "case_id": "syn_case_00113",
+      "field": "approved_intake",
+      "expected": "120",
+      "predicted": "",
+      "transform": "rotated"
+    },
+    {
+      "document_id": "syn_case_00113_AFFIDAVIT",
+      "case_id": "syn_case_00113",
+      "field": "institution_id",
+      "expected": "SYN-26261-INST-0113",
+      "predicted": "",
+      "transform": "rotated"
+    },
+    {
+      "document_id": "syn_case_00113_AFFIDAVIT",
+      "case_id": "syn_case_00113",
+      "field": "institution_name",
+      "expected": "Northstar Institute of Technology 113",
+      "predicted": "",
+      "transform": "rotated"
+    },
+    {
+      "document_id": "syn_case_00113_AFFIDAVIT",
+      "case_id": "syn_case_00113",
+      "field": "programme",
+      "expected": "Computer Engineering",
+      "predicted": "ComputerEngineering",
+      "transform": "rotated"
+    },
+    {
+      "document_id": "syn_case_00114_AFFIDAVIT",
+      "case_id": "syn_case_00114",
+      "field": "academic_year",
+      "expected": "2026-27",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00114_AFFIDAVIT",
+      "case_id": "syn_case_00114",
+      "field": "approved_intake",
+      "expected": "120",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00114_AFFIDAVIT",
+      "case_id": "syn_case_00114",
+      "field": "institution_id",
+      "expected": "SYN-26261-INST-0114",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00114_AFFIDAVIT",
+      "case_id": "syn_case_00114",
+      "field": "institution_name",
+      "expected": "Aster Institute of Technology 114",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00114_AFFIDAVIT",
+      "case_id": "syn_case_00114",
+      "field": "programme",
+      "expected": "Computer Engineering",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00114_AFFIDAVIT",
+      "case_id": "syn_case_00114",
+      "field": "reference",
+      "expected": "SYN-REF-TEST-0114-1",
+      "predicted": "",
+      "transform": "unreadable"
+    },
+    {
+      "document_id": "syn_case_00114_AFFIDAVIT",
+      "case_id": "syn_case_00114",
+      "field": "valid_through",
+      "expected": "2027-08-31",
+      "predicted": "",
+      "transform": "unreadable"
+    }
+  ],
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.14",
+    "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "logical_cores": 32,
+    "ram_gib": 23.05,
+    "engine": "RapidOCR ONNX CPU / heading+regex v1",
+    "dependency_lock_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "integrity": {
+    "status": "PASS",
+    "cases": 120,
+    "documents": 474,
+    "template_entity_hash_reference_leakage": 0,
+    "manifest_sha256": "1e44af3db3868efbefea6a2b757f86aaad5592d33296138138679a1e9b720363"
+  },
+  "elapsed_seconds": 32.760425329208374,
+  "limitations": "Synthetic procedural oracles; two held-out layouts, no human gold-label review, no real institution documents. CER/WER measure extracted field values on six scan fixtures, not full-page transcription. Evidence-link metric checks structure, not legal sufficiency. No model training or real-world compliance accuracy claim."
+}

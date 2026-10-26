@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "fresh_store": "C:\\Users\\nrgen\\OneDrive\\Documents\\ChatGPT\\SIH 26261\\.runtime\\clean-room-1792918071503839200",
+  "computed_applications": 6,
+  "golden_cases": {
+    "APP-DEMO-001": "PRELIMINARY_COMPLETE",
+    "APP-DEMO-018": "INCOMPLETE",
+    "APP-DEMO-027": "REQUIRES_REVIEW"
+  },
+  "occupied_port_preserved": true,
+  "pdf_report": "C:\\Users\\nrgen\\OneDrive\\Documents\\ChatGPT\\SIH 26261\\.runtime\\clean-room-1792918071503839200\\sample_report.pdf",
+  "ocr_documents_parsed": 1,
+  "ocr_institution_id_extracted": true
+}

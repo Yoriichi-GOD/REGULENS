@@ -1,0 +1,584 @@
+{
+  "protocol": "docs/BENCHMARK_V2_PROTOCOL.md",
+  "engine": "baseline",
+  "split": "test",
+  "started_at": "2026-10-25T21:14:27.196959+00:00",
+  "finished_at": "2026-10-25T21:23:34.789642+00:00",
+  "source_root": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\.runtime\\overnight-20261026\\baseline-source",
+  "source_hashes": {
+    "backend\\db.py": "2bdd4280a0edabcbcf36e57f1cac6ccb0d24660050242ff9c8be3187bb0d63f0",
+    "backend\\issuer.py": "299eff2523279c94cbb425c15cbb7983b78cf0e2575a57decd4b20579692c25d",
+    "backend\\main.py": "505f473a48113592e2cf9cb9a595537073e64e9c34ee2e16ce9bf33017251424",
+    "backend\\processing.py": "78876e3a78d5384a77c03f7902165407c34dbdcbf2d7e1ec404702c969aa2b8c",
+    "backend\\service.py": "f6a44044c976221b00fac35210e73b5d56a18e78de6de318cdf644c5eb672183",
+    "backend\\__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "backend\\tests\\test_core.py": "3ea351b00763a0be76a0f926474ea34f7f8a1a7690273f07ea3f2df128efaf2a",
+    "policies\\demo_rules.json": "9f05758e412fa8eb3a6ac6e8ff91043c5b42452a9a16f57a54256919cde192f7"
+  },
+  "dataset": "C:\\Users\\nrgen\\.codex\\scratch\\Regulens\\data\\benchmark_v2_20261026",
+  "dataset_manifest_sha256": "a0cb68d246f4f0aec07f03fb4ebe1def489337f6bad306421293dc75ef3ef7f4",
+  "git_commit": "NOT AVAILABLE: source folder has no Git repository",
+  "applications": 96,
+  "documents": 384,
+  "readiness": {
+    "correct": 75,
+    "accuracy": 0.78125,
+    "wilson_95": [
+      0.6886190795275433,
+      0.8522376375122478
+    ],
+    "confusion_matrix": {
+      "PRELIMINARY_COMPLETE": {
+        "REQUIRES_REVIEW": 17,
+        "PRELIMINARY_COMPLETE": 19
+      },
+      "INCOMPLETE": {
+        "INCOMPLETE": 8
+      },
+      "REQUIRES_REVIEW": {
+        "PRELIMINARY_COMPLETE": 4,
+        "REQUIRES_REVIEW": 48
+      }
+    }
+  },
+  "findings": {
+    "tp": 71,
+    "fp": 41,
+    "fn": 5,
+    "tn": null,
+    "precision": 0.6339285714285714,
+    "recall": 0.9342105263157895,
+    "f1": 0.7553191489361702,
+    "false_positive_rate": null
+  },
+  "classification": {
+    "correct": 125,
+    "accuracy": 0.3255208333333333,
+    "macro_f1": 0.46512473827797024,
+    "per_class": {
+      "EOA_LETTER": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 87,
+        "tn": null,
+        "precision": 1.0,
+        "recall": 0.13,
+        "f1": 0.23008849557522124,
+        "false_positive_rate": null,
+        "support": 100
+      },
+      "AFFIDAVIT": {
+        "tp": 84,
+        "fp": 0,
+        "fn": 4,
+        "tn": null,
+        "precision": 1.0,
+        "recall": 0.9545454545454546,
+        "f1": 0.9767441860465116,
+        "false_positive_rate": null,
+        "support": 88
+      },
+      "NOC": {
+        "tp": 11,
+        "fp": 0,
+        "fn": 81,
+        "tn": null,
+        "precision": 1.0,
+        "recall": 0.11956521739130435,
+        "f1": 0.21359223300970873,
+        "false_positive_rate": null,
+        "support": 92
+      },
+      "ACCREDITATION_CERTIFICATE": {
+        "tp": 13,
+        "fp": 0,
+        "fn": 83,
+        "tn": null,
+        "precision": 1.0,
+        "recall": 0.13541666666666666,
+        "f1": 0.23853211009174313,
+        "false_positive_rate": null,
+        "support": 96
+      },
+      "FLOOR_PLAN": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 4,
+        "tn": null,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "false_positive_rate": null,
+        "support": 8
+      }
+    },
+    "confusion_matrix": {
+      "EOA_LETTER": {
+        "EOA_LETTER": 13,
+        "UNKNOWN": 87
+      },
+      "AFFIDAVIT": {
+        "AFFIDAVIT": 84,
+        "UNKNOWN": 4
+      },
+      "NOC": {
+        "UNKNOWN": 81,
+        "NOC": 11
+      },
+      "ACCREDITATION_CERTIFICATE": {
+        "UNKNOWN": 83,
+        "ACCREDITATION_CERTIFICATE": 13
+      },
+      "FLOOR_PLAN": {
+        "UNKNOWN": 4,
+        "FLOOR_PLAN": 4
+      }
+    }
+  },
+  "fields": {
+    "tp": 1858,
+    "fp": 588,
+    "fn": 826,
+    "tn": null,
+    "precision": 0.759607522485691,
+    "recall": 0.6922503725782414,
+    "f1": 0.7243664717348928,
+    "false_positive_rate": null,
+    "correct": 1858,
+    "expected": 2684,
+    "strict_exact": 0.6922503725782414,
+    "per_field": {
+      "institution_id": {
+        "tp": 376,
+        "fp": 0,
+        "fn": 4,
+        "tn": null,
+        "precision": 1.0,
+        "recall": 0.9894736842105263,
+        "f1": 0.9947089947089947,
+        "false_positive_rate": null,
+        "expected": 380,
+        "predicted": 376,
+        "strict_exact": 0.9894736842105263
+      },
+      "programme": {
+        "tp": 187,
+        "fp": 193,
+        "fn": 197,
+        "tn": null,
+        "precision": 0.4921052631578947,
+        "recall": 0.4869791666666667,
+        "f1": 0.4895287958115183,
+        "false_positive_rate": null,
+        "expected": 384,
+        "predicted": 380,
+        "strict_exact": 0.4869791666666667
+      },
+      "reference": {
+        "tp": 363,
+        "fp": 17,
+        "fn": 21,
+        "tn": null,
+        "precision": 0.9552631578947368,
+        "recall": 0.9453125,
+        "f1": 0.9502617801047121,
+        "false_positive_rate": null,
+        "expected": 384,
+        "predicted": 380,
+        "strict_exact": 0.9453125
+      },
+      "valid_through": {
+        "tp": 98,
+        "fp": 94,
+        "fn": 286,
+        "tn": null,
+        "precision": 0.5104166666666666,
+        "recall": 0.2552083333333333,
+        "f1": 0.3402777777777778,
+        "false_positive_rate": null,
+        "expected": 384,
+        "predicted": 192,
+        "strict_exact": 0.2552083333333333
+      },
+      "institution_name": {
+        "tp": 96,
+        "fp": 284,
+        "fn": 288,
+        "tn": null,
+        "precision": 0.25263157894736843,
+        "recall": 0.25,
+        "f1": 0.2513089005235602,
+        "false_positive_rate": null,
+        "expected": 384,
+        "predicted": 380,
+        "strict_exact": 0.25
+      },
+      "academic_year": {
+        "tp": 374,
+        "fp": 0,
+        "fn": 10,
+        "tn": null,
+        "precision": 1.0,
+        "recall": 0.9739583333333334,
+        "f1": 0.9868073878627969,
+        "false_positive_rate": null,
+        "expected": 384,
+        "predicted": 374,
+        "strict_exact": 0.9739583333333334
+      },
+      "approved_intake": {
+        "tp": 364,
+        "fp": 0,
+        "fn": 20,
+        "tn": null,
+        "precision": 1.0,
+        "recall": 0.9479166666666666,
+        "f1": 0.9732620320855615,
+        "false_positive_rate": null,
+        "expected": 384,
+        "predicted": 364,
+        "strict_exact": 0.9479166666666666
+      }
+    }
+  },
+  "quality_strata": {
+    "digital": {
+      "documents": 49,
+      "field_right": 306,
+      "field_total": 343,
+      "field_char_edits": 370,
+      "field_chars": 5250,
+      "field_word_edits": 37,
+      "field_words": 588,
+      "page_char_edits": 0,
+      "page_chars": 25150,
+      "page_word_edits": 0,
+      "page_words": 3256,
+      "strict_field_exact": 0.892128279883382,
+      "field_value_cer": 0.07047619047619047,
+      "field_value_wer": 0.06292517006802721,
+      "full_page_cer": 0.0,
+      "full_page_wer": 0.0,
+      "latency": {
+        "n": 49,
+        "median_ms": 2.395599993178621,
+        "p95_ms": 2.767199999652803,
+        "max_ms": 7.182700006524101
+      }
+    },
+    "clean_scan": {
+      "documents": 53,
+      "field_right": 268,
+      "field_total": 371,
+      "field_char_edits": 529,
+      "field_chars": 5679,
+      "field_word_edits": 240,
+      "field_words": 636,
+      "page_char_edits": 1506,
+      "page_chars": 27269,
+      "page_word_edits": 2083,
+      "page_words": 3540,
+      "strict_field_exact": 0.7223719676549866,
+      "field_value_cer": 0.09315020250044022,
+      "field_value_wer": 0.37735849056603776,
+      "full_page_cer": 0.0552275477648612,
+      "full_page_wer": 0.5884180790960452,
+      "latency": {
+        "n": 53,
+        "median_ms": 1463.4652999811806,
+        "p95_ms": 3022.10840000771,
+        "max_ms": 4160.350899997866
+      }
+    },
+    "rotated_scan": {
+      "documents": 56,
+      "field_right": 201,
+      "field_total": 392,
+      "field_char_edits": 1313,
+      "field_chars": 6001,
+      "field_word_edits": 408,
+      "field_words": 672,
+      "page_char_edits": 3530,
+      "page_chars": 28807,
+      "page_word_edits": 3376,
+      "page_words": 3742,
+      "strict_field_exact": 0.5127551020408163,
+      "field_value_cer": 0.21879686718880187,
+      "field_value_wer": 0.6071428571428571,
+      "full_page_cer": 0.12253966049918423,
+      "full_page_wer": 0.9021913415285944,
+      "latency": {
+        "n": 56,
+        "median_ms": 1269.216350003262,
+        "p95_ms": 2553.960299992468,
+        "max_ms": 3232.1768999972846
+      }
+    },
+    "blurred_scan": {
+      "documents": 56,
+      "field_right": 253,
+      "field_total": 391,
+      "field_char_edits": 630,
+      "field_chars": 5984,
+      "field_word_edits": 355,
+      "field_words": 671,
+      "page_char_edits": 1891,
+      "page_chars": 28722,
+      "page_word_edits": 2671,
+      "page_words": 3733,
+      "strict_field_exact": 0.6470588235294118,
+      "field_value_cer": 0.10528074866310161,
+      "field_value_wer": 0.5290611028315947,
+      "full_page_cer": 0.06583803356312234,
+      "full_page_wer": 0.7155103134208411,
+      "latency": {
+        "n": 56,
+        "median_ms": 1401.4830999949481,
+        "p95_ms": 2078.82540000719,
+        "max_ms": 2576.8788999994285
+      }
+    },
+    "low_resolution": {
+      "documents": 57,
+      "field_right": 278,
+      "field_total": 398,
+      "field_char_edits": 606,
+      "field_chars": 6085,
+      "field_word_edits": 302,
+      "field_words": 683,
+      "page_char_edits": 946,
+      "page_chars": 29173,
+      "page_word_edits": 1392,
+      "page_words": 3784,
+      "strict_field_exact": 0.6984924623115578,
+      "field_value_cer": 0.09958915365653245,
+      "field_value_wer": 0.44216691068814057,
+      "full_page_cer": 0.03242724436979399,
+      "full_page_wer": 0.3678646934460888,
+      "latency": {
+        "n": 57,
+        "median_ms": 1424.2378999770153,
+        "p95_ms": 2492.03409999609,
+        "max_ms": 2816.1892000061926
+      }
+    },
+    "low_contrast": {
+      "documents": 56,
+      "field_right": 313,
+      "field_total": 391,
+      "field_char_edits": 452,
+      "field_chars": 5977,
+      "field_word_edits": 139,
+      "field_words": 671,
+      "page_char_edits": 602,
+      "page_chars": 28511,
+      "page_word_edits": 1013,
+      "page_words": 3690,
+      "strict_field_exact": 0.8005115089514067,
+      "field_value_cer": 0.07562322235235068,
+      "field_value_wer": 0.20715350223546944,
+      "full_page_cer": 0.0211146575006138,
+      "full_page_wer": 0.27452574525745255,
+      "latency": {
+        "n": 56,
+        "median_ms": 1423.6260500038043,
+        "p95_ms": 2076.6324999858625,
+        "max_ms": 2660.1812000153586
+      }
+    },
+    "jpeg_scan": {
+      "documents": 53,
+      "field_right": 239,
+      "field_total": 370,
+      "field_char_edits": 631,
+      "field_chars": 5656,
+      "field_word_edits": 369,
+      "field_words": 635,
+      "page_char_edits": 2104,
+      "page_chars": 27091,
+      "page_word_edits": 2782,
+      "page_words": 3506,
+      "strict_field_exact": 0.6459459459459459,
+      "field_value_cer": 0.11156294200848656,
+      "field_value_wer": 0.5811023622047244,
+      "full_page_cer": 0.07766416891218486,
+      "full_page_wer": 0.793496862521392,
+      "latency": {
+        "n": 53,
+        "median_ms": 1403.5214000032283,
+        "p95_ms": 2030.420299997786,
+        "max_ms": 2590.5250999785494
+      }
+    },
+    "unreadable_scan": {
+      "documents": 4,
+      "field_total": 28,
+      "field_char_edits": 428,
+      "field_chars": 428,
+      "field_word_edits": 48,
+      "field_words": 48,
+      "page_char_edits": 1994,
+      "page_chars": 1994,
+      "page_word_edits": 259,
+      "page_words": 259,
+      "strict_field_exact": 0.0,
+      "field_value_cer": 1.0,
+      "field_value_wer": 1.0,
+      "full_page_cer": 1.0,
+      "full_page_wer": 1.0,
+      "latency": {
+        "n": 4,
+        "median_ms": 577.5315999926534,
+        "p95_ms": 594.2252000095323,
+        "max_ms": 594.2252000095323
+      }
+    }
+  },
+  "case_binary_tasks": {
+    "missing_document": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "tn": 88,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "identity": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 92,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "year": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 92,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "intake": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "tn": 84,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "duplicate_input": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 92,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "revision_indicator": {
+      "tp": 1,
+      "fp": 4,
+      "fn": 3,
+      "tn": 88,
+      "precision": 0.2,
+      "recall": 0.25,
+      "f1": 0.2222222222222222,
+      "false_positive_rate": 0.043478260869565216
+    },
+    "all_discrepancies": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "tn": 76,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "all_integrity": {
+      "tp": 13,
+      "fp": 7,
+      "fn": 3,
+      "tn": 73,
+      "precision": 0.65,
+      "recall": 0.8125,
+      "f1": 0.7222222222222222,
+      "false_positive_rate": 0.0875
+    }
+  },
+  "source_verification": {
+    "attempts": 356,
+    "outcomes": {
+      "MATCHED_IN_DEMO_REGISTRY": 228,
+      "NOT_VERIFIABLE_WITH_AVAILABLE_EVIDENCE": 15,
+      "MISMATCH_DETECTED": 97,
+      "SOURCE_UNAVAILABLE": 16
+    },
+    "average_response_construction_ms": 0.0,
+    "live_authorized_attempts": 0,
+    "false_live_verified": 0
+  },
+  "rules": {
+    "correct_selection_cases": 96,
+    "selection_accuracy": 1.0,
+    "official_applicability_verified_rules": 0,
+    "source": "Category/date procedural oracle; not verified law"
+  },
+  "evidence_links": {
+    "valid": 357,
+    "total": 357,
+    "structural_rate": 1.0
+  },
+  "timing": {
+    "extraction": {
+      "n": 384,
+      "median_ms": 1388.7586000055308,
+      "p95_ms": 2330.6021000025794,
+      "max_ms": 4160.350899997866
+    },
+    "cached_extraction_ingest_validate": {
+      "n": 96,
+      "median_ms": 126.98850000742823,
+      "p95_ms": 149.1377999773249,
+      "max_ms": 161.60020002280362
+    },
+    "elapsed_seconds": 547.5717222000239,
+    "peak_process_tree_rss_bytes": 544247808,
+    "first_ocr_call_ms": 4160.350899997866,
+    "scope": "Sequential extraction and separate ingestion/validation with cached extraction. Not HTTP or human review. Mixed first OCR initialization and warm calls."
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.14",
+    "logical_cores": 32,
+    "total_ram_bytes": 24752529408,
+    "packages": {
+      "rapidocr-onnxruntime": "1.4.4",
+      "onnxruntime": "1.31.0",
+      "pymupdf": "2.0",
+      "pillow": "13.0.0",
+      "opencv-python": "5.0.0.93",
+      "fastapi": "0.162.0",
+      "psutil": "7.2.2"
+    },
+    "gpu": "not used"
+  },
+  "limitations": [
+    "Synthetic procedural labels; not independently adjudicated regulatory outcomes",
+    "English generated layouts share rendering mechanisms",
+    "Case task metrics are binary presence per package; finding-set metrics collapse repeated outcomes",
+    "Full-page CER/WER fold case and whitespace but retain punctuation",
+    "No genuine forgery classifier; PR-AUC NOT MEASURED",
+    "No live issuer, human time savings or legal accuracy measured"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": "APH_DEMO_V1",
+  "version": 1,
+  "label": "DEMO_INTERPRETATIONS",
+  "status": "ACTIVE",
+  "verified_by": "Local simulation administrator; not AICTE",
+  "effective_from": "2024-04-01",
+  "valid_through": "2027-03-31",
+  "source": {
+    "title": "AICTE Approval Process Handbook 2024-25 to 2026-27",
+    "url": "https://cdnbbsr.s3waas.gov.in/s35938b4d054136e5d59ada6ec9c295d7a/uploads/2025/03/2025031399.pdf",
+    "chapter": "Annexure 2",
+    "clause": "2.1(i) supports affidavit research. Remaining predicates are simulation assumptions, not validated mandatory APH requirements.",
+    "printed_page": 81,
+    "pdf_page": 97,
+    "extraction_method": "Simulation predicates; official applicability review required",
+    "source_content_hash": "153d54816f2cf11489218e239113544e8d49b73680009688baa7dc4880636051",
+    "captured_at": "2026-10-25"
+  },
+  "rules": [
+    {
+      "id": "DEMO_REQUIRED_EOA",
+      "status": "ACTIVE",
+      "predicate": "required_document",
+      "document_type": "EOA_LETTER",
+      "categories": [
+        "EOA_SELF_DISCLOSURE",
+        "INCREASE_IN_INTAKE"
+      ],
+      "message": "Previous approval evidence is missing.",
+      "severity": "MISSING"
+    },
+    {
+      "id": "DEMO_AFFIDAVIT",
+      "status": "ACTIVE",
+      "predicate": "required_document",
+      "document_type": "AFFIDAVIT",
+      "categories": [
+        "EOA_SELF_DISCLOSURE",
+        "INCREASE_IN_INTAKE"
+      ],
+      "message": "Simulation checklist requires an affidavit.",
+      "severity": "MISSING"
+    },
+    {
+      "id": "DEMO_NOC",
+      "status": "ACTIVE",
+      "predicate": "required_document",
+      "document_type": "NOC",
+      "categories": [
+        "INCREASE_IN_INTAKE"
+      ],
+      "message": "Simulation intake-change checklist requires a NOC.",
+      "severity": "MISSING"
+    },
+    {
+      "id": "DEMO_PLAN",
+      "status": "ACTIVE",
+      "predicate": "required_document",
+      "document_type": "FLOOR_PLAN",
+      "categories": [
+        "INCREASE_IN_INTAKE"
+      ],
+      "message": "Floor-plan evidence is missing; physical facilities cannot be determined.",
+      "severity": "MISSING"
+    },
+    {
+      "id": "DEMO_VALIDITY",
+      "status": "ACTIVE",
+      "predicate": "expiry",
+      "categories": [
+        "EOA_SELF_DISCLOSURE",
+        "INCREASE_IN_INTAKE"
+      ],
+      "message": "Submitted evidence has passed its stated validity date.",
+      "severity": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "DEMO_IDENTITY",
+      "status": "ACTIVE",
+      "predicate": "identity",
+      "categories": [
+        "EOA_SELF_DISCLOSURE",
+        "INCREASE_IN_INTAKE"
+      ],
+      "message": "The document institution identifier differs from this application.",
+      "severity": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "DEMO_YEAR",
+      "status": "ACTIVE",
+      "predicate": "year",
+      "categories": [
+        "EOA_SELF_DISCLOSURE",
+        "INCREASE_IN_INTAKE"
+      ],
+      "message": "Approval year differs from the application's reference year.",
+      "severity": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "DEMO_INTAKE",
+      "status": "ACTIVE",
+      "predicate": "intake",
+      "categories": [
+        "EOA_SELF_DISCLOSURE",
+        "INCREASE_IN_INTAKE"
+      ],
+      "message": "Declared intake differs from the mock historical approval record.",
+      "severity": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "DEMO_ISSUER",
+      "status": "ACTIVE",
+      "predicate": "issuer",
+      "categories": [
+        "EOA_SELF_DISCLOSURE",
+        "INCREASE_IN_INTAKE"
+      ],
+      "message": "Issuer source check requires attention.",
+      "severity": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "DEMO_INTEGRITY",
+      "status": "ACTIVE",
+      "predicate": "integrity",
+      "categories": [
+        "EOA_SELF_DISCLOSURE",
+        "INCREASE_IN_INTAKE"
+      ],
+      "message": "Potential integrity indicator; this is not proof of forgery.",
+      "severity": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "DEMO_INFRA",
+      "status": "ACTIVE",
+      "predicate": "infrastructure",
+      "categories": [
+        "INCREASE_IN_INTAKE"
+      ],
+      "message": "Submitted plan cannot prove actual facilities. Physical inspection is required.",
+      "severity": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "DRAFT_ACCREDITATION",
+      "status": "DRAFT",
+      "predicate": "required_document",
+      "document_type": "ACCREDITATION_CERTIFICATE",
+      "categories": [
+        "EOA_SELF_DISCLOSURE"
+      ],
+      "message": "Candidate only: accreditation is not universally mandatory.",
+      "severity": "MISSING"
+    }
+  ]
+}
