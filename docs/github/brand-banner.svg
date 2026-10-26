@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+<title id="title">REGULENS — Evidence first. Human accountable.</title>
+<desc id="desc">Amber and charcoal wordmark with an outlined source document, a highlighted field and a review mark.</desc>
+<rect x="1" y="1" width="1198" height="248" rx="12" fill="#0d0b08" stroke="#785628" stroke-width="2"/>
+<path d="M31 60V31h29M1140 31h29v29M31 190v29h29M1140 219h29v-29" fill="none" stroke="#eeb761" stroke-width="2"/>
+<text x="66" y="61" fill="#c6a36b" font-family="monospace" font-size="16" letter-spacing="3">SIH26261 / INSTITUTIONAL SCRUTINY</text>
+<text x="62" y="154" fill="#ffe2a9" font-family="Georgia,serif" font-size="98" font-weight="700" letter-spacing="2">REGULENS</text>
+<path d="M67 183h610" stroke="#624925"/>
+<text x="67" y="214" fill="#d5c8b2" font-family="monospace" font-size="17" letter-spacing="1.5">EVIDENCE FIRST. HUMAN ACCOUNTABLE.</text>
+<g fill="none" stroke="#eeb761" stroke-width="3"><path d="M926 55h96l34 34v109H926z"/><path d="M1022 55v34h34"/><path d="M945 107h68M945 125h81M945 161h44" stroke="#8c7044"/><rect x="938" y="136" width="92" height="15" rx="2" fill="#362715"/><circle cx="1063" cy="176" r="25" fill="#17271e" stroke="#8ad49a"/><path d="m1052 176 8 8 15-17" stroke="#8ad49a"/></g>
+<rect x="837" y="68" width="7" height="7" fill="#d5a157"/><rect x="868" y="186" width="5" height="5" fill="#d5a157"/>
+</svg>

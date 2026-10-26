@@ -1,20 +1,106 @@
-# REGULENS
+<p align="center">
+  <img src="docs/github/brand-banner.svg" width="100%" alt="REGULENS — Evidence first. Human accountable." />
+</p>
 
-Local evidence workbench for **SIH26261: AI-Powered Application Validation, Document Authentication and Regulatory Compliance Verification**.
+<p align="center">
+  <strong>From submitted documents to evidence-linked officer review.</strong><br />
+  SIH26261 · Local prototype · CPU execution · Synthetic demonstration
+</p>
 
-REGULENS takes fictional institution applications through document ingestion, text/OCR extraction, category-sensitive simulation checks, mock issuer confirmation, human review, rectification and evidence-linked PDF/JSON export. It is preliminary decision support. It never issues AICTE approval/rejection, treats a QR or readable text as authentication, or claims a government connection.
+<p align="center">
+  <a href="docs/REVIEWER_GUIDE.md"><strong>Start here</strong></a> ·
+  <a href="Research/2026-10-26_REGULENS_SIH_Submission/deliverables/REGULENS_SIH26261_Team_SN.pptx">Submission deck</a> ·
+  <a href="#measured-evidence">Benchmarks</a> ·
+  <a href="#run-locally">Run locally</a> ·
+  <a href="#reports-and-submission-files">Reports</a>
+</p>
 
-## Latest overnight evidence - 26 October 2026
+REGULENS is a working local evidence workbench for **SIH26261: AI-Powered Application Validation, Document Authentication and Regulatory Compliance Verification**. It brings submitted PDF/PNG/JPEG documents, extracted fields, configured checks, source references and reasoned officer actions into one review flow.
 
-The four review-flow gaps are repaired and verified. Start with [the overnight handoff](docs/OVERNIGHT_2026-10-26_HANDOFF.md), [all103 question answers](docs/SIH26261_QUESTION_ANSWERS.md), [the17-section evidence pack](docs/SIH26261_PRESENTATION_EVIDENCE_PACK.md) and [the A-K scorecard](docs/SIH26261_BENCHMARK_SCORECARD.md). The new frozen synthetic test reports95/96 readiness versus75/96 original-parser baseline and2190/2684 strict fields versus1858/2684. These are procedural synthetic results, not legal/authenticity accuracy. Seven editable charts, three architecture SVG/Mermaid pairs and real screenshots are under docs/sih_presentation_assets. No newPPT was generated; historical paper/decks remain unchanged.
+**The prototype supports preliminary scrutiny.** Its rules are simulation interpretations, issuer/history data are fictional, and final decisions stay with human authorities. There is no hosted demo or live government integration.
 
-Original-store app: http://127.0.0.1:50686/#/ (read .runtime/ports.json for current discovery). Refresh an existing tab. Final scope, remaining limits and source/data preservation are recorded in docs/OVERNIGHT_2026-10-26_VERIFICATION.json. The overnight evidence ZIP in Research/2026-10-26_REGULENS_Overnight_Evidence also includes the six preserved editable/exported historical report deliverables.
+<p align="center">
+  <a href="docs/sih_presentation_assets/screenshots/01_dashboard.png"><img src="docs/sih_presentation_assets/screenshots/01_dashboard.png" width="100%" alt="Actual REGULENS Pixel Noir dashboard with applications, review operations and local evidence status" /></a>
+  <br /><sub>Actual application capture with fictional records. Pixel Noir theme; no generated UI mockup.</sub>
+</p>
 
-## Start locally
+## A review that keeps its evidence
 
-Use Python 3.12 and Node 22 or newer. The measured environment was Windows, Python 3.12.14, CPU-only. Install once:
+| Collect | Inspect | Act |
+| :--- | :--- | :--- |
+| Ingest originals, preserve hashes and extract text/OCR fields. | Check required evidence, dates and conflicting values; open the selected source region. | Record officer reasoning, request rectification and export a preliminary PDF/JSON report. |
+
+For **APP-DEMO-018**, the workbench explains why missing evidence comes first, opens a readable document checklist, highlights the expired certificate date and keeps unresolved issuer confirmation visible.
+
+<p align="center">
+  <a href="docs/sih_presentation_assets/screenshots/05_evidence_linked_expiry.png"><img src="docs/sih_presentation_assets/screenshots/05_evidence_linked_expiry.png" width="100%" alt="Selected expiry finding beside the original NOC, with the exact validity date highlighted and the next officer action visible" /></a>
+  <br /><sub>The selected finding stays associated with its original document and highlighted field.</sub>
+</p>
+
+[Three-case walkthrough →](docs/REVIEWER_GUIDE.md) · [Missing-document checklist](docs/sih_presentation_assets/screenshots/04_missing_document_checklist.png) · [Plain-language review](docs/sih_presentation_assets/screenshots/06_plain_language_review.png) · [Source unavailable](docs/sih_presentation_assets/screenshots/07_source_unavailable.png)
+
+## What works today
+
+| Area | Implemented behavior | Boundary |
+| :--- | :--- | :--- |
+| Document intake | File/page/resource guards, retained originals and SHA256 hashes | Local synthetic demonstration |
+| Document intelligence | PDF text, pretrained OCR, heading classes, fields and source regions | Name/programme extraction remains weak |
+| Preliminary checks | Required-document, expiry, identity/year/intake and category/date checks | Simulation rules; no certified legal interpretation |
+| Source handling | Separate mock match, mismatch and unavailable states | No live issuer, PKI or QR authenticity verification |
+| Officer workflow | Case rationale, checklist, review reasons, rectification and retained history | Human authority; demo role selection |
+| Reporting | Actual PDF/JSON exports with findings and provenance | Preliminary reports, not approval certificates |
+
+## Measured evidence
+
+**Frozen V2 test: 96 synthetic application packages, 384 document records.** The selected candidate was frozen before final-test predictions. The comparison is against our earlier parser on the same files, with the same pretrained OCR weights.
+
+| Metric | Earlier parser | REGULENS | Population |
+| :--- | ---: | ---: | :--- |
+| Correct preliminary status | 75/96 · 78.12% | **95/96 · 98.96%** | 96 packages |
+| Critical-field exact extraction | 82.20% | **98.90%** | 1,916 expected values |
+| All-field exact extraction | 69.23% | **81.59%** | 2,684 expected values |
+| Heading-based document classification | 32.55% | **98.96%** | 384 document records |
+| Finding-set micro F1 | 0.7553 | **0.9935** | Check/outcome sets per package |
+
+All **52 expected officer-review cases** were routed to review in this test; the earlier parser incorrectly marked four of them complete. One procedurally complete case was unnecessarily escalated by REGULENS.
+
+The corpus uses generated English forms with shared alias/font/renderer families. These results do not establish real-document, legal or competitor accuracy. Institution-name exact extraction remains **25.0%**, programme extraction **51.82%**, and human time savings are unmeasured. Full-page OCR error rates are unchanged.
+
+[Full A–K scorecard](docs/SIH26261_BENCHMARK_SCORECARD.md) · [Original raw results](benchmarks/v2_results/baseline-test/summary.json) · [REGULENS raw results](benchmarks/v2_results/candidate2-test/summary.json) · [Source/dataset freeze](docs/CANDIDATE_V2_FREEZE.json) · [Measured charts](docs/sih_presentation_assets/CAPTIONS.md)
+
+## How it is built
+
+**React + TypeScript → FastAPI → preserved originals → PDF text / RapidOCR ONNX → structured checks → evidence-linked findings → officer review → PDF/JSON + retained audit history.** SQLite holds local records and snapshots; processing runs on CPU.
+
+<details>
+<summary><strong>Open the system architecture</strong></summary>
+
+![System architecture: client, API guards, retained files, extraction, simulation checks, source references, officer review and export](docs/sih_presentation_assets/architecture/A_system_architecture.svg)
+
+[Document intelligence diagram](docs/sih_presentation_assets/architecture/B_document_intelligence.svg) · [Decision and review diagram](docs/sih_presentation_assets/architecture/C_regulatory_decision.svg) · [Editable Mermaid sources](docs/sih_presentation_assets/architecture)
+
+</details>
+
+## Reports and submission files
+
+| Artifact | Open or download |
+| :--- | :--- |
+| **Current SIH submission deck** | [Editable PowerPoint](Research/2026-10-26_REGULENS_SIH_Submission/deliverables/REGULENS_SIH26261_Team_SN.pptx) |
+| Current technical evidence | [17-section evidence pack](docs/SIH26261_PRESENTATION_EVIDENCE_PACK.md) · [103 question answers](docs/SIH26261_QUESTION_ANSWERS.md) |
+| Research paper · 25 October snapshot | [Word](Research/2026-10-25_REGULENS_Report_Package/deliverables/REGULENS_Research_Paper.docx) · [PDF](Research/2026-10-25_REGULENS_Report_Package/deliverables/REGULENS_Research_Paper.pdf) |
+| JP-format deck · 25 October snapshot | [PowerPoint](Research/2026-10-25_REGULENS_Report_Package/deliverables/REGULENS_JP1.pptx) · [PDF](Research/2026-10-25_REGULENS_Report_Package/deliverables/REGULENS_JP1.pdf) |
+| Evidence deck · 25 October snapshot | [PowerPoint](Research/2026-10-25_REGULENS_Report_Package/deliverables/REGULENS_Evidence.pptx) · [PDF](Research/2026-10-25_REGULENS_Report_Package/deliverables/REGULENS_Evidence.pdf) |
+| Overnight evidence + historical reports | [Download ZIP](Research/2026-10-26_REGULENS_Overnight_Evidence/REGULENS_Overnight_All_Deliverables.zip) · [Package index](Research/2026-10-26_REGULENS_Overnight_Evidence/README.md) |
+
+Historical papers/decks retain their original measurements. Use the current scorecard above for V2 results. The SIH deck keeps the supplied template headings, formatting and editable charts; its repository QR is still a placeholder.
+
+## Run locally
+
+**Requirements:** GitHub access to this private repository, Python 3.12, Node.js 22+ and npm. Windows is the executed environment; fresh-machine and container operation are not established by the existing local checks.
 
 ```powershell
+git clone https://github.com/Yoriichi-GOD/REGULENS.git
+cd REGULENS
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.lock
 npm.cmd ci --prefix frontend
@@ -22,77 +108,34 @@ npm.cmd run build --prefix frontend
 .\.venv\Scripts\python.exe scripts/start_dev.py --production
 ```
 
-The launcher generates the corpus and seeds six cases if needed, chooses a free loopback port, and prints the actual UI/API addresses. Read `.runtime/ports.json` to rediscover them. The build and API share one origin in production mode. For development, omit `--production`; the launcher starts Vite with its allocated port and computed API proxy. Optional `API_PORT` / `FRONTEND_PORT` environment values are respected; an occupied requested port fails without stopping another process. Press Ctrl+C in the launcher to stop owned services. No paid API, model key, cloud account or external issuer is needed after dependency installation.
+Use the **UI URL printed by the launcher**. It selects a free loopback port, generates/seeds the fictional demo if needed and records discovery in `.runtime/ports.json`. Stop with `Ctrl+C`. First-time dependency installation needs network access; no paid model API, GPU or live issuer credentials are required for the local demonstration.
 
-This machine used Codex's bundled Python 3.12 to create the environment. That embedded runtime lacks ensurepip; `python -m pip --python .venv install -r requirements.lock` from the system Python bootstrapped it. This is an environment-specific fallback, not a requirement on a standard Python installation.
+[Development, verification and troubleshooting →](docs/LOCAL_DEVELOPMENT.md)
 
-## Pixel Noir interface
+## Verification and limits
 
-The current interface uses the supplied Pixel Noir kit: neutral black panels, amber controls, local pixel headings, readable IBM Plex data text, a responsive archive scene and a persistent Focus mode. Source documents retain their original rendering. All eleven routes share the theme. The implementation, asset decisions, acceptance checklist and screenshots are recorded in [docs/PIXEL_NOIR_IMPLEMENTATION.md](docs/PIXEL_NOIR_IMPLEMENTATION.md).
+The pre-push check on **26 October 2026** passed **42 backend tests** and the **TypeScript/Vite production build**. Recorded browser evidence covers source selection, missing-document checklists, review actions, read-only roles and desktop/mobile views. Software tests, browser replays and synthetic benchmark samples have separate scopes.
 
-After starting the app, verify the interface and run the original workflows on an isolated copy of the current store:
-
-```powershell
-node scripts/pixel_noir_tests.mjs
-.\.venv\Scripts\python.exe scripts/verify_pixel_noir.py
-```
-
-The first command reads the running app's actual address from `.runtime/ports.json`. The second starts and stops its own temporary API instance with a copied database and evidence files. Results go to `assets/pixel-noir/`; historical pre-redesign reports remain intact. It requires the same installed Chrome and local loopback access as the existing browser suite.
-
-## Verify
+For a quick regression after setup:
 
 ```powershell
-.\.venv\Scripts\python.exe scripts/validate_generated_data.py --dataset data/generated
 .\.venv\Scripts\python.exe -m pytest -q
-.\.venv\Scripts\python.exe scripts/clean_room_smoke.py
-.\.venv\Scripts\python.exe benchmarks/run.py --suite core --dataset data/generated --split test
-node scripts/browser_tests.mjs
+npm.cmd run build --prefix frontend
 ```
 
-Browser tests need a running launcher and installed Chrome (default) or Edge (`BROWSER_CHANNEL=msedge`). They use `.runtime/ports.json` and create one synthetic test application per run. The tests save real screenshots and downloaded reports. Python async API tests require local loopback permission; the Windows execution sandbox otherwise blocks event-loop initialization. Tests use scratch files inside `.runtime`.
+This is a local prototype with demo identities. Production identity/security, authorized issuer trust, certified rules, genuine-forgery evaluation, real-form generalization and measured reviewer productivity remain open. No comparative competitor study or official endorsement is claimed.
 
-To generate a new corpus:
+[Known limits](docs/LIMITATIONS.md) · [Full verification](docs/OVERNIGHT_2026-10-26_VERIFICATION.json) · [Third-party notices](docs/THIRD_PARTY_NOTICES.md) · [Repository scope](docs/GITHUB_PRIVATE_REPOSITORY.md)
 
-```powershell
-.\.venv\Scripts\python.exe scripts/generate_benchmark.py --seed 26261 --cases 120 --out data/generated-v2
-```
+## Explore the repository
 
-Existing manifests are frozen by default. Reproduction with the same seed/config yields matching manifests and deterministic PDF bytes. The shipped corpus protocol uses 60 development, 20 validation and 40 test applications with disjoint institutions, reference IDs, hashes and template families. No model was trained.
+| Path | Purpose |
+| :--- | :--- |
+| [`frontend/`](frontend) · [`backend/`](backend) | Review interface, API, local storage and processing |
+| [`policies/`](policies) · [`integrations/`](integrations) | Simulation packs and disabled real-adapter boundary |
+| [`benchmarks/`](benchmarks) · [`data/benchmark_v2_20261026/`](data/benchmark_v2_20261026) | Evaluation, frozen inputs, predictions and errors |
+| [`docs/sih_presentation_assets/`](docs/sih_presentation_assets) | Actual app captures, editable diagrams/charts and raw data |
+| [`Research/`](Research) | Editable/exported report and submission packages |
+| [`scripts/`](scripts) | Launch, generation, replay and packaging tools |
 
-## Walk through the evidence
-
-1. Open `APP-DEMO-018`: missing affidavit, expired NOC, declared intake mismatch and explicit revision indicator. Click a finding's document button to highlight its field. Open the mock history and rule context.
-2. Record a reasoned preliminary review, request rectification, open resubmission and upload replacement evidence. Historical runs and inactive originals remain stored. Document intelligence supports audited interpretation corrections.
-3. Open source verifications. Run valid, offline, timeout, mismatch or revoked modes. `MATCHED_IN_DEMO_REGISTRY` is distinct from `SOURCE_UNAVAILABLE`. PDF cryptographic verification remains unavailable.
-4. Open `APP-DEMO-001` for preliminary completeness and `APP-DEMO-027` for source outage. Export real PDF and JSON reports. Switch to auditor in Settings to check server-enforced read-only behavior.
-
-## Where the proof lives
-
-- `docs/COMPLETION_SCORECARD.md`: acceptance status and remaining work.
-- `docs/EXPERIMENTAL_RESULTS.md` and `benchmarks/results/`: measured numbers, predictions, confidence intervals, charts and errors.
-- `docs/BROWSER_TEST_RESULTS.json`, `docs/TEST_RESULTS.xml`, `docs/CLEAN_ROOM_RESULT.json`: executed verification.
-- `assets/screenshots/`, `assets/contact_sheets/`, `assets/diagrams/`: actual UI and fixture evidence.
-- `submissions/`: adaptable SIH storyboard, technical report, scorecard and jury defenses.
-- `docs/API_OPENAPI.json` and local `/docs`: executable API schema. The frontend currently consumes JSON directly; generated response types are remaining work.
-
-## Trust and licensing limits
-
-All seeded institutions and issuing records are fictional. Local demo identities intentionally have open role selection; never expose this configuration to real users/data. No real AICTE/DigiLocker adapter or PDF trust-chain validation is connected. Simulation rules are not certified APH interpretations. The government-hosted handbook's Annexure 2, §2.1(i), printed page 81 / PDF page 97 was inspected; other conditions remain simplified demo assumptions.
-
-The official SIH directory returned 403 during this run. Confirm the current problem wording, official deadline, amendments and presentation template with the portal/SPOC before submission. External dataset cards were acquired; external benchmark samples were not acquired or evaluated. Synthetic results do not estimate real regulatory performance or time saved.
-
-Review `docs/THIRD_PARTY_NOTICES.md` before redistribution, especially PyMuPDF's distribution terms. No project-wide open-source license was selected on the user's behalf. The handbook is a government-hosted reference, not an endorsement.
-
-## Container option
-
-```powershell
-docker compose config
-docker compose up --build
-docker compose port regulens 8080
-```
-
-Compose chooses a free host port on loopback; 8080 is internal to the container. Configuration was validated. Image build/start were not verified in this session. The container option requires network on first build and is not a production security approval.
-
-## Private repository and current SIH deck
-
-Private source backup: https://github.com/Yoriichi-GOD/REGULENS (authorized GitHub access required). The current editable submission deck is [REGULENS SIH26261 - Team SN](Research/2026-10-26_REGULENS_SIH_Submission/deliverables/REGULENS_SIH26261_Team_SN.pptx). Its original template headings, styling and editable charts are preserved; the repository QR remains a placeholder. See [repository inclusion and verification scope](docs/GITHUB_PRIVATE_REPOSITORY.md). Historical documents that report no Git commit describe their original measurement time.
+No project-wide open-source licence has been selected. Third-party software, fonts, models and supplied artwork retain their own terms. Historical documents that report no Git commit describe their original measurement time.
